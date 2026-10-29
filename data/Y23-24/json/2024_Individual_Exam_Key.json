@@ -1,0 +1,1143 @@
+[
+  {
+    "part": "1",
+    "stem": "The energy states of hydrogen-like atoms, that is, atoms containing one electron, can be represented by diagrams like the one below. Each horizontal line represents one energy state. The energies can be calculated by the following equation: $E_n = (-2.18\\times10^{-18}\\,J)\\frac{Z^2}{n^2}$ <img alt='energy level diagram: vertical energy axis E with 0 at the top (dashed line), horizontal lines for n=1 (bottom) through n=5 getting closer together toward the top, and three downward arrows from n=2, n=3, and n=4 to n=1'>",
+    "total_point": 11,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Why can't an atom of $Al^{3+}$ be represented by this diagram?",
+        "key_complete": "$Al^{3+}$ has more than one electron.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that $Al^{3+}$ has more than one electron",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "How does the distance between the horizontal lines change as you move from low to high energy? Why?",
+        "key_complete": "Distance between the lines gets shorter. Energy is proportional to $1/n^2$, so as n increases, the magnitude of E decreases, but by a smaller amount each time.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the distance between the lines gets shorter",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining that energy is proportional to $1/n^2$, so the magnitude of E decreases by a smaller amount each time as n increases",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The arrows depict energy transitions between states, where a photon can either be emitted or absorbed. The three transitions depicted are the n=4 to n=1 transition, the n=3 to n=1 transition, and the n=2 to n=1 transition. If an electron in $Be^{3+}$ ion transitions from the n=4 to the n=1 state, what is the wavelength of the photon emitted in nanometers?",
+        "key_complete": "$\\Delta E_n = (-2.18\\times10^{-18}\\,J)(4^2)\\left(\\frac{1}{1^2}-\\frac{1}{4^2}\\right) = -3.27\\times10^{-17}\\,J$; $\\Delta E_n = \\frac{hc}{\\lambda} = 3.27\\times10^{-17}\\,J$; $\\lambda = 6.07\\times10^{-9}\\,m = 6.07\\,nm$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct substitution into the $\\Delta E_n$ equation ($Z = 4$ and $\\frac{1}{1^2}-\\frac{1}{4^2}$, not the other way around); the value of $\\Delta E_n$ does not have to be correct to get this point",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct value of $\\lambda$ (either in meters or nanometers)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "This information can be translated to a line diagram, where vertical lines represent the frequency of the energy emitted. Sketch these transitions on the line spectrum below. <img alt='empty rectangular box with an arrow labeled ν pointing right underneath'>",
+        "key_complete": "<img alt='line spectrum with three vertical lines labeled n=1→n=2, n=1→n=3, n=1→n=4 from left to right along increasing frequency ν, with the lines getting closer together toward the right'> Note: the transitions go the opposite direction than what's in the picture ($2\\to1$, $3\\to1$, $4\\to1$).",
+        "key_breakdown": [
+          [
+            {
+              "key": "three lines sketched and labeled in the correct order ($2\\to1$ on the left, $4\\to1$ on the right)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the lines getting closer together",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "In experiments known as photoelectric effect experiments, EM radiation is used to emit electrons from a metal surface. If a photon with an energy of $4.78\\times10^{-17}\\,J$ was used to eject an electron from potassium metal, at what speed will the resulting electron have? The work function for potassium is 2.24 eV.",
+        "key_complete": "$2.24\\,eV\\times\\frac{1.602\\times10^{-19}\\,J}{1\\,eV} = 3.59\\times10^{-19}\\,J$; $KE = \\Delta E_n - \\phi = 4.78\\times10^{-17}\\,J - 3.59\\times10^{-19}\\,J = 4.7441\\times10^{-17}\\,J$; $KE = \\frac{1}{2}mv^2 = 4.7441\\times10^{-17}\\,J$; $v = 1.02\\times10^{7}\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct KE in J from the difference between $E_{ph}$ and the work function",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "relating KE and speed with the equation $KE = \\frac{1}{2}mv^2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct velocity in m/s",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Suppose the intensity of light is increased, what will change about the ejected electrons?",
+        "key_complete": "More electrons will be ejected.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that more electrons will be ejected",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "g",
+        "stem": "Suppose the frequency of light is increased, what will change about the ejected electrons?",
+        "key_complete": "The electrons ejected will have a higher speed.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the ejected electrons will have a higher speed",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "The Downs Cell is an electrolytic cell used for the commercial preparation of liquid sodium metal.",
+    "total_point": 11,
+    "children": [
+      {
+        "part": "a",
+        "stem": "What is the defining feature of electrolytic cells?",
+        "key_complete": "An external voltage must be supplied which forces current to flow in the non-spontaneous direction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning external voltage",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning current flow in the non-spontaneous direction",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "The half reactions happening in this cell are: $2Cl^-(l) \\to Cl_2(g) + 2e^-$, $\\varepsilon^\\circ = -1.359\\,V$; $Na(l) \\to Na^+(l) + e^-$, $\\varepsilon^\\circ = 2.714\\,V$. Give the balanced overall reaction occurring in the cell.",
+        "key_complete": "$2Na^+(l) + 2Cl^-(l) \\to 2Na(l) + Cl_2(g)$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced overall reaction $2Na^+(l) + 2Cl^-(l) \\to 2Na(l) + Cl_2(g)$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Give the change in potential in the cell.",
+        "key_complete": "$\\varepsilon^\\circ_{red} - \\varepsilon^\\circ_{ox} = -1.359\\,V - 2.714\\,V = -4.073\\,V$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct cell potential $-4.073\\,V$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "Which of the following power sources would be able to power the cell? Circle all that apply. i. 9 volt battery; ii. AA (1.5V) battery; iii. Phone (3.7V) battery; iv. Laptop (10.8V) battery",
+        "key_complete": "i. 9 volt battery and iv. Laptop (10.8V) battery. Answers depend on the value obtained for part (c) - any battery voltage larger than the absolute value of the one reported for part (c) should be considered correct - this part has a maximum of 2 possible points. If part (c) is left blank, points can still be obtained for part (d) for correctly circling (i) and (iv).",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling (i) 9 volt battery (or a battery whose voltage is larger than the absolute value reported in part (c))",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "circling (iv) Laptop (10.8V) battery (or another battery whose voltage is larger than the absolute value reported in part (c))",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Define the terms anode and cathode and identify the reaction occurring at each in the Downs Cell.",
+        "key_complete": "The anode is the electrode where oxidation occurs and the cathode is the electrode where reduction occurs. In the Downs Cell, at the anode, chlorine ions are being oxidized. At the cathode, sodium ions are being reduced.",
+        "key_breakdown": [
+          [
+            {
+              "key": "defining the anode as the electrode where oxidation occurs and the cathode as the electrode where reduction occurs",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying that chlorine ions are oxidized at the anode",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying that sodium ions are reduced at the cathode",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Calcium is often added to reduce the temperature needed to keep the mixture liquid. Its half cell reaction is: $Ca^{2+} + 2e^- \\to Ca$, $\\varepsilon^\\circ = -2.87\\,V$. Why doesn't the calcium react when added to the Downs Cell described above?",
+        "key_complete": "The reduction potential of calcium (-2.87V) is lower than that of sodium (-2.714V), so sodium will be selectively reduced.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the reduction potential of calcium is lower than that of sodium, so sodium will be selectively reduced",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "g",
+        "stem": "What would happen to the calcium ions if all the sodium ions were used up in the cell and a 4.1V battery was being used?",
+        "key_complete": "Nothing, there would be insufficient voltage to reduce the calcium ions. For calcium: $\\varepsilon^\\circ_{red} - \\varepsilon^\\circ_{ox} = -1.359\\,V - 2.87\\,V = -4.229\\,V$ (note: calculation does not need to be shown to receive full credit)",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that nothing happens because there would be insufficient voltage to reduce the calcium ions (calculation does not need to be shown)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "Use the following redox reaction to answer the questions below. Round all numerical answers to three decimal places. Work must be shown to support your answers for all parts of this question. $VO^{2+} + MnO_4^- \\to V(OH)_4^+ + Mn^{2+}$",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Assign oxidation states to each of the elements in the bottom row of the table. <img alt='table with header row VO^{2+} + MnO_4^- → V(OH)_4^+ + Mn^{2+}; second row lists the elements V, O | Mn, O | V, O, H | Mn; the bottom row is blank for the oxidation states'>",
+        "key_complete": "$VO^{2+}$: V = +4, O = -2; $MnO_4^-$: Mn = +7, O = -2; $V(OH)_4^+$: V = +5, O = -2, H = +1; $Mn^{2+}$: Mn = +2",
+        "key_breakdown": [
+          [
+            {
+              "key": "V in $VO^{2+}$ = +4",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "O in $VO^{2+}$ = -2",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "Mn in $MnO_4^-$ = +7",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "O in $MnO_4^-$ = -2",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "V in $V(OH)_4^+$ = +5",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "O in $V(OH)_4^+$ = -2",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "H in $V(OH)_4^+$ = +1",
+              "point": 0.25
+            }
+          ],
+          [
+            {
+              "key": "Mn in $Mn^{2+}$ = +2",
+              "point": 0.25
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Balance the REDUCTION half reaction in basic medium.",
+        "key_complete": "Reduction half reaction: $MnO_4^- \\to Mn^{2+}$. Balance the O's: $MnO_4^- \\to Mn^{2+} + 4H_2O$. Balance the H's: $MnO_4^- + 8H^+ \\to Mn^{2+} + 4H_2O$. Add the hydroxide to get rid of the $H^+$: $MnO_4^- + 8H^+ + 8OH^- \\to Mn^{2+} + 4H_2O + 8OH^-$. Combine $H^+$ and $OH^-$ to form water: $MnO_4^- + 8H_2O \\to Mn^{2+} + 4H_2O + 8OH^-$. Cancel out as many waters as possible on both sides: $MnO_4^- + 4H_2O \\to Mn^{2+} + 8OH^-$. Balance the charges with electrons: $MnO_4^- + 4H_2O + 5e^- \\to Mn^{2+} + 8OH^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the reduction half reaction $MnO_4^- \\to Mn^{2+}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "adding hydroxide to both sides to neutralize the $H^+$ ($MnO_4^- + 8H^+ + 8OH^- \\to Mn^{2+} + 4H_2O + 8OH^-$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "cancelling waters to get $MnO_4^- + 4H_2O \\to Mn^{2+} + 8OH^-$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "balancing the charges with electrons: $MnO_4^- + 4H_2O + 5e^- \\to Mn^{2+} + 8OH^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "Balance the OXIDATION half reaction in basic medium.",
+        "key_complete": "Oxidation half reaction: $VO^{2+} \\to V(OH)_4^+$. Balance the O's: $VO^{2+} + 3H_2O \\to V(OH)_4^+$. Balance the H's: $VO^{2+} + 3H_2O \\to V(OH)_4^+ + 2H^+$. Add the hydroxide to get rid of the $H^+$: $VO^{2+} + 3H_2O + 2OH^- \\to V(OH)_4^+ + 2H^+ + 2OH^-$. Combine $H^+$ and $OH^-$ to form water: $VO^{2+} + 3H_2O + 2OH^- \\to V(OH)_4^+ + 2H_2O$. Cancel out as many waters as possible on both sides: $VO^{2+} + H_2O + 2OH^- \\to V(OH)_4^+$. Balance the charges with electrons: $VO^{2+} + H_2O + 2OH^- \\to V(OH)_4^+ + 1e^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the oxidation half reaction $VO^{2+} \\to V(OH)_4^+$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "adding hydroxide to both sides to neutralize the $H^+$ ($VO^{2+} + 3H_2O + 2OH^- \\to V(OH)_4^+ + 2H^+ + 2OH^-$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "cancelling waters to get $VO^{2+} + H_2O + 2OH^- \\to V(OH)_4^+$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "balancing the charges with electrons: $VO^{2+} + H_2O + 2OH^- \\to V(OH)_4^+ + 1e^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "d",
+        "stem": "Write out the fully balanced redox reaction.",
+        "key_complete": "Balanced reduction half reaction: $MnO_4^- + 4H_2O + 5e^- \\to Mn^{2+} + 8OH^-$. Balanced oxidation half reaction multiplied by 5 to balance the electrons: $[VO^{2+} + H_2O + 2OH^- \\to V(OH)_4^+ + 1e^-]\\times5$, i.e. $5VO^{2+} + 5H_2O + 10OH^- \\to 5V(OH)_4^+ + 5e^-$. Add them together and cancel matching species on opposite sides: $MnO_4^- + 9H_2O + 5VO^{2+} + 2OH^- \\to Mn^{2+} + 5V(OH)_4^+$",
+        "key_breakdown": [
+          [
+            {
+              "key": "multiplying the oxidation half reaction by 5 to balance the electrons ($5VO^{2+} + 5H_2O + 10OH^- \\to 5V(OH)_4^+ + 5e^-$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct fully balanced reaction $MnO_4^- + 9H_2O + 5VO^{2+} + 2OH^- \\to Mn^{2+} + 5V(OH)_4^+$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "If 175 mL of a 0.35 M $KMnO_4$ solution and 225 mL of a 3.45 M $VO^{2+}$ solution are combined, what are the new concentrations of each relevant species (those given in the initial unbalanced redox reaction)?",
+        "key_complete": "Molarity of mixed $MnO_4^-$: $M_1V_1 = M_2V_2$, $M_2 = \\frac{M_1V_1}{V_2} = \\frac{(0.35\\,M)(0.175\\,L)}{0.400\\,L} = 0.1531\\,M$. Molarity of mixed $VO^{2+}$: $M_2 = \\frac{(3.45\\,M)(0.225\\,L)}{0.400\\,L} = 1.9406\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct concentration of $MnO_4^-$ (0.1531 M)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct concentration of $VO^{2+}$ (1.9406 M)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "What is the limiting reactant of the reaction described in (e)? Show all necessary work.",
+        "key_complete": "Moles of $MnO_4^-$: $mol = ML = (0.1531\\,M)(0.400\\,L) = 0.06124\\,mol$ OR $(0.35\\,M)(0.175\\,L) = 0.06125\\,mol$. Moles of $VO^{2+}$: $mol = (1.9406\\,M)(0.400\\,L) = 0.77624\\,mol$ OR $(3.45\\,M)(0.225\\,L) = 0.77625\\,mol$. Determining the limiting reactant using $MnO_4^- + 9H_2O + 5VO^{2+} + 2OH^- \\to Mn^{2+} + 5V(OH)_4^+$: $0.06124\\,mol\\,MnO_4^-\\times\\frac{1\\,mol\\,Mn^{2+}}{1\\,mol\\,MnO_4^-} = 0.06124\\,mol\\,Mn^{2+}$; $0.77624\\,mol\\,VO^{2+}\\times\\frac{1\\,mol\\,Mn^{2+}}{5\\,mol\\,VO^{2+}} = 0.155248\\,mol\\,Mn^{2+}$. Limiting reactant: $MnO_4^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct moles of $MnO_4^-$ (0.06124 or 0.06125 mol, from either the mixed or the initial concentration and volume)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct moles of $VO^{2+}$ (0.77624 or 0.77625 mol, from either the mixed or the initial concentration and volume)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying $MnO_4^-$ as the limiting reactant",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "g",
+        "stem": "$MnCO_3$ is a naturally occurring mineral that is typically produced industrially. It is pale pink and water insoluble. How many grams of $MnCO_3$ solid could be produced (in grams) from the reaction? Hint: assume all the $Mn^{2+}$ from parts (e) and (f) are converted into $MnCO_3$.",
+        "key_complete": "$MnCO_3 = Mn^{2+} + CO_3^{2-}$; $0.06124\\,mol\\,Mn^{2+}\\times\\frac{1\\,mol\\,MnCO_3}{1\\,mol\\,Mn^{2+}}\\times\\frac{114.9469\\,g\\,MnCO_3}{1\\,mol\\,MnCO_3} = 7.0393\\,g\\,MnCO_3$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the moles of $Mn^{2+}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct numerical answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "A metal-aquo complex like $Al(H_2O)_6^{3+}$ will undergo an acid-base reaction within its aqueous solution. Use the chemical equation below to answer parts a, b, and c. $Al(H_2O)_6^{3+} + H_2O \\Leftrightarrow H_3O^+ + Al(H_2O)_5(OH)^{2+}$",
+    "total_point": 13,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Identify the acid, base, conjugate acid, and conjugate base.",
+        "key_complete": "Acid: $Al(H_2O)_6^{3+}$; Base: $H_2O$; Conjugate Acid: $H_3O^+$; Conjugate Base: $Al(H_2O)_5(OH)^{2+}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "completely correct answer (all four identified correctly), no partial credit",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Suppose the $K_a$ value of $Al(H_2O)_6^{3+}$ is $1.4\\times10^{-5}$ what will the $pK_b$ value of its conjugate base be? (At 25°C)",
+        "key_complete": "$K_b = \\frac{K_w}{K_a} = \\frac{1.0\\times10^{-14}}{1.4\\times10^{-5}} = 7.14285714\\times10^{-10}$; $pK_b = -\\log K_b = 9.146128036$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct use of $K_w$ equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "If there's a 250 mL aqueous solution containing only 1.6 mol of $Al(H_2O)_6^{3+}$ initially, what will the pH value of the solution be after the equilibrium is established. (Remember: the $K_a$ value of $Al(H_2O)_6^{3+}$ is small)",
+        "key_complete": "$[Al(H_2O)_6^{3+}] = \\frac{1.6\\,mol}{0.25\\,L} = 6.4\\,M$; $[H_3O^+] = 0.009465728\\,M$; $pH = -\\log[H_3O^+] = 2.023845979$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $[Al(H_2O)_6^{3+}]$ and $[H_3O^+]$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "If given that the structure of $Al(H_2O)_6^{3+}$ is octahedral, using the hybridization theory, what would be the hybridization state of the central Aluminum (ex.: sp, $sp^2$, $sp^3$, etc.)? Also, what are the atomic orbitals used to produce the hybridized orbitals?",
+        "key_complete": "Hybridization state: $d^2sp^3$. The atomic orbitals in aluminum used to produce the hybridized orbitals: 1×3s orbital, 3×3p orbitals, and 2×3d orbitals.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct hybridization state $d^2sp^3$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct atomic orbitals: 1×3s, 3×3p, and 2×3d",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "There are many other similar molecules like $Al(H_2O)_6^{3+}$. Another example of a metal-aquo complex is $Fe(H_2O)_6^{3+}$.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write an electron configuration for Fe.",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^6$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct electron configuration $1s^22s^22p^63s^23p^64s^23d^6$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "If given that the structure of $Fe(H_2O)_6^{3+}$ is also octahedral, identify the atomic orbitals used to form the hybridized orbitals of the central iron.",
+            "key_complete": "The atomic orbitals used to produce the hybridized orbitals: 1×4s orbital, 3×4p orbitals, and 2×4d orbitals.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct number of atomic orbitals (6 total)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct atomic orbitals (1×4s, 3×4p, 2×4d)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "f",
+        "stem": "When you dissolve a compound that contains an iron (III) ion into the water, the color of the solution is determined by multiple complexes that are related to the iron (III) ion. One of the major complexes that determines the color of the solution is $[Fe(H_2O)_5(OH)]^{2+}$ which is formed through the following reaction: $Fe(H_2O)_6^{3+}(aq) \\Leftrightarrow [Fe(H_2O)_5(OH)]^{2+}(aq) + H^+(aq)$. Knowing that $Fe(H_2O)_6^{3+}$ has a light, pale violet color, and $[Fe(H_2O)_5(OH)]^{2+}$ has an orange color. Explain why the solution containing iron (III) ions shows a color of yellow (when diluted) and orange (when concentrated). How will the color of the solution change if the concentration of $Fe(H_2O)_6^{3+}$ increases?",
+        "key_complete": "The solution containing iron (III) shows a color of yellow and orange because the color of the $[Fe(H_2O)_5(OH)]^{2+}$ ion masks the color of $Fe(H_2O)_6^{3+}$. If the concentration of $Fe(H_2O)_6^{3+}$ increases, according to Le Chatelier Principle, the equilibrium will shift to the right which causes more $[Fe(H_2O)_5(OH)]^{2+}$ being produced, so the solution will have a more concentrated orange color.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the color of $[Fe(H_2O)_5(OH)]^{2+}$ masks the color of $Fe(H_2O)_6^{3+}$, or that $[Fe(H_2O)_5(OH)]^{2+}$ is present in a higher concentration",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating the solution will be a more concentrated orange color",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning Le Chatelier Principle",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "The following molecule, Compound D, is deficient in Parkison's Disease patients. One of the major hurdles of treating Parkinson's Disease is transporting Compound D into the brain due to the Blood Brain Barrier, a semipermeable layer of endothelial cells that blocks access to many different solutes.",
+    "total_point": 12,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Compound D has 62.5% C, 7.21% H, 9.10% N, and 20.8% O. It has a molar mass of 153.18 g/mol. Write the molecular formula for compound D.",
+        "key_complete": "For 100 g of Compound D (Dopamine): $62.5\\,g\\,C\\times\\frac{1\\,mol\\,C}{12.011\\,g\\,C} = 5.20\\,mol\\,C$; $7.21\\,g\\,H\\times\\frac{1\\,mol\\,H}{1.008\\,g\\,H} = 7.15\\,mol\\,H$; $9.10\\,g\\,N\\times\\frac{1\\,mol\\,N}{14.01\\,g\\,N} = 0.65\\,mol\\,N$; $20.8\\,g\\,O\\times\\frac{1\\,mol\\,O}{15.999\\,g\\,O} = 1.30\\,mol\\,O$. $5.20\\,mol\\,C/0.65 = 8\\,C$; $7.21\\,mol\\,H/0.65 = 11\\,H$; $0.65\\,mol\\,N/0.65 = 1\\,N$; $1.30\\,mol\\,O/0.65 = 2\\,O$. Compound D (dopamine) formula: $C_8H_{11}NO_2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly determining the number of moles of each of the elements",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "dividing each of the number of moles by the smallest number of moles (moles of N)",
+              "point": 2
+            }
+          ],
+          [
+            {
+              "key": "correct final formula $C_8H_{11}NO_2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "The structure of an organic molecule similar to Compound D is given below. This molecule is called Compound B. <img alt='structural formula of benzene: a six-membered carbon ring with alternating single and double bonds and one H on each carbon'> What is the hybridization of the carbons in the ring? Hint: they all have the same one.",
+        "key_complete": "$sp^2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct hybridization $sp^2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Draw any resonance structures for Compound B.",
+        "key_complete": "<img alt='two Kekulé structures of benzene, labeled I and II, with the alternating double bonds in opposite positions, connected by a double-headed resonance arrow'> Note: both points can be obtained if the student draws one correct hybrid resonance structure with dashed lines around the inside of the ring at every bond.",
+        "key_breakdown": [
+          [
+            {
+              "key": "both resonance structures drawn correctly",
+              "point": 2
+            },
+            {
+              "key": "one correct hybrid resonance structure with dashed lines around the inside of the ring at every bond",
+              "point": 2
+            },
+            {
+              "key": "only one resonance structure drawn correctly",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The Gibbs Free Energy of formation of Compound B is -113.90 kJ/mol. Calculate the equilibrium constant (K) at 298.15 K.",
+        "key_complete": "$\\Delta G = -RT\\ln K$; $-113.90\\,kJ/mol = -8.3145\\,JK^{-1}mol^{-1}\\times298.15\\,K\\times\\ln(K)$; $K = 9.0018\\times10^{19}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct equation $\\Delta G = -RT\\ln K$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct unitless final answer (reporting K with units is conceptually incorrect)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "The enthalpy of formation of Compound B is -292.75 kJ/mol. Calculate the entropy of formation of the compound.",
+        "key_complete": "$\\Delta G = \\Delta H - T\\Delta S$; $-113.90\\,kJ/mol = -292.75\\,kJ/mol - 298.15\\,K\\,\\Delta S$; $\\Delta S = -599.86\\,J/mol = -0.59986\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct equation $\\Delta G = \\Delta H - T\\Delta S$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (may report in either J/mol or kJ/mol)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "The ionic compound cesium chloride has the formula CsCl. In this question, you will try to determine the heat of formation of CsCl using given thermodynamic data.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The heat of formation of a compound is defined to be the enthalpy change of producing one mole of that compound from its constituent elements, all in their most stable states under standard temperature and pressure. For CsCl, write out the chemical equation that describes this process, INCLUDING physical states.",
+        "key_complete": "$Cs_{(s)} + \\frac{1}{2}Cl_{2(g)} \\to CsCl_{(s)}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct equation $Cs_{(s)} + \\frac{1}{2}Cl_{2(g)} \\to CsCl_{(s)}$ (the coefficients must be as shown, with only one mole of CsCl(s) produced by the definition of a heat of formation reaction)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Hess's law can be used to predict the enthalpy change of this reaction by following a different path from reactants to products. As long as this new path starts and ends with the same compounds, it should give an accurate value for the enthalpy of the overall reaction. The steps in the new path are described below. Under each statement, write out the physical/chemical equation describing that step, INCLUDING physical states.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "To start, turn 1 mole of $Cs_{(s)}$ into $Cs_{(g)}$",
+            "key_complete": "$Cs_{(s)} \\to Cs_{(g)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $Cs_{(s)} \\to Cs_{(g)}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Then, remove one electron each from this 1 mole of $Cs_{(g)}$",
+            "key_complete": "$Cs_{(g)} \\to Cs^+_{(g)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $Cs_{(g)} \\to Cs^+_{(g)}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Then, split $Cl_{2(g)}$ into 1 mole of Cl",
+            "key_complete": "$\\frac{1}{2}Cl_{2(g)} \\to Cl_{(g)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $\\frac{1}{2}Cl_{2(g)} \\to Cl_{(g)}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "Add an electron to each of this 1 mole of Cl atoms",
+            "key_complete": "$Cl_{(g)} + e^- \\to Cl^-_{(g)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $Cl_{(g)} + e^- \\to Cl^-_{(g)}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "v",
+            "stem": "Bring together the gas-phase Cs ions and Cl ions (one mole of each) to form 1 mole of $CsCl_{(s)}$",
+            "key_complete": "$Cs^+_{(g)} + Cl^-_{(g)} \\to CsCl_{(s)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $Cs^+_{(g)} + Cl^-_{(g)} \\to CsCl_{(s)}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "The enthalpies of the above processes are given below. Under each enthalpy value given, write the Roman numeral (i, ii, iii, iv, or v) of the reaction from the previous problem that describes that enthalpy value. If any enthalpy value does not describe an above process, write NONE.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Electron Affinity of chlorine atom: -349 kJ/mol",
+            "key_complete": "iv",
+            "key_breakdown": [
+              [
+                {
+                  "key": "iv",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Heat of sublimation of cesium metal: $7.82\\times10^4$ J/mol",
+            "key_complete": "i",
+            "key_breakdown": [
+              [
+                {
+                  "key": "i",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "First ionization energy of cesium metal: 375.7 kJ/mol",
+            "key_complete": "ii",
+            "key_breakdown": [
+              [
+                {
+                  "key": "ii",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "Lattice energy of $CsCl_{(s)}$: -633 kJ/mol",
+            "key_complete": "v",
+            "key_breakdown": [
+              [
+                {
+                  "key": "v",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "v",
+            "stem": "Bond energy of $Cl_{2(g)}$ gas: 243 kJ/mol",
+            "key_complete": "iii",
+            "key_breakdown": [
+              [
+                {
+                  "key": "iii",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Calculate the enthalpy of formation of CsCl.",
+        "key_complete": "$\\Delta H = -349\\,\\frac{kJ}{mol} + 78.2\\,\\frac{kJ}{mol} + 375.7\\,\\frac{kJ}{mol} - 633\\,\\frac{kJ}{mol} + \\frac{1}{2}\\left(243\\,\\frac{kJ}{mol}\\right)$; $\\Delta H = -406.6\\,\\frac{kJ}{mol}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "taking half of the value given for the bond energy of $Cl_2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "You decide to prepare some CsCl using cesium metal and chlorine gas. You start with 1.37 grams of cesium metal (132.91 g/mol) and 0.008 L of chlorine gas (at 1 atm, 273 K, 22.4 M). Determine the limiting reagent in this case and calculate the theoretical yield (in grams) for CsCl.",
+        "key_complete": "$n(Cs) = \\frac{1.37\\,g}{132.91\\,g/mol} \\approx 0.0103\\,mol$; $n(Cl_2) = 0.008\\,L\\times22.4\\,mol/L = 0.1792\\,mol$. Cesium metal is the limiting reagent. $n(CsCl) = n(Cs) = 0.0103\\,mol$; $m(CsCl) = 0.0103\\,mol\\times168.363\\,g/mol \\approx 1.735\\,g$",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing the calculations for finding the moles of each reactant",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "determining that the limiting reactant is cesium metal",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct theoretical yield",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "7",
+    "stem": "Acid rain occurs when compounds such as sulfur dioxide ($SO_2$) and nitrogen oxides ($NO_x$) are released into the atmosphere and fall back down to the ground through precipitation.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Investigate the following properties of nitrogen gas ($N_2$).",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Draw the Lewis structure of $N_2$ and indicate non-zero formal charges, if any.",
+            "key_complete": "<img alt='Lewis structure of N2: two N atoms joined by a triple bond, with one lone pair on each nitrogen'> No formal charges.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct Lewis structure (triple bond, one lone pair on each nitrogen)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "indicating no formal charges",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "State the VSEPR molecular shape, polarity, and N-N bond angle",
+            "key_complete": "Shape: Linear; Polarity: Nonpolar; N-N Bond Angle: 180°",
+            "key_breakdown": [
+              [
+                {
+                  "key": "shape: linear",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "polarity: nonpolar",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "N-N bond angle: 180°",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "iii",
+            "stem": "If multiple $N_2$ molecules are placed in the same container, what would the dominating intermolecular interactions be? No justification is required.",
+            "key_complete": "Dispersion forces / London dispersion forces / Instantaneous dipole - induced dipole forces / Van der Waals forces",
+            "key_breakdown": [
+              [
+                {
+                  "key": "dispersion forces (accept London dispersion forces, instantaneous dipole - induced dipole forces, or Van der Waals forces)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Nitrogen gas will not react with oxygen gas unless in conditions of high temperature. Based on the Lewis structure, predict the reasoning for this.",
+        "key_complete": "Nitrogen gas has a very stable structure due to its triple bond, which means it has a high bond strength. Therefore, it will take a lot of energy to break the bond to get the nitrogen to be able to react.",
+        "key_breakdown": [
+          [
+            {
+              "key": "relating the triple bond to bond strength",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "relating bond strength to ability to react",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Nitrogen monoxide, on the other hand, reacts readily in the presence of oxygen to produce nitrogen dioxide, which then reacts with water to produce both nitrous and nitric acid. Write two separate balanced equations describing this process (one for the production of nitrogen dioxide, one for the production of nitrous and nitric acid). State symbols are not necessary. Hint: these are irreversible reactions.",
+        "key_complete": "Production of nitrogen dioxide: $2NO + O_2 \\to 2NO_2$. Production of Nitrous and Nitric Acid: $H_2O + 2NO_2 \\to HNO_2 + HNO_3$. Note: full credit can be received if the coefficients are a constant multiple of the ones shown here.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation for the production of nitrogen dioxide $2NO + O_2 \\to 2NO_2$ (or a constant multiple)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct balanced equation for the production of nitrous and nitric acid $H_2O + 2NO_2 \\to HNO_2 + HNO_3$ (or a constant multiple)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Nitrous acid is considered a weak acid. What would be the pOH of a 0.75 M nitrous acid solution, given that its $K_a = 7.2\\times10^{-4}$? Use an ICE table and show all of your work.",
+        "key_complete": "ICE table for $HNO_2 + H_2O \\leftrightarrow H_3O^+ + NO_2^-$: I: 0.75 M, 0, 0; C: -x, +x, +x; E: 0.75 - x, x, x. $K_a = [H_3O^+][NO_2^-]/[HNO_2]$; $7.2\\times10^{-4} = \\frac{(x)(x)}{0.75 - x}$. Quadratic Formula: $(7.2\\times10^{-4})(0.75 - x) = x^2$; $5.4\\times10^{-4} - (7.2\\times10^{-4})x = x^2$; $x^2 + (7.2\\times10^{-4})x - (5.4\\times10^{-4}) = 0$; a = 1, b = $7.2\\times10^{-4}$, c = $-5.4\\times10^{-4}$; $x = \\frac{-b\\pm\\sqrt{b^2-4ac}}{2a} = \\frac{-(7.2\\times10^{-4})\\pm\\sqrt{(7.2\\times10^{-4})^2-4(1)(-5.4\\times10^{-4})}}{2(1)}$; $x = 0.02288$ or $x = -0.2360$. Therefore, the logical x is $x = 0.02288$. $[H_3O^+] = 0.02288\\,M$; $pH = -\\log[H_3O^+] = -\\log[0.02288] = 1.64$; $pOH = 14 - pH = 14 - 1.64 = 12.36$. Note: the student can have any acid and any conjugate base written down and still receive full credit (i.e. no credit is awarded for the chemical equation or the species used).",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct expression with $K_a$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using the quadratic formula",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct x value",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (pOH = 12.36)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Nitric acid from acid rain is known to dissolve limestone (calcium carbonate) upon reaction. If a 0.05 mL raindrop with 0.005 M nitric acid hits a 1 gram limestone pebble, what is the volume of the gas produced (in liters), assuming standard temperature and pressure conditions? Use the following chemical equation. $CaCO_3 + 2HNO_3 \\to Ca(NO_3)_2 + H_2O + CO_2$",
+        "key_complete": "Find the limiting reagent: Molar mass of calcium carbonate is 100.1 g/mol. $0.05\\,mL\\times0.005\\,mol\\,HNO_3/1000\\,mL\\times1\\,mol\\,CO_2/2\\,mol\\,HNO_3 = 1.25\\times10^{-7}\\,mol\\,CO_2$; $1\\,g\\times1\\,mol/100.1\\,g\\,CaCO_3\\times1\\,mol\\,CO_2/1\\,mol\\,CaCO_3 = 0.01\\,mol\\,CO_2$. Therefore $HNO_3$ is the limiting reagent and $1.25\\times10^{-7}\\,mol\\,CO_2$ is produced. At STP, 1 mol of gas occupies 22.4 L of volume: $1.25\\times10^{-7}\\,mol\\,CO_2\\times22.4\\,L/1\\,mol = 2.8\\times10^{-6}\\,L\\,CO_2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "determining that the limiting reagent is $HNO_3$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final volume of $CO_2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "One way to combat the effects of acid rain is to utilize a \\\"buffer\\\" such as magnesium. What is the minimum amount of grams of magnesium needed to neutralize the raindrop described in Part E? Use the following chemical equation. $2HNO_3 + Mg \\to Mg(NO_3)_2 + H_2$",
+        "key_complete": "The minimum amount of grams Mg will be the exact amount that will completely react with all the $HNO_3$. $0.05\\,mL\\times\\frac{0.005\\,mol\\,HNO_3}{1000\\,mL}\\times\\frac{1\\,mol\\,Mg}{2\\,mol\\,HNO_3} = 1.25\\times10^{-7}\\,mol\\,Mg$; $1.25\\times10^{-7}\\,mol\\,Mg\\times\\frac{24.31\\,g\\,Mg}{1\\,mol\\,Mg} = 3.04\\times10^{-6}\\,g\\,Mg$",
+        "key_breakdown": [
+          [
+            {
+              "key": "solving for the moles of Mg",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final mass of Mg in grams",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  }
+]
