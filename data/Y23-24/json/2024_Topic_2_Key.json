@@ -1,0 +1,995 @@
+[
+  {
+    "part": "1",
+    "stem": "DNA (deoxyribonucleic acid) is the 'coding system' of life, writing the instructions for the production, use, and export of life's biomolecules through the arrangement of four letters (A, G, C, and T). The letters of this code correspond to the nitrogenous bases represented by the following chemical structures. Note that the bond from N to the box with the name of the base represents a N–C bond. <img alt='structures of the four nitrogenous bases Adenine, Guanine, Cytosine, and Thymidine, each attached through a ring N to a black box with its name'>",
+    "total_point": 26,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Show all lone pairs on nitrogen and oxygen atoms.",
+        "key_complete": "<img alt='the four bases with all lone pairs drawn: one lone pair on every nitrogen (including the NH2 and N–H nitrogens and the N attached to the box) and two lone pairs on every carbonyl oxygen (guanine C=O, cytosine C=O, both thymidine C=O)'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "all lone pairs correct for adenine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "all lone pairs correct for guanine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "all lone pairs correct for cytosine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "all lone pairs correct for thymidine",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Circle the lone pairs involved in resonance.",
+        "key_complete": "<img alt='lone pairs circled as involved in resonance: adenine – the NH2 nitrogen and the ring N attached to the box; guanine – the ring N attached to the box, the ring N–H, and the NH2 nitrogen; cytosine – the NH2 nitrogen and the ring N attached to the box; thymidine – the ring N–H and the ring N attached to the box'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "resonance lone pairs correctly circled for adenine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "resonance lone pairs correctly circled for guanine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "resonance lone pairs correctly circled for cytosine",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "resonance lone pairs correctly circled for thymidine",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Label the hybridization of each carbon(s).",
+        "key_complete": "The methyl carbon of thymidine is $sp^3$; all other carbons are $sp^2$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "carbon hybridizations correct for adenine (all $sp^2$)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "carbon hybridizations correct for guanine (all $sp^2$)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "carbon hybridizations correct for cytosine (all $sp^2$)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "carbon hybridizations correct for thymidine (methyl carbon $sp^3$, all other carbons $sp^2$)",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The nitrogenous bases in DNA hydrogen bond with each other to form a double-stranded superstructure. This process of forming double-stranded DNA is called hybridization (distinct from the linear combination of atomic orbitals). In the early 1950s, James Watson, Francis Crick, and Rosalynd Franklin performed pioneering research that culminated in the discovery that AT (adenine-thymine) and GC (guanine-cytosine) base pairs are exclusive. This Watson-Crick-Franklin model explains how both strands of double-stranded DNA can encode the same information.",
+        "total_point": 17,
+        "children": [
+          {
+            "part": "i",
+            "stem": "What is hydrogen bonding?",
+            "key_complete": "An attractive interaction between a hydrogen atom that is bound to a highly electronegative atom (F, O, N) and another F, O, or N atom.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "explanation of hydrogen bonding as an attractive interaction between a hydrogen atom bound to a highly electronegative atom and another highly electronegative atom",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "specifying that the highly electronegative atoms involved in hydrogen bonding are F, O, or N",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "The following figure illustrates the hybridization of DNA as an equilibrium between individual DNA strands A and B and the double-stranded DNA C. <img alt='single DNA strand A (blue) + single DNA strand B (red) ⇌ double-stranded DNA C, with $K_{eq} \\gg 1$ on the forward arrow and $K_{eq} = \\frac{[C]}{[A][B]} \\approx 10{,}000$'> Briefly explain the significance of the equilibrium constant, considering the position of the equilibrium and the relative rates of the forward and reverse reactions.",
+            "key_complete": "The equilibrium lies far to the right. The rate of the forward reaction is significantly greater than the rate of the reverse reaction.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that the equilibrium lies far to the right",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that the rate of the forward reaction is significantly greater than the rate of the reverse reaction",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Categorize the following arguments as describing entropy vs enthalpy and favoring single-stranded (ss) vs double-stranded (ds) DNA in the following table. Multiple arguments may occupy the same cell. Argument E has been categorized in the table as an example. 1. Argument A: Single-stranded DNA is more flexible than double-stranded DNA. 2. Argument B: Hydrogen bonding between DNA bases and each other. 3. Argument C: Hydrogen bonding between DNA bases and water 4. Argument D: Van der Waals interactions between stacked bases (imagining DNA as a twisted ladder, these interactions are between adjacent rungs of the ladder). 5. Argument E: Purging of water from between bases (a process known as the hydrophobic effect). <img alt='table with columns Favors ssDNA and Favors dsDNA and rows Enthalpic Argument and Entropic Argument; E is already placed in Entropic / Favors dsDNA'>",
+            "key_complete": "Enthalpic Argument: Favors ssDNA – C; Favors dsDNA – B, D. Entropic Argument: Favors ssDNA – A; Favors dsDNA – E (given).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Argument A categorized as entropic, favoring ssDNA",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "Argument B categorized as enthalpic, favoring dsDNA",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "Argument C categorized as enthalpic, favoring ssDNA",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "Argument D categorized as enthalpic, favoring dsDNA",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "iv",
+            "stem": "Provide a brief rationale for your categorization of these thermodynamic arguments. Argument E has been rationalized for you as an example. Argument E: The 'interior' of DNA is hydrophobic and thus causes water to form an ordered framework around it. Forming a double-strand purges water from the interior, disrupting this ordered framework and causing an increase in entropy.",
+            "key_complete": "Argument A: Since dsDNA is more rigid, it is more ordered, decreasing entropy. Argument B: The formation of hydrogen bonds between DNA strands and each other are stabilizing and associated with a decrease in enthalpy. Argument C: The formation of hydrogen bonds between DNA strands and water are stabilizing and associated with a decrease in enthalpy. Argument D: Van der Waals interactions between 'rungs' of the DNA 'ladder' are stabilizing and associated with a decrease in enthalpy. Note: -0.5 points for each incorrect rationale.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct rationale for Argument A (dsDNA is more rigid/ordered, decreasing entropy)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct rationale for Argument B (hydrogen bonds between DNA strands are stabilizing, decreasing enthalpy)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct rationale for Argument C (hydrogen bonds between DNA and water are stabilizing, decreasing enthalpy)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct rationale for Argument D (Van der Waals interactions between stacked bases are stabilizing, decreasing enthalpy)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "v",
+            "stem": "Explain qualitatively why the increase in entropy seen with argument E favors dsDNA.",
+            "key_complete": "$\\Delta G = \\Delta H - T\\Delta S$. Increase in entropy will decrease $\\Delta G$. $\\Delta G = -RT\\ln K_{eq}$. A decrease in $\\Delta G$ results in a larger $K_{eq}$. A larger $K_{eq}$ causes the equilibrium to shift towards the formation of double-stranded DNA, so dsDNA is favored.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating $\\Delta G = \\Delta H - T\\Delta S$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that an increase in entropy will decrease $\\Delta G$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating $\\Delta G = -RT\\ln K_{eq}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that a decrease in $\\Delta G$ results in a larger $K_{eq}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that a larger $K_{eq}$ shifts the equilibrium towards the formation of double-stranded DNA, so dsDNA is favored",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 5
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "A common technique in cancer research is the polymerase chain reaction (PCR) that allows for the exponential amplification of a particular DNA sequence of interest. PCR cycles between several temperatures to separate (\"melt\") the strands, join (\"anneal\") the strands, and provide the optimal conditions for the enzymatic synthesis of new DNA. The specifics of the PCR protocol are not important for this question, though.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Sequences rich in G (guanine) and C (cytosine) bases relative to A (adenine) and T (thymine) bases require a higher \"melting\" temperature. Explain this observation.",
+            "key_complete": "G-C pair has more hydrogen bonds than A-T pair: G (guanine) and C (cytosine) bases use three hydrogen bonds to achieve canonical Watson-Crick-Franklin base-pairing while A (adenine) and T (thymidine) only use two hydrogen bonds. More hydrogen bonds in the G-C base pair makes it stronger, requiring a higher energy input to break the bonds, thereby resulting in a higher melting temperature for sequences rich in G and C bases compared to those rich in A and T bases.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "saying that G-C pair has more hydrogen bonds than A-T pair",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "saying that more hydrogen bonds in the G-C base pair makes it stronger, requiring a higher energy input to break the bonds, thereby resulting in a higher melting temperature for sequences rich in G and C bases compared to those rich in A and T bases",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Given the following DNA sequences: Sequence A: ATATCGCGATCGATAGCGCTA; Sequence B: GCATCGCGATCGATCGATCGC. Calculate the % GC content for sequence A and sequence B.",
+            "key_complete": "Sequence A: 47.62%; Sequence B: 61.90%",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Sequence A: 47.62%",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "Sequence B: 61.90%",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "Calicheamicin is a natural product that is synthesized by the bacterium Micromonospora echinospora. Calicheamicin is a highly toxic compound that has been used in cancer therapy for over a decade; more specifically, calicheamicin has been developed to specifically target solid acute myeloid leukemia (AML) tumors. The toxicity of calicheamicin compounds derives from its ability to bind to the minor groove of DNA strands and upon cyclization of its enediyne, generate a highly reactive diradical that can ultimately cause double stranded DNA breaks. <img alt='skeletal structure of calicheamicin: an iodinated, methoxylated aryl thioester linked to a chain of sugar rings (one bearing a hydroxylamine N–O linkage and one bearing an ethylamino group), attached to a bicyclic enediyne core with a methyl trisulfide side chain, a hydroxyl, a ketone carbonyl, and a methyl carbamate'>",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Identify the following functional groups within calicheamicin: i. Draw a triangle around a thioester ii. Draw two circles around two sugars iii. Draw a box around a carbonyl",
+        "key_complete": "<img alt='calicheamicin structure with a triangle around the aryl C(=O)–S thioester, circles around sugar rings (any two of the five sugar rings), and a box around the ketone C=O on the enediyne core'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "triangle drawn around a thioester",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "first circle correctly drawn around a sugar",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "second circle correctly drawn around a sugar",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "box drawn around a carbonyl",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "One of the driving factors of the cyclization of the enediyne into benzene is the formation of an aromatic compound. Define aromaticity.",
+        "key_complete": "Aromaticity is a characteristic exhibited by fully conjugated planar ring molecules, where their resonance stabilization is stronger than their fully conjugated linear counterparts. This heightened stabilization arises from the delocalization of $\\pi$ electrons.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning fully conjugated planar ring molecules",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning that stabilization arises from the delocalization of $\\pi$ electrons",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The enediyne on calicheamicin can undergo a reaction known as the Bergman cyclization to become the diradical benzene (shown below). Propose an arrow pushing mechanism to account for the formation of this structure, where arrows represent movement of electrons. (Hint: Use half arrows to denote the movement of single electrons) <img alt='(Z)-oct-4-ene-2,6-diyne (a cis alkene flanked by two alkynes, each capped with CH3) → 1,4-dimethylbenzene-2,5-diyl diradical, with a single unpaired electron drawn in an sp2 orbital on each of the two ring carbons'>",
+        "key_complete": "<img alt='Bergman cyclization mechanism: single-electron (fishhook) half arrows move one electron from each alkyne π bond toward each other to form the new C–C bond between the two inner alkyne carbons, and the remaining single electrons move outward to the outer alkyne carbons, giving the 1,4-diradical benzene'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct arrow pushing mechanism using half (fishhook) arrows to form the diradical benzene",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Upon the formation of the highly reactive diradical benzene, calicheamicin is able to induce double stranded DNA breaks. Let's say, upon attempting to repair one of the double stranded breaks caused by calicheamicin, the cell makes a mistake and causes a mismatched base pair of A→C, instead of A→T. Given the structures of adenosine, cytosine, and thymine below, draw the possible H bonds that can occur between adenosine and cytosine, and the H bonds that can occur between adenosine and thymine: <img alt='structures of adenosine (drawn twice), cytidine, and thymidine (with their sugar rings), arranged as an adenosine–cytosine pair and an adenosine–thymine pair'>",
+        "key_complete": "<img alt='adenosine–cytosine pair: one dashed H bond between an adenine ring N and the cytosine NH2; adenosine–thymine pair: two dashed H bonds, one between the adenine NH2 and a thymine C=O and one between an adenine ring N and the thymine N–H'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct drawing of H bonds in the adenosine–cytosine pair",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct drawing of H bonds in the adenosine–thymine pair",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Given your proposed H-bonds, why does A normally pair with T in DNA?",
+        "key_complete": "A normally pairs with T in DNA because it results in 2 hydrogen bonds between the two nucleotides whereas an adenosine molecule can only form 1 hydrogen bond with cytosine. Adenosine pairing with Thymine results in more stable bonding.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that A can form 2 H-bonds with T",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying that A can only form 1 H-bond with C",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that A-T pair results in more stable bonding",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "Breast cancer is one of the most common death causes in the US. Over 200,000 cases are identified each year. Breast cancer starts from cells within the breast growing out of control. If diagnosed in a timely manner, breast cancer is commonly treated by removing the cancerous breast. According to the Center of Disease Control and Prevention of the United States, the most common cause for breast cancer is inherited mutation in BRC1 and BRC2 genes. A lot of cancer research involves the study of genes and DNA. Genes are sections in DNA that are responsible for encoding protein.",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Propose three biochemical interactions that stabilize the double helix structure of DNA?",
+        "key_complete": "Hydrophobic interaction, Hydrogen bond, ionic interaction, salt bridge, etc.",
+        "key_breakdown": [
+          [
+            {
+              "key": "3 interactions are correct",
+              "point": 4
+            },
+            {
+              "key": "2 interactions are correct",
+              "point": 3
+            },
+            {
+              "key": "1 interaction is correct",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "The alkyne functional group is an important class of organic chemicals that can have many pharmaceutical and industrial uses. To start you off, alkyne is a hydrocarbon molecule consisting of at least one carbon-carbon triple bond. An example of alkyne, as we would discuss here, is called panaxytriol. This is a medicine for alleviating the side effects of chemotherapy. <img alt='skeletal structure of panaxytriol: a terminal vinyl group, a carbon bearing a wedged OH, two conjugated C≡C triple bonds, a CH2, then two adjacent carbons each bearing a wedged OH (one OH down, one OH up), followed by a heptyl chain; an arrow points at the carbon bearing the upper OH'> Indicate what type of the carbon this is as pointed by the arrow. Circle one answer from (primary/secondary/tertiary).",
+        "key_complete": "secondary",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling secondary",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Typically, if a strong nucleophile is present in the solution of alkyl halide, a reaction called nucleophilic substitution reaction will occur via an $S_N2$ mechanism. However, for this panaxytriol molecule above, nucleophilic substitution reaction will not take place. Explain your reasoning in no more than 3 sentences.",
+        "key_complete": "$OH^-$ is not a good leaving group.",
+        "key_breakdown": [
+          [
+            {
+              "key": "saying that $OH^-$ is not a good leaving group",
+              "point": 2
+            },
+            {
+              "key": "saying that the molecule is too bulky",
+              "point": 1.5
+            },
+            {
+              "key": "saying that this is not an alkyl halide",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "There exists one way that you can activate the $S_N2$ nucleophilic substitution reaction for this molecule. Write it out briefly. (Hint: Consider attempting to make a better nucleophile or make a better electrophile.)",
+        "key_complete": "Rubric: Answers containing \"Adding acid\" will receive full credit. Answers containing \"Use a stronger nucleophile\" will receive 1 pt. Answers containing \"Use a stronger electrophile\" will receive 0.5 pt.",
+        "key_breakdown": [
+          [
+            {
+              "key": "answer containing \"Adding acid\"",
+              "point": 2
+            },
+            {
+              "key": "answer containing \"Use a stronger nucleophile\"",
+              "point": 1
+            },
+            {
+              "key": "answer containing \"Use a stronger electrophile\"",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Reflect back to your answer in part b, and observe the structure of this molecule. Assuming the condition in part d is fulfilled, which carbon pointed by the arrow is the site where the substitution reaction is going to happen? Circle the top or bottom arrow. <img alt='panaxytriol structure with two arrows: a top arrow pointing at the carbon bearing the downward OH, and a bottom arrow pointing at the carbon bearing the upward OH'>",
+        "key_complete": "bottom",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling \"bottom\"",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Males can also develop breast cancer. In the past few decades, the incidence of male breast cancer rose by 40% (Noone et al., 2018). A key piece of information discovered by researchers was the decline in levels of androgen (a male hormone) and abnormal increase levels of estrogen. Here the structure of androgen: <img alt='steroid skeleton of an androgen (testosterone propionate): four fused rings with an enone (C=O) in ring A, two angular methyl groups, and a propanoate ester on the five-membered ring'> Androgens have a fairly complicated structure, but we are going to focus only on one part of this structure. As you may have noted, the top right end of the molecule is a carboxylic acid. In organic chemistry, we have many different methods to synthesize carboxylic acids. One of the most commonly-used methods, and a price-friendly one, is cleaving alkenes to obtain a carboxylic acid. Here, we will provide you with a structure, a cyclohexene, and $KMnO_4$ that you could work on to produce a carboxylic acid using a cyclohexene. Please fill in an electron-pushing mechanism using arrows to show how carboxylic acid is produced using these two molecules? <img alt='cyclohexene and potassium permanganate (O=Mn(=O)(=O)–O⁻ K⁺)'> Standard Conventions of drawing electron-pushing mechanism: A fish-hooked arrow indicates the movement of one electron, while a full arrow indicates the movement of an electron pair (2 e-). Illustration shown below, please look carefully and use the correct arrow for your intention and for the correct mechanism. <img alt='single electron arrow (one-barbed fishhook head) and electron pair arrow (two-barbed head), with the tail marking where the electron(s) start out and the head where they wind up'> Illustrations from: Oregon State University Website: https://sites.science.oregonstate.edu/~gablek/CH334/Chapter2/elec_push.html <img alt='reaction scheme without arrows: cyclohexene + MnO4⁻ → cyclic manganate ester (5-membered ring with two O bonded to Mn) → hexanedial + H2O → hydrated aldehyde alkoxide (C(H)(OH)O⁻) + MnO4⁻ → O–MnO3(OH) ester intermediate → 6-oxohexanoic acid'>",
+        "key_complete": "<img alt='mechanism scheme with red curved arrows: the cyclohexene C=C π electrons attack an Mn=O oxygen while another Mn=O oxygen attacks back to form the 5-membered cyclic manganate ester; arrows in the ester cleave the C–C bond to give hexanedial; water attacks an aldehyde carbonyl to give the hydrate, whose O⁻ attacks Mn of another MnO4⁻; in the resulting O–Mn ester, the C–H electrons form the C=O while the O–Mn bond breaks toward Mn, giving 6-oxohexanoic acid'> -If lone pair electrons were omitted, as long as charges are correctly shown, no credit will be deducted.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct mechanism and correct product produced (full credit)",
+              "point": 4
+            },
+            {
+              "key": "correct mechanism, correct product, but the 5-membered ring did not show up",
+              "point": 3
+            },
+            {
+              "key": "cleaves the double bond and shows another $MnO_4^-$ will attack from below but failed to show the final product",
+              "point": 3
+            },
+            {
+              "key": "forms a five-membered ring and cleaves the double bond but not the final product",
+              "point": 2
+            },
+            {
+              "key": "draws out the mechanism from two separate chemicals to the formation of a 5-membered ring (the 3rd step in the mechanism above)",
+              "point": 2
+            },
+            {
+              "key": "did not draw any arrows, but obtained the final product directly",
+              "point": 2
+            },
+            {
+              "key": "did not draw any arrows, obtained the 5-membered ring but not the product",
+              "point": 1
+            },
+            {
+              "key": "did not draw any arrows, desired products and intermediates are not formed",
+              "point": 0
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "g",
+        "stem": "What other functional group along with the carboxylic acid will be produced in this reaction?",
+        "key_complete": "Aldehyde",
+        "key_breakdown": [
+          [
+            {
+              "key": "aldehyde",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Extracellular acidity is a common feature of many solid tumors, similar to hypoxia. This feature develops due to increased metabolic reprogramming and the use of glycolysis and lactic acid fermentation to provide enough energy to the rapidly proliferating tumor cells.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write the chemical equation of the acid dissociation reaction for lactic acid given the following chemical formula of lactic acid: $CH_3CH(OH)COOH$.",
+        "key_complete": "$CH_3CH(OH)COOH_{(aq)} + H_2O_{(l)} \\to CH_3CH(OH)COO^-_{(aq)} + H_3O^+_{(aq)}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct chemical equation",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "If the pH of a 1.1 M solution of lactic acid at equilibrium is measured to be 1.91, calculate the acid dissociation constant of lactic acid.",
+        "key_complete": "ICE table for $CH_3CH(OH)COOH_{(aq)} + H_2O_{(l)} \\to CH_3CH(OH)COO^-_{(aq)} + H_3O^+_{(aq)}$: I: 1.1, 0, 0; C: -x, +x, +x; E: ~1.1, x, x. $K_a = \\frac{[CH_3CH(OH)COO^-][H_3O^+]}{[CH_3CH(OH)COOH]} = \\frac{x^2}{1.1}$; $x = 10^{-1.91} = 0.01240967364$; $K_a = 1.4\\times10^{-4}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using the ICE table",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obtaining the correct x",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "Imagine that a physician is able to find the pH of the ventricular space in a patient's brain who has been diagnosed with brain cancer. If the pH is 5.6, calculate the value of $[OH^-]$.",
+        "key_complete": "$pOH = 14 - pH = 14 - 5.6 = 8.4$; $[OH^-] = 10^{-8.4} = 3.98\\times10^{-9}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $pOH$ or correct $[H_3O^+]$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Calculate the concentration of lactic acid using the acid dissociation constant you calculated in part b and the pH value from part c .",
+        "key_complete": "$[H_3O^+] = 10^{-5.6} = 0.00000251188$; $K_a = 0.00000251188^2 / (x - 0.00000251188) = 1.4\\times10^{-4}$; $x = 0.0179\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $[H_3O^+]$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Normal cells have a typical pH of 7.4. What is the difference in concentration in $H^+$ ions between a normal cell and a tumor cell in the brain.",
+        "key_complete": "$10^{-5.6} - 10^{-7.4} = 0.00000251188 - 3.98107171\\times10^{-8} = 0.00000247206\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing work",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer and units",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Current research has explored the potential for sodium bicarbonate to decrease the acidity of the tumor microenvironment. A group of MIT researchers added sodium bicarbonate to the mice's drinking water. They found that reducing the tumor's acidity also reduced metastasis, or the spread of the cancer. For the purposes of this question, you will use sodium hydroxide to achieve the same effect. What is the pH after 50 mL of 5 M $NaOH$ was added to 1 L of the mice's drinking water? Using the concentration of lactic acid you gauged in part d, and the assumption that 1.13 mL of the drinking water will reach the 15 mL of fluid in the ventricular space. Is this sufficient to bring the cells back to their typical pH?",
+        "key_complete": "$[NaOH]$ in drinking water $= 0.05 \\times 5\\,mol / 1.05\\,L = 0.238\\,M$; $0.00113\\,L \\times 0.238\\,M = 0.000269\\,mol$; $[CH_3CH(OH)COOH] = 0.0179\\,M \\times 0.015\\,L = 0.000269\\,mol$. Essentially equivalence point so all acid was converted to its conjugate base: $[CH_3CH(OH)COO^-] = 0.000269\\,mol / 0.16113\\,L = 0.00166\\,M$. $K_b = [OH^-][CH_3CH(OH)COOH]/[CH_3CH(OH)COO^-]$; $7.1\\times10^{-11} = x^2/0.00166$; $x = [OH^-] = 3.43\\times10^{-7}\\,M$; $pOH = -\\log(3.43\\times10^{-7}) = 6.465$; $pH = 14 - 6.465 = 7.535$. Yes.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct moles of NaOH reaching the ventricular space ($0.00113\\,L \\times 0.238\\,M = 0.000269\\,mol$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct moles of lactic acid ($0.0179\\,M \\times 0.015\\,L = 0.000269\\,mol$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct concentration of the conjugate base at the equivalence point ($[CH_3CH(OH)COO^-] = 0.00166\\,M$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the $K_b$ expression ($7.1\\times10^{-11} = x^2/0.00166$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct pH ($pH = 7.535$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "concluding yes, it is sufficient",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "A common way solid tumors can be imaged is through Positron Emission Tomography (PET) scans. As the name suggests, a small amount of radioactive tracer is injected into the patient, and it goes through radioactive decay. The emitted particles are then detected, forming the scan. Carbon-11 is commonly used. It follows the decay: $^{11}C \\to {}^{11}B + \\nu + e^+$ where $\\nu$ is a neutrino and $e^+$ is a positron.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "If $^{15}O$ went through the same decay, give the products.",
+        "key_complete": "$^{15}O \\to {}^{15}N + \\nu + e^+$",
+        "key_breakdown": [
+          [
+            {
+              "key": "$^{15}N$ product",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "other products ($\\nu + e^+$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "A scientist is preparing a PET scan tracer and leaves out 4.50 g of $^{15}O$. Five minutes later they come back and only 0.830 g of $^{15}O$ remain. The rest has decayed into $^{15}N$. How much time would it take for only half of the $^{15}O$ to decay in seconds?",
+        "key_complete": "$0.830\\,g = 4.5 \\times (0.5)^{(300\\,s/t)}$, $t = 123\\,s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "work",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "What you found is called the half-life of $^{15}O$. Generalize it into an equation that takes the inputs of the half life, $t_{1/2}$, time, t, and an initial concentration, $C_0$, to produce the final concentration after the given time, C(t).",
+        "key_complete": "$C(t) = C_0 \\times (0.5)^{(t/t_{1/2})}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct equation $C(t) = C_0 \\times (0.5)^{(t/t_{1/2})}$",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Say a scientist is using $^{11}C$ as the radioactive tracer. It has a half life of 20.4 minutes. If the PET scan takes 36 minutes,",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "How many half lives have gone by?",
+            "key_complete": "$36/20.4 = 1.8$ half lives",
+            "key_breakdown": [
+              [
+                {
+                  "key": "1.8 half lives",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "If you start with a total of 1 g of $^{11}C$, how much is left?",
+            "key_complete": "$1 \\times (0.5)^{(1.7647)} = 0.29\\,g$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "0.29 g",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "The emitted positrons are detected to create the image. Using resolution in your response, why might species that emit lower energy positrons be better for PET scans as opposed to higher energy ones.",
+        "key_complete": "Lower energy positrons allow for higher resolution images to be taken as higher energy positrons can be missed by the detector.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that lower energy positrons allow for higher resolution images to be taken",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that higher energy positrons can be missed by the detector",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Some tracers are designed to be glucose analogs. Knowing that metabolic production is increased in cancer cells which consumes glucose, describe how a PET scan detects cancer tumors (i.e. where the tracer will collect and why) and what appears on the scan.",
+        "key_complete": "As a glucose analog, the tracer will collect where glucose collects. This means that in cancer cells where there is increased glucose consumption, the tracer will build up there and emit positrons. The emitted positrons will be detected, meaning a bright signal spot will show up on the scan where the tumor is.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the tracer will collect where glucose collects",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that in cancer cells where there is increased glucose consumption, the tracer will build up (and emit positrons)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that a bright signal spot will show up on the scan where the tumor is",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "g",
+        "stem": "Given the detection mechanism explored in part f, what kinds of cancer might not show up on a PET scan?",
+        "key_complete": "Low activity cancers where glucose production is not increased OR liquid state cancers that are more dispersed in the body. (1pt for either answer).",
+        "key_breakdown": [
+          [
+            {
+              "key": "low activity cancers where glucose production is not increased",
+              "point": 1
+            },
+            {
+              "key": "liquid state cancers that are more dispersed in the body",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Cancer cells require lots of glucose. Glucose is digested inside cells into a molecule called pyruvic acid. The structure of pyruvic acid is shown below: <img alt='Lewis structure of pyruvic acid: CH3–C(=O)–C(=O)–O–H with all atoms drawn'>",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "On the figure, label the hybridization of all carbon atoms.",
+        "key_complete": "Right to Left: $sp^3$, $sp^2$, $sp^2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "CH3 carbon: $sp^3$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "ketone carbon: $sp^2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "carboxylic acid carbon: $sp^2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Pyruvic acid has a $pK_a$ of 2.49. Which of the following acids do you expect to have the most similar $pK_a$ value? i. <img alt='sulfuric acid, HO–S(=O)(=O)–OH'> ii. $HCl$ iii. $HI$ iv. Acetic Acid",
+        "key_complete": "iv. Acetic Acid",
+        "key_breakdown": [
+          [
+            {
+              "key": "iv. Acetic Acid",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The pH of the inside of the cell is buffered to be about 7.38. Which of the following buffers would you use to mimic this pH? The $pK_a$ values of the conjugate acid in each pair is given. 1. $\\frac{H_2SO_4}{HSO_4^-}$, $pK_a = -3$ 2. $\\frac{CH_3CO_2H}{CH_3CO_2^-}$, $pK_a = 4.76$ 3. $\\frac{H_3PO_4}{H_2PO_4^-}$, $pK_a = 2.15$ 4. $\\frac{HCN}{CN^-}$, $pK_a = 9.20$ 5. $\\frac{H_2PO_4^-}{HPO_4^{2-}}$, $pK_a = 7.20$",
+        "key_complete": "$\\frac{H_2PO_4^-}{HPO_4^{2-}}$, $pK_a = 7.20$",
+        "key_breakdown": [
+          [
+            {
+              "key": "choosing $H_2PO_4^-/HPO_4^{2-}$ ($pK_a = 7.20$)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "At this pH, calculate the ratio of $\\frac{[A^-]}{[HA]}$ for the pair $\\frac{H_2PO_4^{2-}}{HPO_4^{2-}}$, where $A^-$ represents the conjugate base, and $HA$ is the conjugate acid.",
+        "key_complete": "Henderson-hasselbalch equation: $pH = pKa + \\log\\frac{[A^-]}{[HA]}$; $7.38 = 7.20 + \\log\\frac{[A^-]}{[HA]}$; $\\frac{[A^-]}{[HA]} = 10^{0.18} = 1.51$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct ratio $\\frac{[A^-]}{[HA]} = 1.51$ using the Henderson-Hasselbalch equation",
+              "point": 4
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Pyruvate is produced inside cells. At physiological pH, do you expect to measure more pyruvate inside or outside the cells? Explain.",
+        "key_complete": "At cellular pH, pyruvate is in its negatively charged form. The cell membrane is impermeable to most charged compounds, so none of the pyruvate can cross the membrane and exit the cell.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that at cellular pH, pyruvate is in its negatively charged form",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the cell membrane is impermeable to most charged compounds",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "concluding that the pyruvate cannot cross the membrane and exit the cell (more pyruvate inside)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  }
+]

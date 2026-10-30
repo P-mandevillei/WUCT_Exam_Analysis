@@ -1,0 +1,994 @@
+[
+  {
+    "part": "1",
+    "stem": "Ms. Kim S. Tree has an estranged son, Spectromeh. A prolific writer, he was written out of the will for not following in his mother's footsteps. He came to the birthday party messy with ink from work and gave his mother a birthday card. Was this a true olive branch or a gift of death? To find out, you decide to test the ink samples collected from Spectromeh. He claims that he only uses the purest of inks, and while the formula is secret, it is only made of two compounds. To test this claim, you use chromatography.",
+    "total_point": 10,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The components of chromatography include a mobile phase which runs through a stationary phase, resulting in the separation of substances. First, you try thin layer chromatography (TLC). TLC separates substances by what property?",
+        "key_complete": "It separates based on the relative polarity of substances.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that TLC separates based on the relative polarity of substances",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "If Spectromeh's claims are true what do you expect to see on the plate?",
+        "key_complete": "We expect to see two spots on the plate if the substances are separable by TLC.",
+        "key_breakdown": [
+          [
+            {
+              "key": "expecting to see two spots on the plate",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "For TLC plates, the retention factor or $R_f$ value can be calculated by the following equation: $R_f = \\frac{distance\\ traveled\\ by\\ sample}{distance\\ traveled\\ by\\ solvent}$ Conceptually what does an $R_f$ value of 1 mean and is the result useful? Why or why not?",
+        "key_complete": "An $R_f$ value of 1 means the sample traveled the same distance as the solvent. This is not a useful result as it does not provide insight into whether the sample could be separated by polarity.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the sample traveled the same distance as the solvent",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that this is not a useful result",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining that it does not provide insight into whether the sample could be separated by polarity",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Initially you use a 1:1 ratio of hexane (nonpolar organic solvent) to ethyl acetate (polar solvent) and get an $R_f$ value of 0. Which solvent should you increase to get a greater $R_f$ value? Describe how this change works.",
+        "key_complete": "You should increase the ethyl acetate concentration. Adding more of the polar solvent will increase the strength of the interactions between the sample and the mobile phase, carrying it farther.",
+        "key_breakdown": [
+          [
+            {
+              "key": "increasing the ethyl acetate concentration",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining that more polar solvent increases the strength of the interactions between the sample and the mobile phase, carrying it farther",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "You record the following data: Full length of the plate: 10.0 cm; Distance to the start line: 1.0 cm; Distance to first sample dot: 6.0 cm; Distance to second sample dot: 4.5 cm; Distance to solvent front: 9.0 cm. All distances are measured from the plate bottom. If these notes describe all of the observed results,",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Give the $R_f$ values of all observed sample dots.",
+            "key_complete": "$R_f = (6.0\\,cm - 1.0\\,cm)/(9.0\\,cm - 1.0\\,cm) = 0.625$; $R_f = (4.5\\,cm - 1.0\\,cm)/(9.0\\,cm - 1.0\\,cm) = 0.4375$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct $R_f$ of the first sample dot (0.625)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct $R_f$ of the second sample dot (0.4375)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Are they consistent with Spectromeh's claims?",
+            "key_complete": "Yes",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Yes",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "At one point in the night, Kim ran into her ex-business partner and shared a piece of cake with them. You need to investigate the ingredients in the cake for poisonous substances. You crumble the cake into tiny pieces and find that you can use neodymium magnets to extract an unknown metal substance from the cake. To figure out the identity of this metal, you first conduct a couple of experiments to build up a reference table:",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "You plunge a 645 g piece of aluminum into 375 g of water. The temperature of the water increases from 26°C to 87°C. If the original temperature of the aluminum piece was 251°C, what must the heat capacity of aluminum be in J/gC? $c_{water}$ = 4.18 J/g°C",
+        "key_complete": "$-q_{Fe} = q_{water}$; $-m_{Al}c_{Al}\\Delta T_{Al} = m_{water}c_{water}\\Delta T_{water}$; $-(645\\,g)(c_{Fe})(87°C - 251°C) = (375\\,g)(4.18\\,J/gC)(87°C - 26°C)$; $c_{Fe} = 0.904\\,J/gC$",
+        "key_breakdown": [
+          [
+            {
+              "key": "setting up the equality $-m_{Al}c_{Al}\\Delta T_{Al} = m_{water}c_{water}\\Delta T_{water}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "plugging in numbers",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (0.904 J/gC)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "You run two identical experiments with three other metal pieces. The table below summarizes your findings. <img alt='table with columns Metal | Mass (g) of Metal | c_s (J/g°C) | Mass (g) of water | T_i (°C) of water | T_f (°C) of water; rows: Al | 645 | 0.904 | 375 | 26 | 87; Fe | 645 | 0.449 | 375 | 26 | 87; Cu | 645 | <0.449 | 375 | 26 | 87; Pb | 645 | 0.129 | 375 | 26 | 87'> Given the above information, which metal, aluminum or iron, would have the higher initial temperature? Account for the differences in initial temperature in the two experiments. Justify your reasoning.",
+        "key_complete": "Iron needs to be heated to a hotter temperature than aluminum because it cannot store as much energy as heat per gram of metal. This relationship is seen in the heat capacity values of each iron and aluminum.",
+        "key_breakdown": [
+          [
+            {
+              "key": "choosing iron",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "justifying with the heat capacity values (iron cannot store as much energy as heat per gram of metal)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "How are the values of $c_s$ in the table related to molar heat capacity ($c_m$)? Please show a calculation to support your answer.",
+        "key_complete": "$0.449\\,J/g°C \\times 55.845\\,g/mol = 25.07\\,J/mol°C$. Related by the molar mass.",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing a calculation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning molar mass",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Now you move on to testing your cake sample. When you run the magnet along the cake sample, you are actually able to collect metal fillings along the magnet. Excited by this result, you immediately weigh the collected fillings to be 1.12 g. This time, you add the collected fillings into exactly 0.1 mol of boiling water (100°C). If the water's temperature drops to 95°C, what is the identity of the metal? Using your general knowledge, is it poisonous? Assume that the metal is at room temperature, or 20°C, at the beginning of your experiment.",
+        "key_complete": "$-q_{unknown\\ metal} = q_{water}$; $-m_{unknown\\ metal}c_{unknown\\ metal}\\Delta T_{unknown\\ metal} = m_{water}c_{water}\\Delta T_{water}$; $-(1.12\\,g)(c_{unknown\\ metal})(95°C - 20°C) = (0.1\\,mol)(18.01528\\,g/mol)(4.18\\,J/gC)(95°C - 100°C)$; $c_{unknown\\ metal} = 0.449\\,J/gC$. Unknown metal: iron",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct final answer: iron",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "You had so much fun building up the table in b) that you decided to investigate the four metals further. The standard heat of formation of aluminum oxide is -1669.8 kJ/mol. The standard heat of formation of iron (III) oxide is 824.2 kJ/mol. Write and balance the corresponding two reactions.",
+        "key_complete": "$2Al_{(s)} + \\frac{3}{2}O_{2(g)} \\to Al_2O_{3(s)}$; $2Fe_{(s)} + \\frac{3}{2}O_{2(g)} \\to Fe_2O_{3(s)}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced formation reaction of aluminum oxide $2Al_{(s)} + \\frac{3}{2}O_{2(g)} \\to Al_2O_{3(s)}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct balanced formation reaction of iron (III) oxide $2Fe_{(s)} + \\frac{3}{2}O_{2(g)} \\to Fe_2O_{3(s)}$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "The standard entropies of formation for aluminum oxide and iron (III) oxide are both negative. Without knowing the exact entropies, which formation reaction could occur spontaneously at room temperature? Justify your answer.",
+        "key_complete": "$\\Delta G = \\Delta H - T\\Delta S$. For aluminum oxide: $\\Delta H$ is negative, T is positive, $\\Delta S$ is negative $\\to$ $\\Delta G$ could be positive or negative. For iron (III) oxide: $\\Delta H$ is positive, T is positive, $\\Delta S$ is negative $\\to$ $\\Delta G$ must be positive. Aluminum oxide.",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing reasoning with $\\Delta G = \\Delta H - T\\Delta S$ and the signs of $\\Delta H$, T, and $\\Delta S$ for each reaction",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer: aluminum oxide",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "g",
+        "stem": "Consider the following reaction: $2Al_2O_{3(s)} \\to 4Al_{(s)} + 3O_{2(g)}$. Calculate the heat of reaction.",
+        "key_complete": "$\\Delta H_{rxn} = \\Delta H_{products} - \\Delta H_{reactants} = 0 - 2(-1669.8\\,kJ/mol) = 3339.6\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct setup $\\Delta H_{rxn} = \\Delta H_{products} - \\Delta H_{reactants}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (3339.6 kJ/mol)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "The next suspect on the list is Kim's butler, Francis Francium, who made the goulash for the party. The butler lays all the ingredients used to make the goulash out for your observation and, upon careful inspection, you notice that the salt container appears to be tampered with. To perform a few tests, you decide to take the tampered salt with you into Kim's study where you find a small chemistry lab equipped with a list of reagents and solutions. It's almost like Kim had expected her death upon her and was trying to lead you to who caused it.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Here is the list of reagents and solutions you found: <img alt='table with columns Compound Name | Chemical Formula | K_sp; rows: Kensium cyanide | Ks(CN)_2 | 5.3 × 10^-9; Emilyum cyanide | EmCN | 1.2 × 10^-16; Bismuth hydroxide | BiOOH | 4.0 × 10^-10; Calcium fluoride | CaF_2 | 3.2 × 10^-20'> Using your keen detective and chemistry skills, you begin by mixing the tampered salt with deionized water. You curiously find that precipitation occurs when $1.0\\times10^{-6}$ mol of the salt is added to 1 L of solution. Identify what the identity of the salt could be. Show your work.",
+        "key_complete": "$Ks(CN)_2$: $K_{sp} = x(2x)^2$, $5.3\\times10^{-9} = 4x^3$, $x = 1.1\\times10^{-3}$. $EmCN$: $K_{sp} = x^2$, $1.2\\times10^{-16} = x^2$, $x = 1.1\\times10^{-8}$. $BiOOH$: $K_{sp} = x^2$, $4.0\\times10^{-10} = x^2$, $x = 2.0\\times10^{-5}$. $CaF_2$: $K_{sp} = x(2x)^2$, $3.2\\times10^{-20} = 4x^3$, $x = 2.0\\times10^{-7}$. Since $x = 2.0\\times10^{-7}$ for $CaF_2$ and $x = 1.1\\times10^{-8}$ for $EmCN$, which is less than $1.0\\times10^{-6}\\,M$, the tampered salt could be either $CaF_2$ or $EmCN$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "properly balancing the Ksp to determine the molar solubilities",
+              "point": 2
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct molar solubilities from the given Ksp",
+              "point": 2
+            }
+          ],
+          [
+            {
+              "key": "identifying $CaF_2$ as a salt that will precipitate out due to hypersaturation at this point",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying $EmCN$ as a salt that will precipitate out due to hypersaturation at this point",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 6
+      },
+      {
+        "part": "b",
+        "stem": "You find a notepad with instructions on an experiment that was being done, unrelated to the tampered salt you brought in. However, the person doing the experiment did not reveal what compound they were working with, instead using A to denote the cation and B to denote the anion. However, you find in their notes that they dissolved $8.9\\times10^{-5}$ g of the unknown salt in 150.3378 mL of carbon tetrachloride. What is the solubility of the unknown salt? Can you identify what salt he was using to experiment with? Hint: the molecular weight of the unknown salt was 29.66 g/mol.",
+        "key_complete": "$\\frac{8.9\\times10^{-5}\\,g}{29.66\\,g/mol} = 3.006756\\times10^{-6}\\,mol$; $\\frac{3.006756\\times10^{-6}\\,mol}{0.1503378\\,L} = 2.00\\times10^{-5}\\,M$. For EmCN, BiOOH: $K_{sp} = [A^+][B^-] = (2.00\\times10^{-5}\\,M)^2 = 4\\times10^{-10}$. For $Ks(CN)_2$, $CaF_2$: $K_{sp} = [A^+][B^-] = (2.00\\times10^{-5}\\,M)(4.00\\times10^{-5}\\,M)^2 = 3.2\\times10^{-14}$. The unknown salt was BiOOH.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct conversion to moles",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct determination of solubility",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct calculation of Ksp",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying the correct molecule (BiOOH)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "Write the equation for the dissociation of AB in carbon tetrafluoride with the correct elemental symbols.",
+        "key_complete": "$BiOOH_{(s)} \\rightleftharpoons Bi^+_{(aq)} + OOH^-_{(aq)}$. Alternate solutions to avoid double jeopardy: $Ks(CN)_{2(s)} \\rightleftharpoons Ks^{2+}_{(aq)} + 2CN^-_{(aq)}$; $EmCN_{(s)} \\rightleftharpoons Em^+_{(aq)} + CN^-_{(aq)}$; $CaF_{2(s)} \\rightleftharpoons Ca^{2+}_{(aq)} + 2CN^-_{(aq)}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "writing the correctly balanced chemical equation (alternate salts accepted to avoid double jeopardy from part b)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "including charges and phases",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "You find that the tampered salt is soluble in water, alcohols, as well as in pyrimidine. Given this and the other parts of the question, which of the salts identified in (a) were most likely used? Hint: cyanide salts are soluble in aqueous and organic solvent.",
+        "key_complete": "EmCN because $CaF_2$ is not soluble in organic solvent.",
+        "key_breakdown": [
+          [
+            {
+              "key": "EmCN",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "Write the dissociation equations corresponding to the salt you identified in (d). If you did not solve (d), write the dissociation equations for $AgCl$ and $PbCl_2$. Make sure to include phases and charges in your answer.",
+        "key_complete": "$EmCN_{(s)} \\rightleftharpoons Em^+_{(aq)} + CN^-_{(aq)}$. If (d) was not solved: $AgCl_{(s)} \\rightleftharpoons Ag^+_{(aq)} + Cl^-_{(aq)}$; $PbCl_{2(s)} \\rightleftharpoons Pb^{2+}_{(aq)} + 2Cl^-_{(aq)}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct dissociation equation $EmCN_{(s)} \\rightleftharpoons Em^+_{(aq)} + CN^-_{(aq)}$ (or correct equations for $AgCl$ and $PbCl_2$ if (d) was not solved), with phases and charges",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Next, you move on investigating Kim's husband, who Kim shared a drink with. You find the drink, which looks murky, and you recall that a drink stored too long could become poisonous. Because of bacterial metabolism, amino acids in a drink would be turned into ammonia, which in turn undergoes a complex conversion into nitrate. The following reactions take place on the cytoplasmic membrane of nitrifying bacteria. $NH_3 + O_2 + 2H^+ + 2e^- \\to NH_2OH + H_2O$; $NH_2OH + H_2O \\to NO_2^- + 5H^+ + 4e^-$; $NO_2^- + H_2O \\to NO_3^- + 2H^+ + 2e^-$",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write out the balanced equation for the whole reaction from ammonia to nitrate.",
+        "key_complete": "$NH_3 + O_2 + H_2O \\to NO_3^- + 5H^+ + 4e^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $NH_3 + O_2 + H_2O \\to NO_3^- + 5H^+ + 4e^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Although nitrate isn't toxic, it will be reduced back to nitrite in the human body, which is a highly toxic substance. Without prompt medical treatment, ingesting 2.6 g sodium nitrite is lethal to an adult. You decide to test the concentration of nitrate in the drink. You centrifuge the drink to remove all suspended solids and take a 2 mL sample from the supernatant. Nitrate levels can be determined using iodometry, where iodide is oxidized by nitrate under the reaction $6I^- + 2NO_3^- + 8H^+ \\to 3I_2 + 2NO + 4H_2O$. One of the products, elemental iodine, is then titrated with the strong reductant thiosulfate in the following reaction: $I_2 + 2S_2O_3^{2-} \\to S_4O_6^{2-} + 2I^-$, where starch is used as the indicator. What is the typical sign that the endpoint has been reached?",
+        "key_complete": "Color change",
+        "key_breakdown": [
+          [
+            {
+              "key": "color change",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "If 1 mL of 1 M $KI$ solution was added, and 2.35 mL of 0.10 M standard thiosulfate solution was used to reach the endpoint, what was the concentration of $NO_3^-$ in your sample? You knew that Ms. Tree only took a ~100 mL gulp at the drink. Assuming $NO_3^-$ is reduced to $NO_2^-$ according to a 1:1 ratio in the human body, is the $NO_3^-$ in that gulp fatal? Show all necessary work.",
+        "key_complete": "Multiply equation two by 3: $3I_2 + 6S_2O_3^{2-} \\to 3S_4O_6^{2-} + 6I^-$. Add it to equation one: $2NO_3^- + 6S_2O_3^{2-} + 8H^+ \\to 3S_4O_6^{2-} + 2NO + 4H_2O$. $n(S_2O_3^{2-}) = 2.35\\times10^{-3}\\times0.1 = 2.35\\times10^{-4}\\,mol \\to n(NO_3^-) = \\frac{1}{3}n(S_2O_3^{2-}) = 7.83\\times10^{-5}\\,mol$; $[NO_3^-] = 7.83\\times10^{-5}/(2\\times10^{-3}) = 0.039\\,M$. $n(NO_2^-) = n(NO_3^-) = 100\\times10^{-3}\\times0.0392 = 3.92\\times10^{-3}\\,mol$; $m(NO_2^-) = 3.92\\times10^{-3}\\times(14+16\\times2) = 0.18\\,g$ (0.17g-0.19g all acceptable) OR $n(NaNO_2) = 2.6\\,g/(23+14+16\\times2\\,g/mol) = 0.0377\\,mol$ to be fatal. NOT FATAL",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $[NO_3^-]$ (0.039 M)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "work comparing the nitrite in the gulp with the fatal amount ($m(NO_2^-) \\approx 0.18\\,g$, 0.17-0.19 g acceptable, or $n(NaNO_2) = 0.0377\\,mol$ to be fatal)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "concluding NOT FATAL",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Which of the following are likely problems with iodometry? Choose all correct answers. (Hint: assume the facts given are true. False statements will arise from the second clause of each answer choice) i. Elemental iodine readily sublimes, making the result lower than the actual nitrate level. ii. Interference of other oxidants, which makes the result higher than the actual nitrate level. iii. Disproportionation of thiosulfate in acidic solution, which makes the result higher than the actual nitrate level. iv. Some iodine is further oxidized to iodate, making the result lower than the actual nitrate level.",
+        "key_complete": "ii and iii. i: no effect; iv: no effect (this reaction is essentially an electron transfer from thiosulfate to nitrate. Form of iodine does not affect titration. $4IO_3^- + 3S_2O_3^{2-} + 3H_2O \\to 4I^- + 6SO_4^{2-} + 6H^+$; $5I^- + IO_3^- + 6H^+ \\to 3I_2 + 3H_2O$. $IO_3^-$ is always first reduced to $I_2$.) (2pt max for all correct, +1 for some combination of correct/incorrect, 0 for fully incorrect)",
+        "key_breakdown": [
+          [
+            {
+              "key": "all correct choices (ii and iii) and no incorrect choices",
+              "point": 2
+            },
+            {
+              "key": "some combination of correct/incorrect choices",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "An alternative nitrate test with higher specificity is the sulphanilic acid method, where nitrate is reduced back to nitrite for quantitation. You decide to perform this test to make sure you didn't do anything wrong with iodometry. You take another 2 mL sample of the drink. This test takes place in an acidic environment. Therefore, you add 2 mL of 2 M $CH_3COOH$ to the sample. What is the concentration of $CH_3COOH$ molecules in the final solution? Show all your work. (Hint: assume acetic acid establishes an acid base equilibrium. $K_a$ for acetic acid is $1.8\\times10^{-5}$)",
+        "key_complete": "$CH_3COOH \\rightleftharpoons H^+ + CH_3COO^-$; $[CH_3COO^-] + [CH_3COOH] = 2\\,mol/L\\times2\\,mL/4\\,mL = 1\\,M$; $[CH_3COO^-]/[CH_3COOH] = K_a/[H^+] = 3.59\\times10^{-3}$; $[CH_3COOH] = 1/(1 + 3.59\\times10^{-3}) = 0.996$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct relationships (total acetate concentration of 1 M and $[CH_3COO^-]/[CH_3COOH] = K_a/[H^+]$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct $[CH_3COOH]$ (0.996 M)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Sulfanilic acid (molecule S1, structure shown below) has curious properties. It is amphiprotic, meaning it acts both as an acid and a base. For our purposes, we'll assume it's a weak base and strong acid in water. <img alt='four para-substituted benzene structures: S1 with -SO3H and -NH2; S2 with -SO3^- and -NH3^+; S3 with -SO3H and -NH3^+; S4 with -SO3^- and -NH2'> Which of the following shows the correct relationship between molecules and/or ions for a mixed solution of 1:1 molar sodium acetate ($CH_3COONa$) and sulfanilic acid? There is only one correct answer. (Hint: think about which species exist in solution) i. $[CH_3COOH] + [H^+] = [OH^-] + [S4]$ ii. $[S2] + [CH_3COOH] + [H^+] = [OH^-]$ iii. $[S1] + [S2] + [S3] + [S4] = [CH_3COOH] + [CH_3COO^-]$ iv. $[Na^+] + [S2] + [H^+] = [OH^-] + [CH_3COO^-] + [S4]$",
+        "key_complete": "i. S1 and S3 do not exist in solution because $-SO_3H$ is a strong acid. i: conservation of protons. Concentrations of $H^+$ and $OH^-$ from water dissociation should be equal. ii: conservation of protons; should be A. iii: conservation of matter: the sum of all forms of acetate and the sum of all forms of sulfanilic acid should have equal concentrations. $[S2] + [S4] = [CH_3COOH] + [CH_3COO^-]$. iv: conservation of charge. $[Na^+] + [H^+] = [OH^-] + [CH_3COO^-] + [S4]$",
+        "key_breakdown": [
+          [
+            {
+              "key": "i",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "g",
+        "stem": "The whole process of the nitrate test is shown below. The concentration of red azo dye can be determined with spectrometry. <img alt='reaction scheme: sulphanilic acid solution (4-aminobenzenesulfonic acid with CH3COO^- and NH3^+) + HNO2 → diazotized acid (Ar-N=N-OCOCH3 with para -SO3H) + 2H2O; diazotized acid + 1-napthyl amine → red azo dye (HO3S-C6H4-N=N- attached to a naphthalene bearing -NH2) + CH3COOH'> Which of the substances in the reaction could act as a catalyst?",
+        "key_complete": "$CH_3COOH$ or $CH_3COO^-$ or both",
+        "key_breakdown": [
+          [
+            {
+              "key": "$CH_3COOH$ or $CH_3COO^-$ or both",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "h",
+        "stem": "You run the sample on a spectrophotometer and measure a maximal absorbance of 0.028 at a wavelength of 495 nm. To translate absorbance data to concentration, a standard 0.10 M nitrate solution was used. You perform the exact same procedure on this standard solution and obtain a maximal absorbance of 0.067 at 495 nm. What is the concentration of nitrate in the sample? Show your work.",
+        "key_complete": "A = ebc (Beer's Law) so absorbance and concentration are directly proportional. $0.067/0.10 = 0.028/C$; $C = 0.042$",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing work (Beer's Law proportionality $0.067/0.10 = 0.028/C$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (0.042 M)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "i",
+        "stem": "Which of the following are likely problems with the sulphanilic acid test? Choose all correct answers. (Hint: assume the facts given are true. False statements will arise from the second clause of each answer choice) i. 1-naphthylamine breaks down under light, making the result lower than the actual nitrate level. ii. Citric acid, which complexes with interfering ions, is not added, making the result higher than the actual nitrate level. iii. Nitrite is undistinguished from nitrate, making the result (nitrate level) higher than the actual nitrate level. iv. Nitrate partly breaks down in the standard solution, making the result lower than the actual nitrate level.",
+        "key_complete": "ii and iii. i: no effect. All reactants are over-added to ensure the completion of reaction. iv: higher. (2pt max for all correct, +1 for some combination of correct/incorrect, 0 for fully incorrect)",
+        "key_breakdown": [
+          [
+            {
+              "key": "all correct choices (ii and iii) and no incorrect choices",
+              "point": 2
+            },
+            {
+              "key": "some combination of correct/incorrect choices",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "In this problem, you will investigate the caregiver, who helped administer Kim's medicine that night. To do so, you first need to do some reading on an important organic chemistry topic: chirality. Chiral, a word meaning \"hand\" in Greek, is coined to express one important property of chemicals in organic chemistry: chirality. Let's try to understand this term from its etymological (word-forming) origin. Picture your right hand's reflection in the mirror. Then, stack your left hand with your right hand, do your left hand and right hand overlap in the mirror? No, your left hand cannot fully overlap with the right hand. Your thumbs will pop out. The discrepancy embedded in our hands gives rise to the word \"chirality\". Chemists coined the case where mirror images cannot completely overlap as non-superimposable images. Otherwise they are superimposable. A molecule that possesses non-superimposable mirror images is known as a chiral compound. The two non-superimposable mirror images are also called enantiomers. On the other hand, one with superimposable mirror images is an achiral compound.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Identify the chirality of the following compounds (Note: solid wedge means bond pointing outward (toward you), and dashed line means bond pointing into the page). <img alt='compound 1: 2-butanol, CH3-CH2-CH(OH)-CH3 skeletal structure'> <img alt='compound 2: a glucose pyranose ring (six-membered ring with ring O) bearing a CH2OH group and four OH groups, drawn as a Haworth-style projection with bold front bonds'> <img alt='compound 3: tartaric acid HOOC-CH(OH)-CH(OH)-COOH with both OH groups drawn on dashed bonds (meso form)'> <img alt='compound 4: lactic acid CH3-CH(OH)-COOH skeletal structure'>",
+        "key_complete": "Compound 1 (2-butanol): Chiral; Compound 2 (glucose ring): Chiral; Compound 3 (tartaric acid with both OH on dashed bonds): Achiral; Compound 4 (lactic acid): Chiral. (To grader, if correctly answered, 1 point is awarded for each compound. Otherwise, no point is awarded.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "compound 1 (2-butanol): chiral",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "compound 2 (glucose ring): chiral",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "compound 3 (tartaric acid with both OH on dashed bonds): achiral",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "compound 4 (lactic acid): chiral",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "Two enantiomers can have very different chemical properties. For example, thalidomide is a medicine used to cure morning sickness. Its enantiomer is a teratogen (chemicals causing abnormal fetal development). Scientists developed a method to detect the composition of each enantiomer in a mixture. Different chiral products have different optical properties. Here is the apparatus: <img alt='diagram: a light bulb (light source) emits waves vibrating in all directions, which pass through a polarizing filter with a vertical axis, producing plane-polarized light with waves vibrating in a single plane'> As you may know, light is an electromagnetic wave pack that can be polarized by canceling waves going in other directions, leaving only one direction of the wave, as illustrated above. Then, this polarized light will pass through a mixture, and behind the mixture, there will be a detector screen to see if the wave deviates from its original direction. What should be the deflection angle of light if two enantiomers present in the same percentage?",
+        "key_complete": "0 degrees. Key: only 0 degrees will be accepted.",
+        "key_breakdown": [
+          [
+            {
+              "key": "0 degrees (only 0 degrees will be accepted)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Given that the deflection angle is -2.4° for two enantiomers, and given that the optical activity of the right-hand form of this generic chemical is 4°. Calculate the enantiomeric excess in this sample. Enantiomeric excess is how much of one enantiomer present in the sample exceeds the other. (Hint: two enantiomers should have the same optical activity but in different orientations)",
+        "key_complete": "Solution: Two enantiomers should have the same optical activity but in different orientations. So left-hand activity: -4 degree. Set the proportion one enantiomer present in the sample is x, the other present in the sample will be 1-x. (Arbitrary, this solution set the right-handed form as x, could be the opposite.) $4x + (-4)(1-x) = -2.4$. Solve and obtain $x = 0.2$, $1-x = 0.8$. $E.E = (0.8-0.2)\\times100\\% = 60\\%$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly understanding that the two enantiomers have percentages that sum to 1",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct set up of the equation, or other mechanism that could obtain the same answer",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "demonstrating correct understanding, setting up correctly, and obtaining the correct answer (60%)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Now that we have practiced dealing with chirality, you can work on this part of the murder case: Mrs. Tree was diagnosed with Parkinson disease, her physician prescribed a medication known as Selegiline for treatment. The structure of this chemical is shown below. <img alt='skeletal structure of selegiline: a benzyl group attached to a chiral CH(CH3) carbon, which bonds via a hashed wedge to N; the N bears a methyl group and a propargyl group (CH2-C≡C-H)'> This drug is usually prepared with hydrochloric acid. With that, comment on the solubility of the drug in water.",
+        "key_complete": "Soluble. (Insoluble is not acceptable as an answer.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "soluble (insoluble is not acceptable)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "Methamphetamine, a drug that can be fatal if an excessive amount is consumed, is a chiral chemical. Selegiline hydrochloride can be metabolized to form one enantiomer of methamphetamine. Provided below is a structure of this methamphetamine enantiomer. <img alt='skeletal structure of methamphetamine: a benzyl group attached to a chiral CH(CH3) carbon, which bonds via a hashed wedge to an NH bearing a methyl group'> Could this enantiomer be distinguished from selegiline hydrochloride from solubility properties? Briefly explain your reasoning.",
+        "key_complete": "No. Because according to like-dissolve-like principle, this structure contains a H-bond, which will easily interact with water molecules and readily dissolve in aqueous solvent. Since selegiline is soluble in water, these two compounds are not distinguishable based solely on solubility.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning hydrogen bond",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "including a comparison with selegiline in the explanation (both are soluble in water, so not distinguishable)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Fortunately, only the D-enantiomer of methamphetamine is fatal. The federal drug testing agency defined illicit prescription exposure as a specimen containing 20% D-methamphetamine. When you are investigating the crime scene, you obtain a sample which contains the medication Kim is taking. You conduct the optical experiment mentioned previously. The resultant optical activity is 16.9°. The optical activity of D-methamphetamine is -18.5°. Without making any calculations, you are able to rule out the possibility that methamphetamine is the true cause of death. Why? Briefly explain your reasoning.",
+        "key_complete": "Sample Answer: Both the l and d enantiomers should have the same optical activity (specific rotation.) And optical activity of a mixture containing equal proportion of both should be 0. Since the optical activity of this sample is 16.9 degree, this means the L-enantiomer occupies the major percentage, more than 80%. So D-enantiomer will present in less than 20%. This prescription is legal or has not gone through artificial manipulations.",
+        "key_breakdown": [
+          [
+            {
+              "key": "recognizing that L- and D- enantiomers possess the same specific rotation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "deducing that the L-enantiomer occupies the major percentage",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "conclusion given with no redundant answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "The last suspect on the list is Kim's neighbor, Mrs. Curie. Mrs. Curie has an antique jewelry collection. Whenever she goes to a party, she likes to bring one of her most treasured possessions as a gift. When Mrs. Curie received the invitation to Kim's birthday party, she went to her jewelry display with a sly smile. She looked over each piece carefully before finally settling on a silver-gray ring, adorned with engravings of swirls. She placed it in a box, wrapped it up, and put a red bow on top. The night of the birthday party, she gave her gift personally to Kim, who excitedly opened it alone in her bedroom. You decide to see if the ring is made of any potentially toxic substances. Because atoms have quantized energy levels, an atom is only able to absorb or emit certain frequencies of light. These emission or absorption spectra are unique for each element.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The first thing you do is take a light absorption spectrum of the substance composing the ring. Explain what the colors vs. black lines represent in the below spectrum. <img alt='absorption spectrum: a continuous rainbow band from violet to red with several thin black vertical lines'>",
+        "key_complete": "You shine light into the sample, and certain wavelengths/frequencies/energies are absorbed. The rest of the light goes through. The black lines represent the wavelengths/frequencies absorbed by the sample.",
+        "key_breakdown": [
+          [
+            {
+              "key": "explaining black lines as absorbed energies",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining colors as light that goes through",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "A table of the range of wavelengths that appear as each color of visible light is given below. <img alt='table with columns Color | Wavelength (nm); rows: Red 625 - 740; Orange 590 - 625; Yellow 565 - 590; Green 520 - 565; Cyan 500 - 520; Blue 435 - 500; Violet 380 - 435'> When you take your absorption spectrum, you observe black lines at 486 nm, 512 nm, 525 nm, 543 nm, 561 nm, and 676 nm, among others. Using this information, which of the following elements can your mysterious substance most definitely not be? Rule out as many as you can. <img alt='absorption spectra of Helium, Oxygen, Neon, Argon, and Xenon, each a rainbow band from violet to red with black absorption lines at element-specific positions'>",
+        "key_complete": "486 nm - blue; 512 nm - cyan; 525 nm - green; 543 nm - green; 561 nm - green; 676 nm - red. Need at least 1 line in red, at least 3 lines in green, at least 1 line in cyan, and at least 1 line in blue. NOT Helium because only 2 lines in green. NOT Oxygen because 0 lines in cyan. NOT Argon because 0 lines in cyan. NOT Xenon because 0 lines in blue. Helium, Oxygen, Argon, Xenon (+1 for each correct answer, but 3pt max)",
+        "key_breakdown": [
+          [
+            {
+              "key": "ruling out at least 3 of the correct elements (Helium, Oxygen, Argon, Xenon)",
+              "point": 3
+            },
+            {
+              "key": "ruling out 2 of the correct elements (Helium, Oxygen, Argon, Xenon)",
+              "point": 2
+            },
+            {
+              "key": "ruling out 1 of the correct elements (Helium, Oxygen, Argon, Xenon)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "When you take and analyze your absorption spectrum, you discover that the mysterious substance on the ring is arsenic. On the axes below, draw an orbital filling diagram for an $As^{3+}$ cation. <img alt='empty axes: vertical energy axis E with a dashed line at 0 at the top'>",
+        "key_complete": "<img alt='orbital filling diagram for As3+ on an energy axis: 1s, 2s, 2p, 3s, 3p, 4s, and 3d orbitals all completely filled with paired electrons (1s2 2s2 2p6 3s2 3p6 4s2 3d10, 30 electrons), 4p orbitals drawn empty above 4s'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct number of electrons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct use of orbitals",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obeying orbital filling rules",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Assume the arsenic orbitals have the energies shown in the table below. If you shine a light at a neutral arsenic atom that gives an excitation of a 2s electron to a 4p orbital, would this show up as a black line in the atomic absorption spectrum? Explain your answer in 1-2 sentences. <img alt='table with columns Orbital | Energy; rows: 1s -60.78 eV; 2s -42.45 eV; 2p -29.36 eV; 3s -18.84 eV; 3p -9.65 eV; 4s -4.23 eV; 4p -2.86 eV; 5s -1.98 eV'>",
+        "key_complete": "2s: -42.45 eV; 4p: -2.86 eV. $\\Delta E = E(4p) - E(2s) = -2.86 - (-42.45) = 39.59\\,eV$; $39.59\\,eV\\times\\frac{1.6021773\\times10^{-19}\\,J}{1\\,eV} = 6.3430199\\times10^{-18}\\,J$. $E = h\\nu = \\frac{hc}{\\lambda} \\to \\lambda = \\frac{hc}{E} = \\frac{(6.626076\\times10^{-34}\\,Js)(2.99792458\\times10^{8}\\,m/s)}{(6.3430199\\times10^{-18}\\,J)} = 3.131706415\\times10^{-8}\\,m$; $3.131706415\\times10^{-8}\\,m\\times\\frac{(1\\times10^{9})\\,nm}{1\\,m} = 31.31706415\\,nm$; 31.3 nm. Visible light: 380-740 nm. No, because this excitation requires a wavelength of 31.3 nm. Visible light must fall between 380-740 nm, so this wavelength does not fall within this range.",
+        "key_breakdown": [
+          [
+            {
+              "key": "calculating the energy transition (39.59 eV)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "converting to wavelength (31.3 nm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explanation: No, because 31.3 nm does not fall within the visible range of 380-740 nm",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "You shine a light with a frequency of $1.50\\times10^{16}$ Hz at a neutral arsenic atom. Is this photon absorbed?",
+        "key_complete": "$E = h\\nu = (6.626076\\times10^{-34}\\,Js)(1.50\\times10^{16}\\,s^{-1}) = 9.939114\\times10^{-18}\\,J$; $E = 9.939114\\times10^{-18}\\,J\\times\\frac{1\\,eV}{1.6021773\\times10^{-19}\\,J} = 62.03504444\\,eV$. Exciting an electron from 1s to 0 takes a minimum of 60.78 eV. This photon has more energy than is needed, so the arsenic atom will absorb the light and eject the electron. Yes",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing work (photon energy 62.04 eV)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "reasoning: the photon has more energy than the 60.78 eV needed to excite an electron from 1s to 0, so it is absorbed and ejects the electron",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer: Yes",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "A light with a frequency of $2.83\\times10^{16}$ Hz is absorbed. What is the smallest possible deBroglie wavelength of the electron ejected from the neutral arsenic atom?",
+        "key_complete": "$\\nu = 2.83\\times10^{16}\\,s^{-1}$; $KE = h\\nu - \\phi = 117.0394505\\,eV - 2.86\\,eV = 114.1794505\\,eV\\times\\frac{1.6021773\\times10^{-19}\\,J}{1\\,eV} = 1.82935724\\times10^{-17}\\,J$. $KE = (1/2)mv^2$; $2KE = mv^2$; $2(KE)(m) = m^2v^2$; $mv = \\sqrt{2(KE)(m)}$. $\\lambda = \\frac{h}{mv}$; $\\lambda = \\frac{h}{\\sqrt{2(KE)(m)}}$; $\\lambda = \\frac{(6.626076\\times10^{-34}\\,Js)}{\\sqrt{2(1.82935724\\times10^{-17}\\,J)(9.109390\\times10^{-31}\\,kg)}} = 1.14775054\\times10^{-10}\\,m$; $1.14775054\\times10^{-10}\\,m\\times\\frac{1\\,nm}{1\\times10^{-9}\\,m} = 0.1147750539\\,nm$; 0.115 nm",
+        "key_breakdown": [
+          [
+            {
+              "key": "calculating KE of ejected electron",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using KE equation $KE = \\frac{1}{2}mv^2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using de Broglie wavelength equation $\\lambda = \\frac{h}{mv}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (0.115 nm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      }
+    ]
+  },
+  {
+    "part": "7",
+    "stem": "",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "To help you organize the information you have collected so far, which suspects can you eliminate? All of the suspects are listed below for your convenience. Son (Spectromeh) from Problem #1; Ex-business partner from Problem #2; Butler (Francis Francium) from Problem #3; Wife from Problem #4; Caregiver from Problem #5; Neighbor (Ms. Curie) from Problem #6",
+        "key_complete": "+1 point automatically for answering this question, though below are the technically correct answers: Everyone except butler (Francis Francium) - cyanide, and neighbor (Ms. Curie) - arsenic",
+        "key_breakdown": [
+          [
+            {
+              "key": "answering this question (awarded automatically)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Activated charcoal is commonly given to patients to treat a variety of acute poisonings by absorbing the poison before the patient is induced to vomit it out. Given that activated charcoal works in part due to its negative charge, which of the following poisons would activated charcoal be useful for? Cyanide; Arsenic; Aspirin (acetylsalicylic acid is anionic in pH 7); Ricin protein; Methamphetamine",
+        "key_complete": "Arsenic",
+        "key_breakdown": [
+          [
+            {
+              "key": "arsenic",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "You administer 50 g of activated charcoal to Kim, but her symptoms persist. Given what you know about activated charcoal, infer what must have been the poison Kim was given and explain why the activated charcoal did not work.",
+        "key_complete": "Activated charcoal did not work for acute cyanide poisoning because activated charcoal functions through its negative charge. Since cyanide is also negatively charged, activated charcoal would not bind and relieve the toxicity.",
+        "key_breakdown": [
+          [
+            {
+              "key": "referencing negative charge",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying cyanide",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Iron and cobalt can both react with cyanide to form coordination compounds. Consider the reactions below. Calculate $\\Delta G$ for each reaction at a temperature of 25 °C. $Fe^{3+} + 6CN^- \\to [Fe(CN)_6]^{3-}$, $\\Delta H = -293.2\\,kJ*mol^{-1}$, $\\Delta S = 21.6\\,J*K^{-1}mol^{-1}$; $Co^{3+} + 6CN^- \\to [Co(CN)_6]^{3-}$, $\\Delta H = -302.4\\,kJ*mol^{-1}$, $\\Delta S = 20.4\\,J*K^{-1}mol^{-1}$",
+        "key_complete": "Fe: $\\Delta G = \\Delta H - T\\Delta S = -299.6\\,kJ*mol^{-1}$; Co: $\\Delta G = \\Delta H - T\\Delta S = -308.5\\,kJ*mol^{-1}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $\\Delta G$ for the iron reaction ($-299.6\\,kJ*mol^{-1}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct $\\Delta G$ for the cobalt reaction ($-308.5\\,kJ*mol^{-1}$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Which of the two reactions will have its equilibrium lying further to the right? If you did not solve for (d), please provide a general conceptual answer to this question.",
+        "key_complete": "Fe: $\\Delta G = -RT\\ln K$, $K = 3.07*10^{52}$; Co: $\\Delta G = -RT\\ln K$, $K = 1.11*10^{54}$. Because $K_{Co} > K_{Fe}$, the formation reaction of the cobalt complex lies further to the right than the formation reaction for the iron complex.",
+        "key_breakdown": [
+          [
+            {
+              "key": "K calculation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "reasoning that higher K means equilibrium is further to the right",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "choosing Co",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Cyanide ($CN^-$) is known for its rapid and lethal poisoning effects. Cyanide mainly acts by inhibiting oxidative phosphorylation, a molecular mechanism that occurs on the inner membrane of the mitochondria during cellular respiration. This process uses oxygen to produce ATP which acts as an energy source for the cell by transporting electrons through different complexes on the membrane including the ferric ion rich cytochrome C oxidase (Complex IV). What is the mechanism that cyanide uses to be toxic?",
+        "key_complete": "By binding to (iron) ferric ions ($Fe^{3+}$) in cytochrome C oxidase (Complex IV), cyanide blocks the mitochondrial electron transport chain leading to ATP depletion.",
+        "key_breakdown": [
+          [
+            {
+              "key": "binding to (iron) ferric ions ($Fe^{3+}$) in cytochrome C oxidase (Complex IV)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "blocking the mitochondrial electron transport chain",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "leading to ATP depletion",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "g",
+        "stem": "In addition to activated charcoal, hydroxocobalamin, a chemical that contains a $Co^{3+}$ center, can be administered therapeutically. Given what you know about hydroxocobalamin, explain why hydroxocobalamin does work on acute cyanide poisoning.",
+        "key_complete": "$Co^{3+} + 6CN^- \\to [Co(CN)_6]^{3-}$ has a larger K than $Fe^{3+} + 6CN^- \\to [Fe(CN)_6]^{3-}$, it binds to cobalt better than it binds to iron. Since the mechanism $CN^-$ uses to be toxic is binding to the iron in cytochrome C, removing $CN^-$ away from ferric-ion rich cytochrome C by binding to hydroxocobalamin would treat its toxicity.",
+        "key_breakdown": [
+          [
+            {
+              "key": "complete explanation: the cobalt cyanide complex has a larger K than the iron complex so cyanide binds cobalt better, and binding cyanide to hydroxocobalamin removes it from the ferric-ion rich cytochrome C, treating its toxicity (the key gives +3 points with no further breakdown)",
+              "point": 3
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  }
+]

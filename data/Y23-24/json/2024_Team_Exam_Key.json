@@ -1,0 +1,1046 @@
+[
+  {
+    "part": "1",
+    "stem": "In 1987, Charles Pedersen won the Nobel Prize in Chemistry for his discovery of crown ethers. Crown ethers are a special type of molecule that can encapsulate metal cations of varying sizes. The structure of crown ether 18-crown-6 is shown below. The 18 represents the total number of oxygen and carbon atoms, and the 6 is the number of oxygen atoms. <img alt='structure of 18-crown-6: an 18-membered ring of alternating CH2-CH2 units and six O atoms, with a K+ ion at the center of the ring'>",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Given that cations can be found inside crown ether, why do you think that these large molecules bind the small ions so well? Explain your reasoning in 2-3 sentences.",
+        "key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, with the oxygen atoms carrying partial negative charges. These negatively charged oxygen atoms experience electrostatic attractions to the positively charged metal cations. As a result, the binding between the cation and the oxygen atom is strong.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning electronegativity difference or bond polarity",
+              "point": 1
+            },
+            {
+              "key": "only mentioning the lone pairs on oxygen",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "mentioning attraction between positive cations and partially negative-charged oxygens",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Which of the following would be able to bind to a crown ether? Circle all that apply. For this question, assume that all of the following compounds can fit inside a crown ether. A. $NH_4^+$; B. $Mg^{2+}$; C. $Cl^-$; D. $H_2O$; E. $CH_3OH$; F. $CCl_4$",
+        "key_complete": "A. $NH_4^+$ and B. $Mg^{2+}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling A. $NH_4^+$",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "circling B. $Mg^{2+}$",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "18-crown-6 can solubilize $KMnO_4$ in organic solvents by helping to steal the $K^+$ ion away from its anion, such that the salt has to dissociate. However, 15-crown-5 is used to dissolve $Na^+$ ions, and 12-crown-4 is better for solvating salts containing $Li^+$ ions. Give one possible explanation for why this is so. <img alt='skeletal structures of 15-crown-5 (a ring with five O atoms) and 12-crown-4 (a smaller ring with four O atoms)'>",
+        "key_complete": "According to periodic trends in atomic sizes, $Li^+$ is smaller than $Na^+$, which is smaller than $K^+$. This trend is due to the increasing principal quantum number of the valence orbital such that as you go down a column of the periodic table, the valence orbital of the atom or ion is larger in size. Smaller ions will be better solvated by crown ethers with smaller cavities, while larger ions are better solvated by crown ethers with larger cavities.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning periodic trends in atomic sizes",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning the size agreement between crown ether cavity size and ion size",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The binding of crown ethers to small compounds is an example of host-guest chemistry. This is a general term for the phenomenon of a larger \"host\" molecule binding to a smaller \"guest\" molecule. Host-guest binding can be described by an equilibrium reaction with the equilibrium constant of $K_a$, which is given the special name of the association constant. Host Molecule + Guest Molecule $\\rightleftharpoons$ Host-Guest Complex ($K = K_a$). In this scenario, the host molecule is 18-crown-6, and the guest molecule is the potassium cation. You start with 0.14 mol of $K^+$, 0.35 mol of the 18-crown-6 molecule, and 0.28 mol of the host-guest complex in 100 mL of solution. If the value of $K_a$ is $1\\times10^6$, what is the equilibrium concentration of the free potassium cation? Briefly explain if this value makes sense.",
+        "key_complete": "$K_a = 1\\times10^6$; $[K^+] = \\frac{0.14\\,mol}{0.100\\,L} = 1.4\\,M$; $[crown] = \\frac{0.35\\,mol}{0.100\\,L} = 3.5\\,M$; $[H-G] = \\frac{0.28\\,mol}{0.100\\,L} = 2.8\\,M$ ($H-G$: Host-Guest Complex). $K_a$ is too large to do approximation method $\\to$ push over to the right. Equation: $18\\text{-}crown\\text{-}6 + K^+ \\rightleftharpoons H-G$. ICE Table (18-crown-6, $K^+$, $H-G$): I: 3.5 M, 1.4 M, 2.8 M; C: -1.4 M, -1.4 M, +1.4 M; I': 2.1 M, 0 M, 4.2 M; C': +x, +x, -x; E: 2.1 M + x, x, 4.2 M - x. $K'_a = \\frac{[K^+][crown]}{[H-G]}$ ($K'_a$ is the equilibrium constant of the reverse reaction of Host-guest binding reaction); $K'_a = \\frac{1}{K_a} = \\frac{1}{1\\times10^6} = 1\\times10^{-6}$. $1\\times10^{-6} = \\frac{x\\cdot(2.1+x)}{4.2-x}$; $(1\\times10^{-6})(4.2-x) = x^2 + 2.1x$; $(4.2\\times10^{-6}) - x(1\\times10^{-6}) = x^2 + 2.1x$; $x^2 + 2.100001x - (4.2\\times10^{-6}) = 0$; $x = \\frac{-2.100001\\pm\\sqrt{(2.100001^2)-(4\\cdot1\\cdot(-4.2\\times10^{-6}))}}{2}$; $x = 1.99999714\\times10^{-6}$. $[K^+] = x = 1.99999714\\times10^{-6}\\,M$. Explanation: This value makes sense because there should not be much free potassium with the high binding constant.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the large equilibrium constant and using the pushing-over method",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "ICE table correctly showing the pushing over",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "ICE table obtaining the correct equilibrium concentrations of each species",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct equation (need to use the correct equilibrium constant; can use either front or reverse reaction), e.g. $1\\times10^{-6} = \\frac{x\\cdot(2.1+x)}{4.2-x}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "showing the process of solving the x using the correct quadratic equation or the correct application of successive approximations",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct value for $[K^+]$ ($1.99999714\\times10^{-6}\\,M$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct explanation (there should not be much free potassium with the high binding constant)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 7
+      },
+      {
+        "part": "e",
+        "stem": "If the $K_a$ of 18-crown-6 at 298 K is $1\\times10^6$, what is the dissociation constant $K_d$ at 48 °C? (Hint: $K_d = \\frac{1}{K_a}$). Assume the enthalpy change for the association reaction is -25.57 kJ/mol and remains constant across the temperature range of change.",
+        "key_complete": "$K_d$ at 298 K $= \\frac{1}{1\\times10^6} = 1\\times10^{-6}$; $\\Delta H_d = +25.57\\,kJ/mol$. Van't Hoff equation: $\\ln\\left(\\frac{K_2}{K_1}\\right) = \\frac{-\\Delta H}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)$; $\\ln(K_2) - \\ln(K_1) = \\frac{-\\Delta H}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)$; $\\ln(K_2) = \\frac{-\\Delta H}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right) + \\ln(K_1)$; $\\ln(K_2) = \\frac{-(25.57\\,kJ/mol)}{(0.0083145\\,kJ/mol\\,K)}\\left(\\frac{1}{(48+273.15)K}-\\frac{1}{(298\\,K)}\\right) + \\ln(1\\times10^{-6})$; $\\ln(K_2) = -13.07159974$; $K_d(48\\,°C) = K_2 = 2.104148381\\times10^{-6} \\approx 2.10\\times10^{-6}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "calculating the correct $K_d$ at 298 K ($1\\times10^{-6}$)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct $\\Delta H_d$ (+25.57 kJ/mol)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct Van't Hoff equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct $K_d(48\\,°C)$ ($2.10\\times10^{-6}$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "The Bohr model of the atom was the first model that incorporated quantum theory to describe a one-electron system. It shows the atom as a central nucleus containing protons and neutrons, with the electron in circular orbitals at specific distances from the nucleus. The allowed orbital radii can be described by the equation $r = \\frac{n^2a_0}{Z}$, where $a_0$ is the Bohr radius of 52.9 pm. The allowed orbital energies can be described by the equation $E = \\frac{-Z^2R_y}{n^2}$, where $R_y$ is Rydberg's constant of $2.178\\times10^{-18}$ J.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Using the Bohr model:",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Compute the radius of electron orbit for the 1st excited state H-atom in nm.",
+            "key_complete": "$r = \\frac{n^2a_0}{Z} = \\frac{2^2(52.9\\,pm)}{1} = 211.6\\,pm = 0.2116\\,nm$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly plugging into equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer (and units), 0.2116 nm",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Compute the ionization energy for $Be^{3+}$ in J.",
+            "key_complete": "$\\Delta E = -Z^2R_y\\left(\\frac{1}{n_f^2}-\\frac{1}{n_i^2}\\right) = -4^2(2.178\\times10^{-18}\\,J)\\left(0-\\frac{1}{1}\\right) = 3.49\\times10^{-17}\\,J$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly plugging into equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer ($3.49\\times10^{-17}\\,J$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "A laser is used to excite an $Li^{2+}$ ion in its ground state to the fourth excited state. What is the wavelength of the incoming photon in nm?",
+            "key_complete": "$\\Delta E = -Z^2R_y\\left(\\frac{1}{n_f^2}-\\frac{1}{n_i^2}\\right) = -3^2(2.178\\times10^{-18}\\,J)\\left(\\frac{1}{5^2}-\\frac{1}{1}\\right) = 1.88\\times10^{-17}\\,J$; $E = \\frac{hc}{\\lambda}$; $1.88\\times10^{-17}\\,J = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,\\frac{m}{s})}{\\lambda}$; $\\lambda = 1.06\\times10^{-8}\\,m = 10.6\\,nm$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "finding the energy difference",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "finding the correct wavelength in nm (10.6 nm)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Another quantum mechanical model, the hydrogen atom model, can be used to describe a one-electron system in which a single electron interacts with the nucleus, where the radius of orbit is probabilistic within an orbital. Different wavefunctions ($\\psi$) can be used to describe the electron in this system when it is in different orbitals. For this question, you will be working with an electron in the 1s orbital. The $\\psi$ for the 1s orbital is $\\psi = \\frac{1}{\\sqrt{4\\pi}}2\\left(\\frac{1}{a_0}\\right)^{\\frac{3}{2}}e^{-\\frac{r}{a_0}}$. The expectation value of radius describes the average distance at which you will find the electron in this orbital. This value can be described by the equation below: $\\langle r\\rangle = \\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^{\\infty}\\psi^*\\,r\\,\\psi\\,r^2\\sin\\theta\\,dr\\,d\\theta\\,d\\phi$. In the equation, $\\psi$ represents the wavefunction that describes the hydrogen atom system. $\\psi^*$ is the complex conjugate of $\\psi$. A complex conjugate simply inverses complex numbers. For instance, the complex conjugate of 2i is -2i. If an equation does not have any complex numbers, $\\psi^*$ will be equal to $\\psi$. Set up the equation for solving the expectation value of radius.",
+        "key_complete": "$\\langle r\\rangle = \\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^{\\infty}\\left(\\frac{1}{\\sqrt{4\\pi}}2\\left(\\frac{1}{a_0}\\right)^{\\frac{3}{2}}e^{-\\frac{r}{a_0}}\\right)^2 r^3\\sin\\theta\\,dr\\,d\\theta\\,d\\phi$",
+        "key_breakdown": [
+          [
+            {
+              "key": "setting up the equation",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Given the following relationships: i. $\\int_0^{2\\pi}\\int_0^{\\pi}\\frac{1}{4\\pi}\\sin\\theta\\,d\\theta\\,d\\phi = 1$; ii. $\\int_0^{\\infty}e^{-\\frac{2r}{a_0}}r^3\\,dr = \\frac{3a_0^4}{8}$. Solve for the expectation value of radius. Leave your answer in terms of $a_0$.",
+        "key_complete": "$\\langle r\\rangle = \\int_0^{2\\pi}\\int_0^{\\pi}\\int_0^{\\infty}\\left(\\frac{1}{\\sqrt{4\\pi}}2\\left(\\frac{1}{a_0}\\right)^{\\frac{3}{2}}e^{-\\frac{r}{a_0}}\\right)^2 r^3\\sin\\theta\\,dr\\,d\\theta\\,d\\phi = \\int_0^{2\\pi}\\int_0^{\\pi}\\frac{1}{4\\pi}\\sin\\theta\\,d\\theta\\,d\\phi\\int_0^{\\infty}4\\left(\\frac{1}{a_0}\\right)^3e^{-\\frac{2r}{a_0}}r^3\\,dr = \\frac{3a_0}{2}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct answer $\\langle r\\rangle = \\frac{3a_0}{2}$",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The most probable distance describes the distance at which you are most likely to find the electron in this orbital. It can be treated like a relative maximum in the probability distribution (P(r)) of the wavefunction ($\\psi$). If $P(r) = \\psi^*\\psi r^2$, when is the probability distribution at a maximum? Leave your answer in terms of $a_0$. (Hint: what is the slope of P(r) at a relative maximum?)",
+        "key_complete": "$P(r) = \\frac{1}{4\\pi}4\\left(\\frac{1}{a_0}\\right)^3e^{-\\frac{2r}{a_0}}r^2$; $\\frac{dP}{dr} = \\frac{1}{4\\pi}4\\left(\\frac{1}{a_0}\\right)^3\\left[\\left(-\\frac{2}{a_0}\\right)e^{-\\frac{2r}{a_0}}r^2 + e^{-\\frac{2r}{a_0}}2r\\right]$; $0 = -\\frac{1}{a_0}r^2 + r$; $r = a_0$",
+        "key_breakdown": [
+          [
+            {
+              "key": "setting up P(r)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting derivative equal to 0",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer $r = a_0$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "What is the relationship between $\\langle r\\rangle$ and the most probable distance? Draw a probability distribution graph that shows this relationship.",
+        "key_complete": "$\\langle r\\rangle$ is greater than the most probable distance. <img alt='graph of P(r) versus r: a curve rising from zero to a peak and then decaying with a long tail to the right (skewed right); the peak is labeled rmp and a point to the right of the peak is labeled <r>'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "saying $\\langle r\\rangle$ is greater",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "showing graph skewed to the right",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Can either of these two models, the Bohr model or the hydrogen atom model, be used for $B^{3+}$? Why or why not?",
+        "key_complete": "No, it cannot because $B^{3+}$ has two electrons and the hydrogen atom model doesn't account for electron repulsions",
+        "key_breakdown": [
+          [
+            {
+              "key": "saying no",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining why ($B^{3+}$ has two electrons and the models don't account for electron repulsions)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "Aluminum chloride ($AlCl_3$) is an important catalyst for organic reactions. It readily deliquesces, or absorbs moisture, when exposed to air. It sublimes at a temperature of 192.4°C. In laboratories, the following apparatus can be used for $AlCl_3$ synthesis, where D has 0.80 g kitchen aluminum foil in it. <img alt='apparatus diagram: flask A containing MnO2 with concentrated hydrochloric acid added from a dropping funnel and heated; gas passes through wash bottles B and C, then into tube D (containing aluminum foil, heated, with a narrowing in the tube above D), then to collection vessel E, with drying tube F attached'> The reaction proceeds as follows: $2Al + 3Cl_2 \\to 2AlCl_3$.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The skeleton equation of the reaction in flask A is shown below. Balance the equation and determine how many moles of electrons are transferred if 1.12 L $Cl_2$ is produced. Assume STP conditions. $\\_HCl + \\_MnO_2 \\to \\_H_2O + \\_Cl_2 + \\_MnCl_2$",
+        "key_complete": "1. $4HCl + MnO_2 \\to 2H_2O + Cl_2 + MnCl_2$. 2. $PV = nRT$; $(1\\,atm)(1.12\\,L) = n(0.08206\\,\\frac{atm\\,L}{mol\\,K})(273.15\\,K)$; $n = 0.05\\,mol\\,Cl_2$ produced; 0.1 mol $Cl^-$ reacted; 0.1 mol electrons transferred",
+        "key_breakdown": [
+          [
+            {
+              "key": "balancing the equation ($4HCl + MnO_2 \\to 2H_2O + Cl_2 + MnCl_2$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using $PV = nRT$ to get the moles of $Cl_2$ (using V(1 mol gas) = 22.4 L at STP is acceptable)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "converting the moles of $Cl_2$ to the moles of electrons and correct final answer (0.1 mol electrons)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "In reactor B, a saturated $NaCl$ solution is used to absorb any residual $HCl$ gas in the $Cl_2$ product from flask A. Using knowledge of equilibrium, justify the use of saturated $NaCl$ solution and include necessary equations. Hint: chlorine reacts reversibly with water to form hydrochloric acid and hypochlorous acid.",
+        "key_complete": "$Cl_2 + H_2O \\rightleftharpoons 2H^+ + Cl^- + ClO^-$ or $Cl_2 + H_2O \\rightleftharpoons H^+ + Cl^- + HClO$. In a saturated $NaCl$ solution, $[Cl^-]$ is high, causing the equilibrium of the reaction above to shift to the left (towards $Cl_2$) to relieve the stress caused by the excess $Cl^-$ ions. This means more $Cl_2$ will be formed from the equilibrium reaction, effectively preventing $Cl_2$ from dissolving in water.",
+        "key_breakdown": [
+          [
+            {
+              "key": "writing out the equation ($Cl_2 + H_2O \\rightleftharpoons H^+ + Cl^- + HClO$ or equivalent)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct explanation (high $[Cl^-]$ shifts the equilibrium to the left, preventing $Cl_2$ from dissolving in water)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The drying tube F contains soda lime, which is a granulated mixture of calcium oxide and sodium hydroxide. Briefly list two purposes of employing this apparatus. Be sure to include both what it does and what would happen if it was absent.",
+        "key_complete": "Absorb unreacted chlorine so that the toxic gas isn't released to the atmosphere. Prevent moisture in the air from entering E and ruining the product. Serve as an outlet for gas so that the apparatus doesn't explode. (+1 point for every correct answer, max: +2 points)",
+        "key_breakdown": [
+          [
+            {
+              "key": "one correct purpose: absorbing unreacted chlorine so the toxic gas isn't released to the atmosphere; preventing moisture in the air from entering E and ruining the product; or serving as an outlet for gas so the apparatus doesn't explode",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "a second, different correct purpose from the list above",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Right on top of the letter \"D\", there is a narrowing in the tube. What simple measure could be taken if $AlCl_3$ solidifies and clogs up that tube?",
+        "key_complete": "Heat the clogging with flame. ($AlCl_3$ readily sublimes at a temperature of 192 °C)",
+        "key_breakdown": [
+          [
+            {
+              "key": "heating the clogging with flame",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "After the reaction in D is completed, all solidified $AlCl_3$ is collected to calculate the purity of the kitchen aluminum foil. The $AlCl_3$ sample is dissolved in water to make a 50 mL solution. 1 mL of that solution is taken out and further diluted to 100 mL. 1 mL of 1 M $K_2CrO_4$ solution is then added to the diluted solution. After that, titration is performed using 0.1 M $AgNO_3$ solution. <img alt='table: AgCl: Ksp = 1.8×10^-10, solubility 1.7×10^-5 mol/L, white solid; Ag2CrO4: Ksp = 2.0×10^-12, solubility 8×10^-5 mol/L, brown red solid'> Given the information above, describe what you expect to observe at the endpoint of the titration.",
+        "key_complete": "Brown red precipitates in white cloudy solution and doesn't dissolve back in 30 seconds. (+1 point for every correct answer, max: +2 points)",
+        "key_breakdown": [
+          [
+            {
+              "key": "one correct observation: brown red precipitates; in white cloudy solution; or doesn't dissolve back in 30 seconds",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "a second, different correct observation from the list above",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Consider only the reaction between silver ions and chloride ions. If 11.30 mL $AgNO_3$ is used to reach the endpoint, determine the purity of the kitchen aluminum foil in % (no need to show your work). Assume impurities stay unreacted.",
+        "key_complete": "$\\frac{11.30\\times10^{-3}\\times0.1\\times50}{3}\\times26.982 = 0.508161\\,g\\,Al$; $\\frac{0.508161}{0.80} \\approx 63.5\\%$ (answers within 63%-64% are all acceptable)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct answer (63.5%; answers within 63%-64% are all acceptable)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "g",
+        "stem": "In acidic solutions, $CrO_4^{2-}$ is converted into $Cr_2O_7^{2-}$ and can react with chloride: $Cr_2O_7^{2-} + 14H^+ + 6Cl^- \\to 2Cr^{3+} + 7H_2O + 3Cl_2$. How would this affect the value of the calculated purity? Circle your answer. i. Larger than the true purity value; ii. No effect; iii. Lower than the true purity value; iv. Cannot be determined",
+        "key_complete": "iii. Lower than the true purity value",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling iii. Lower than the true purity value",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Lewis structure requires all atoms to follow the octet rule whenever possible, but a wide range of exceptions exist. For neutral molecules, the number of electrons that the center atom can have can be determined by the sum of its valence electrons and the absolute value of its oxidation number. For example, the S in $SO_2$ has $6 + |+4| = 10$ electrons around it.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Use the formula given to calculate the number of electrons around the center atoms of the following molecules. $POCl_3$, $NO_2$, $BH_3$",
+        "key_complete": "$POCl_3$: 10; $NO_2$: 9; $BH_3$: 6",
+        "key_breakdown": [
+          [
+            {
+              "key": "$POCl_3$: 10",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "$NO_2$: 9",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "$BH_3$: 6",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "For which molecule are the conclusions made about it in part (a) obviously wrong? Explain why and draw the correct Lewis structure for that molecule. Draw every equivalent resonance structure, and label all formal charges.",
+        "key_complete": "$NO_2$. Only elements from row 3 or beyond could have more than 8 electrons, because they have empty d orbitals that could contain the excess electrons. <img alt='two resonance structures of NO2 connected by a double-headed arrow: in each, N carries one unpaired electron and a +1 formal charge, is double bonded to one O (two lone pairs) and single bonded to the other O (three lone pairs, -1 formal charge); the double and single bonds swap sides between the two structures'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying $NO_2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct explanation (only elements from row 3 or beyond have empty d orbitals that could contain more than 8 electrons)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "drawing the correct Lewis structure and the corresponding resonance structure",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Explain with Lewis structure drawings why $AlCl_3$ tends to dimerize and $BeCl_2$ tends to polymerize. Use arrows to show coordinate bonds.",
+        "key_complete": "$BeCl_2$: <img alt='a chain of Be atoms each bridged to the next by two Cl atoms, with arrows from Cl lone pairs to the neighboring Be showing coordinate bonds (polymer)'> $AlCl_3$: <img alt='Al2Cl6 dimer: two Al atoms each with two terminal Cl atoms, bridged by two Cl atoms, with arrows from the bridging Cl lone pairs to the other Al showing coordinate bonds'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct drawing of $AlCl_3$ (dimer with coordinate bonds)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct drawing of $BeCl_2$ (polymer with coordinate bonds)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The violation of the octet rule could be explained by frontier molecular orbital theory. Take $SO_2$ as an example again. <img alt='Lewis structure of SO2: S with one lone pair, double bonded to each of two O atoms, each O with two lone pairs'> Since every atom is $sp^2$ hybridized, the three unused p orbitals constitute a group of three delocalized pi bonds across the whole molecule, which contain the four excess electrons. This group of pi bonds is named $\\Pi_3^4$, for there are 3 central atoms and 4 electrons participating in bonding. Name the groups of pi bonds for the following molecules. $SO_3$, $ClO_2$",
+        "key_complete": "$SO_3$: $\\Pi_4^6$; $ClO_2$: $\\Pi_3^5$",
+        "key_breakdown": [
+          [
+            {
+              "key": "$SO_3$: $\\Pi_4^6$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "$ClO_2$: $\\Pi_3^5$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "What is the deal with electron-deficient species then? Take the borane series for example. The structure of diborane ($B_2H_6$) is shown below. The two boron atoms and the hydrogen between them each contribute one orbital to form a molecular bonding orbital, which contains two electrons. This MO is called a hydrogen bridge bond. Due to the bond arcs, it is also known as a bent bond, a banana bond, or a three-center bond. <img alt='structure of diborane B2H6: two B atoms each with two terminal H atoms, connected by two bridging H atoms drawn as curved (banana) bonds above and below'> Do you expect the bond angle between the two banana bonds to be more or less than 109°? Why?",
+        "key_complete": "Less. The banana bond is a 3 center 2 electron bond, so its electron density is smaller than the pure B-H bond, which is a 2 center 2 electron bond. The bonds with lower electron density repel each other less strongly. Therefore, the bond angle between the two banana bonds should be less than 109°. <img alt='diborane geometry: terminal B-H 119 pm, bridging B-H 131 pm, terminal H-B-H angle 120°, bridging H-B-H angle 97°, B-H-B angle 83°'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct answer (less than 109°)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct explanation (the 3-center 2-electron banana bond has lower electron density than a 2-center 2-electron B-H bond, so the banana bonds repel each other less strongly)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Comparing the formation of hydrogen bridge bonds, explain how the center boron atom in pentaborane ($B_5H_9$) achieves an octet. <img alt='two equivalent representations of pentaborane B5H9: a square pyramid of B atoms with the apical B bearing one terminal H, each basal B bearing one terminal H, and four bridging H atoms along the basal B-B edges; the second drawing shows the central (apical) B bonded to H and to the basal borons'>",
+        "key_complete": "One B-H bond and two B-B bonds contain 6 electrons. The three adjacent boron atoms each contribute a ($sp^3$ hybrid) orbital to form a three-center bond, which contains 2 electrons.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that one B-H bond and two B-B bonds contain 6 electrons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that three adjacent boron atoms each contribute an ($sp^3$ hybrid) orbital to form a three-center bond containing 2 electrons",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "g",
+        "stem": "Given the boron framework of hexaborane ($B_6H_{12}$), work out its Lewis structure. Following the example of diborane, put the symbol of hydrogen (H) on a B-B bond to symbolize a bridge bond. You do not need to show other types of three-center bonds. (Hint: in hexaborane, there are 6 three-center bonds and 8 terminal B-H bonds.) <img alt='boron framework of hexaborane: three B atoms in a top row and three B atoms in a bottom row, connected by B-B bonds forming a strip of four triangles'>",
+        "key_complete": "<img alt='hexaborane Lewis structure: 8 terminal H (two on the top-left B, two on the bottom-right B, one on each of the other four B) and 4 bridging H placed on the B-B bonds top-left–bottom-left, top-middle–top-right, bottom-left–bottom-middle, and top-right–bottom-right'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "completely correct terminal bonds",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "completely correct bridge bonds",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "h",
+        "stem": "What do you expect is the geometry of tetraborane ($B_4H_{10}$)? Put the symbol for boron (B) at appropriate vertices of the given octahedron to indicate the molecular geometry of tetraborane. One position is already given. <img alt='structure of tetraborane B4H10: two central B atoms bonded to each other, each with one terminal H, and two outer B atoms each with two terminal H, connected to the central borons by four bridging H; next to it an empty octahedron with B already placed at the top vertex'>",
+        "key_complete": "<img alt='octahedron with B placed at the top vertex and at three adjacent equatorial vertices, so the four borons form a trigonal pyramid'> Other positions are possible as long as four borons form a trigonal pyramid.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct positioning of borons (other positions are possible as long as four borons form a trigonal pyramid)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Hydrogen halides are inorganic compounds which are all gases at room temperature and Arrhenius acids with a general formula HX, where X can be fluorine, chlorine, bromine, iodine, astatine, or tennessine. For your chemistry class, you need to synthesize a hydrogen halide. $H_2(g) + X_2(g) \\to 2HX(g)$",
+    "total_point": 12,
+    "children": [
+      {
+        "part": "a",
+        "stem": "For the above reaction, propose a mechanism. Note that the X-X bond is weak and can break apart into active radicals which react with $H_2$. Your mechanism will have three parts, with the first step being $X_2$ breaking into 2 $X\\bullet$ ($k = k_1$), second step being a reversed reaction of the first step ($k = k_{-1}$), and the third step being a product formation step ($k = k_2$)",
+        "key_complete": "$X_2(g) \\to 2X\\bullet$ ($k_1$); $2X\\bullet \\to X_2(g)$ ($k_{-1}$); $H_2(g) + 2X\\bullet(g) \\to 2HX(g)$ ($k_2$)",
+        "key_breakdown": [
+          [
+            {
+              "key": "first step $X_2(g) \\to 2X\\bullet$ ($k_1$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "second step $2X\\bullet \\to X_2(g)$ ($k_{-1}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "third step $H_2(g) + 2X\\bullet(g) \\to 2HX(g)$ ($k_2$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Assume the first step of the mechanism is the slow, rate determining step. Find the rate law equation based on this information.",
+        "key_complete": "$X_2(g) \\to 2X\\bullet$; Rate $= k_1[X_2]$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct rate equation Rate $= k_1[X_2]$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Now assume the third step was the rate determining step, and the first two steps are in rapid equilibrium. Revise your rate law equation based on this information.",
+        "key_complete": "$k_1$ and $k_{-1}$ are in equilibrium. $k_1[X_2] = k_{-1}[X\\bullet]^2$; $[X\\bullet] = \\sqrt{\\frac{k_1[X_2]}{k_{-1}}}$. For the third step: Rate $= k_2[H_2][X\\bullet]^2$. Plugging in for $[X\\bullet]$: Rate $= \\frac{k_1k_2}{k_{-1}}[X_2][H_2]$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct expression of $[X\\bullet]$ ($[X\\bullet] = \\sqrt{\\frac{k_1[X_2]}{k_{-1}}}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final rate equation (Rate $= \\frac{k_1k_2}{k_{-1}}[X_2][H_2]$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Find the expected rate law using steady state approximation.",
+        "key_complete": "a. $\\frac{d[X\\bullet]}{dt} = k_1\\cdot[X_2]$; b. $-\\frac{d[X\\bullet]}{dt} = k_{-1}[X\\bullet]^2 + k_2[H_2]\\cdot[X\\bullet]^2$; c. $k_1\\cdot[X_2] = k_{-1}[X\\bullet]^2 + k_2[H_2]\\cdot[X\\bullet]^2$; d. $[X\\bullet]^2 = \\frac{k_1[X_2]}{k_{-1}+k_2[H_2]}$; e. Rate $= k_2[H_2][X\\bullet]^2 = \\frac{k_2k_1[H_2][X_2]}{k_{-1}+k_2[H_2]}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $\\frac{d[X\\bullet]}{dt} = k_1[X_2]$ and correct $-\\frac{d[X\\bullet]}{dt} = k_{-1}[X\\bullet]^2 + k_2[H_2][X\\bullet]^2$",
+              "point": 1
+            },
+            {
+              "key": "correct steady-state equation $k_1[X_2] = k_{-1}[X\\bullet]^2 + k_2[H_2][X\\bullet]^2$ given directly (then no separate points for the two rate expressions)",
+              "point": 1
+            },
+            {
+              "key": "only one of $\\frac{d[X\\bullet]}{dt}$ (formation) or $-\\frac{d[X\\bullet]}{dt}$ (consumption) correct",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct $[X\\bullet]^2 = \\frac{k_1[X_2]}{k_{-1}+k_2[H_2]}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct rate law expression Rate $= \\frac{k_2k_1[H_2][X_2]}{k_{-1}+k_2[H_2]}$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Imagine there is a mixture of $F_2$, $Cl_2$, $Br_2$, and $I_2$, all in the gas phase at the same temperature. Of these, what gas has the greatest average velocity (moves the fastest)?",
+        "key_complete": "$F_2$, because it is the lightest",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the correct halide ($F_2$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct justification (it is the lightest)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Find the root mean square velocity of $X_2$ that you identified from part e at 298 K in m/s. (Assume that $F_2$, $Cl_2$, $Br_2$, and $I_2$ are all gases at 298 K). If you did not answer the previous question, assume that $X_2$ is $Br_2$ gas.",
+        "key_complete": "$F_2$: $V = \\sqrt{3RT\\frac{1}{0.038\\,kg/mol}} = 442.3\\,m/s$; $Cl_2$: $V = \\sqrt{3RT\\frac{1}{0.071\\,kg/mol}} = 323.8\\,m/s$; $Br_2$: $V = \\sqrt{3RT\\frac{1}{0.160\\,kg/mol}} = 215.7\\,m/s$; $I_2$: $V = \\sqrt{3RT\\frac{1}{0.254\\,kg/mol}} = 171.1\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct value for the root mean square velocity (based on the gas identified in part e, or $Br_2$ gas if part e was not answered)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Polymers are large macromolecules that are composed of identical repeating units called monomers. There are many different natural polymers, including silk, proteins, and DNA. However, this question will focus on synthetic polymers, which are built by engineers and scientists through a wide variety of techniques. You use polymers all the time, whether it is the polyester in your favorite shirt, the non-stick Teflon pan you use to cook dinner, or the nylon in your dental floss. All the plastics you use in your everyday life are polymers: polyethylene in grocery store plastic bags, polystyrene in styrofoam to-go boxes, etc. This question will walk you through some of the fundamental concepts of polymer chemistry.",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "When a polymer is synthesized, chains of many different lengths are formed at the same time. To characterize the average molecular weight, chemists can find the mean molecular weight of all the different chains. Using the data given below, what is the average molecular weight of this sample of polymers? <img alt='table of number of polymers of a given molecular weight (N_i) vs molecular weight (M_i, g/mol): 1 – 250,000; 4 – 375,000; 6 – 415,000; 9 – 575,000; 12 – 650,000; 14 – 725,000; 13 – 800,000; 7 – 850,000; 5 – 925,000; 2 – 975,000'>",
+        "key_complete": "Total = 73 polymers. Average molecular weight = (1/73)(250,000) + (4/73)(375,000) + (6/73)(415,000) + (9/73)(575,000) + (12/73)(650,000) + (14/73)(725,000) + (13/73)(800,000) + (7/73)(850,000) + (5/73)(925,000) + (2/73)(975,000) = 688904.109589 g/mol",
+        "key_breakdown": [
+          [
+            {
+              "key": "finding the mean",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct value: 688,904 g/mol",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Another measure of the molecular weight of a sample of polymers of different sizes is the weight average molecular weight. This value is based on the weight fraction of each chain size. The weight fraction of a certain length chain in a polymer sample is the proportion of the total mass that the specific chain length represents. In mathematical terms, $weight\\ fraction = \\frac{N_iM_i}{sum\\ of\\ all\\ N_iM_i}$. The weight average molecular weight is found by summing the products of the weight fraction of a particular length and the molecular weight of that particular length. Using the same data above, find the weight average molecular weight of the same polymer sample.",
+        "key_complete": "Total of $N_iM_i$ = 50,290,000. $Weight\\ Average\\ Molecular\\ Weight = \\left(\\frac{1*250000}{50290000}*250000\\right) + \\left(\\frac{4*375000}{50290000}*375000\\right) + \\left(\\frac{6*415000}{50290000}*415000\\right) + \\ldots$ Weight Average Molecular Weight = 728168.622 g/mol",
+        "key_breakdown": [
+          [
+            {
+              "key": "writing out the equation for weight average molecular weight",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer of 728,169 g/mol",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "One method that polymer chemists use to separate and analyze polymers of different sizes is size exclusion chromatography. Size exclusion chromatography involves running a solution of the polymer sample through a porous solid material.",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Using what you know about chromatography in general and the set-up given here, what are the mobile and solid phases in this form of chromatography? Mobile phase: ___ Solid phase: ___",
+            "key_complete": "Mobile phase: Solution of polymer sample. Solid phase: Porous solid material",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct mobile phase (solution of polymer sample)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct solid phase (porous solid material)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Do larger or smaller polymers come through a column of this porous material first? Explain your answer in 2-3 sentences. (Hint: Consider which polymers can interact with the pores and which ones cannot, and how this impacts their elution order.)",
+            "key_complete": "This form of chromatography works on the principle that smaller polymers will get stuck in the pores and move through the porous material more slowly. Thus, larger polymers will go straight through the column and come out first.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "large polymers come out first",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "small polymers get stuck in pores",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "A plot known as a chromatogram is shown below. The x-axis is how long it takes for the polymer chain to elute. What do the peaks represent? <img alt='chromatogram: signal (mV, 0–500) vs time (min, 0–25) with several peaks labeled 8.597, 12.047, 12.506, 13.287, 14.089 (tallest, ~500 mV), 14.654, 16.594, and 18.592'>",
+            "key_complete": "The peaks represent the polymers of different chain lengths coming out of the column, with larger polymers come out first and the smaller polymers come out later. The heights of the peaks indicate the relative amounts of polymer of each length",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly identifying that each peak corresponds to a polymer of a certain chain length",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "explaining that the peak heights represent the relative amounts of polymer of each chain length",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iv",
+            "stem": "How do you think the above chromatogram would change if the pores in the solid material were too small to let any polymers through?",
+            "key_complete": "If the pores were too small, all the polymers would run through at the same time, so there would be no separation between the peaks in the chromatogram. The chromatogram would be 1 large peak on the far left (low time).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that there will be 1 single peak",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Some polymer chains have both rigid crystalline regions and more flexible amorphous regions. Together, these different types of regions give polymers unique properties. Only polymer chains with at least one crystalline region can melt. However, all polymers have what is known as a glass transition temperature, when chains start to slide past each other.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Looking at the chemical structure of Nylon below, why do you think separate polymer chains tend to stack together? <img alt='repeat unit of Nylon 6,6: -NH-(CH2)6-NH-C(=O)-(CH2)4-C(=O)-'>",
+            "key_complete": "Hydrogen bonds between the N-H and C=O keep the Nylon chains together. A series of intermolecular hydrogen bonds are strong enough to hold chains \"in Parallel.\"",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating hydrogen bonds",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "The glass transition temperature is the temperature at which polymer chains just start to slide past each other. Why do you need to input energy to cause chains of Nylon to move past each other? Explain your answer in 1-2 sentences.",
+            "key_complete": "Energy needs to be added to break hydrogen bonds. Once hydrogen bonds are broken, the separate chains can move past each other.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that energy is needed to break hydrogen bonds",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "explanation that hydrogen bonds need to break to slide chains against each other",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "For polystyrene, which value would you expect to be greater and why? Melting temperature of a polymer / Glass transition temperature of a polymer",
+            "key_complete": "I would expect the melting temperature to be higher because the melting temperature breaks up the rigid crystalline structure in polystyrene. The glass transition temperature represents the amount of energy required for chains to just begin to wiggle past each other.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "saying that melting temperature is higher",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct explanation (melting breaks up the rigid crystalline structure, while the glass transition only requires chains to begin to wiggle past each other)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "7",
+    "stem": "Molecular orbital theory is a theory used to describe the electronic structure and properties of molecules based on principles of quantum mechanics. A molecular orbital diagram illustrates the combination of atomic orbitals from individual atoms into molecular orbitals within a molecule. For example, the molecular orbital diagram for $OH^-$ is shown. <img alt='MO diagram of OH-: H 1s (one electron) on the left, O 2s (two electrons) and 2p (four electrons) on the right; OH- MOs in the middle from bottom: 1nb (filled, from O 2s), σ bonding (filled, from H 1s and O 2p), 2nb pair (both filled, O 2p), σ* (empty)'> You know that methane ($CH_4$) has tetrahedral geometry, but what if it actually had square-planar geometry instead? <img alt='ball-and-stick models of CH4 in tetrahedral geometry (left) and square-planar geometry (right)'>",
+    "total_point": 10,
+    "children": [
+      {
+        "part": "a",
+        "stem": "This would lead to methane having a MO diagram shown below. Fill in the MO diagram of square-planar methane. <img alt='empty MO diagram of square-planar methane: Carbon AOs on the left (2s low, 2px 2py 2pz higher), Hydrogen group orbitals on the right (four degenerate levels), and Methane MOs in the middle, from bottom: one bonding MO (from C 2s), a degenerate pair of bonding MOs (from C 2px, 2py), one nonbonding MO at the hydrogen group orbital energy, one nonbonding MO at the C 2p energy (2pz), one antibonding MO, and a degenerate pair of antibonding MOs at the top'>",
+        "key_complete": "(The answer key does not show the filled diagram.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct Carbon 2s orbital",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct Carbon 2p orbitals",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct Hydrogen Group orbitals",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct Methane MO's",
+              "point": 1.5
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "What is the bond order of each individual C-H bond in square-planar methane?",
+        "key_complete": "$\\frac{1}{2}\\left(\\frac{\\#bonding\\ electrons - \\#antibonding\\ electrons}{\\#\\ of\\ bonds}\\right) = \\left(\\frac{1}{2}\\right)\\left(\\frac{6}{4}\\right) = \\frac{3}{4}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct bond order ($\\frac{3}{4}$)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Given that the tetrahedral MO diagram of methane results in a bond order of 1 for each C-H bond, explain why the preferred structure of methane is tetrahedral. Use orbitals and bond energy arguments to support your explanation, and clarify why the bond order of tetrahedral methane is consistent with its spatial configuration.",
+        "key_complete": "A square-planar geometry for methane would lead to the bond order of each C-H bond being ¾ compared to a bond order of 1 for tetrahedral C-H. A higher bond order means stronger and more stable bond that is overall lower in energy. A tetrahedral shape allows for the maximum symmetry between the orbitals of C and H, which leads to a maximum orbital overlapping, allowing for a stronger bond and a larger bond order of 1.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that the bond order of each C-H bond in a square-planar geometry is less than that in a tetrahedral geometry",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that a higher bond order means a stronger and a more stable bond",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying that a tetrahedral shape allows for the maximum symmetry between the orbitals of C and H",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that the maximum symmetry leads to optimized overlap",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that the optimized overlap leads to stronger bonds and a larger bond order of 1 for each C-H bond",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,1133 @@
+[
+  {
+    "part": "1",
+    "stem": "Water is known as the \"universal solvent\" in biochemistry because a wide spectrum of solutes can be readily dissolved in water. However, for species that are hard to dissolve in water, we need to use equilibrium to determine the accurate amount a chemical will dissolve. This question will start from solubility calculation in aqueous solution. Then we will explore how water changes when organic compounds dissolve, and discuss the limited solubility of organic compounds in water using thermodynamic data.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "List one characteristic of the species that are soluble in water.",
+        "key_complete": "Polar (ionic, charged, able to form hydrogen bonds, etc. are also acceptable)",
+        "key_breakdown": [
+          [
+            {
+              "key": "polar (ionic, charged, able to form hydrogen bonds, etc. are also acceptable)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Write the expression for the solubility equilibrium constant $K_{sp}$ of $Zn(OH)_2$.",
+        "key_complete": "$K_{sp} = [Zn^{2+}][OH^-]^2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct expression of $K_{sp}$: $K_{sp} = [Zn^{2+}][OH^-]^2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "If the $K_{sp}$ for $Zn(OH)_2$ is $3.00\\times10^{-16}$, calculate the concentration of $OH^-$ ions in water, assuming nothing is dissolved in the water initially.",
+        "key_complete": "ICE Table for $Zn(OH)_2 + H_2O(l) \\rightleftharpoons Zn^{2+}(aq) + 2OH^-(aq)$: Initial: 0, 0; Change: +x, +2x; Equilibrium: x, 2x. Using the $K_{sp}$ formula: $(x)(2x)^2 = 4x^3 = 3.00\\times10^{-16}$; $x^3 = 7.50\\times10^{-17}$; $x = 4.22\\times10^{-6}$; $[OH^-] = 2x = 8.43\\times10^{-6}\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct ICE table setup",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct equation using the $K_{sp}$ formula ($(x)(2x)^2 = 3.00\\times10^{-16}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer ($[OH^-] = 8.43\\times10^{-6}\\,M$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Assume 1.0 M of NaOH is added to water before the experiment begins. How would this affect the solubility of $Zn(OH)_2$? Explain by showing calculations.",
+        "key_complete": "Assumption: NaOH fully dissociates in water, so the initial concentration of $OH^-$ is 1.0 M. ICE Table for $Zn(OH)_2 + H_2O(l) \\rightleftharpoons Zn^{2+}(aq) + 2OH^-(aq)$: Initial: 0, 1; Change: +x, +2x; Equilibrium: x, 1 + 2x. Using the $K_{sp}$ formula: $(x)(1 + 2x)^2 = 3.00\\times10^{-16}$. Since x is small compared to 1.0, 2x is negligible compared to 1: $(x)(1)^2 = 3.00\\times10^{-16}$; $x = 3.00\\times10^{-16}$. Thus, only $3.00\\times10^{-16}$ M of $Zn^{2+}$ dissolves, which is significantly smaller than the $4.22\\times10^{-6}$ M calculated in the previous question.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that 1.0 M of NaOH corresponds to 1.0 M of initial $[OH^-]$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct ICE table setup",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct equation using the $K_{sp}$ formula ($(x)(1 + 2x)^2 = 3.00\\times10^{-16}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct concentration of $Zn^{2+}$ ($3.00\\times10^{-16}$ M)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct comparison of the concentration of $Zn^{2+}$ in this question with the previous scenario (significantly smaller)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      },
+      {
+        "part": "e",
+        "stem": "When working with organic materials, water can be tricky to deal with because most organic molecules do not dissolve in water and will form immiscible layers instead. The following table provides thermodynamics data for dissolving some organic compounds in water at 303 K, based on Mirgorod's work (2014). <img alt='table with columns Hydrocarbon, $\\Delta G^\\circ_s$ (kJ/mol), $-\\Delta H^\\circ_h$ (kJ/mol), $-\\Delta S^\\circ_h$ (J/(mol K)), $-\\Delta H^\\circ_{ph.tr}$ (kJ/mol); rows: Butane: —, 26.0, 176.3, 5.0; Pentane: 28.6, 28.4, 188.7, 4.9; Hexane: 32.5, 31.5, 197.7, 4.8'> Calculate the equilibrium constant $K$ of dissolving pentane in water at 303 K, using the provided $\\Delta G^\\circ_s$ (change in standard Gibbs free energy of dissolution) values in the table.",
+        "key_complete": "$\\Delta G^\\circ_s = -RT\\ln K$, $R = 8.314\\,\\frac{J}{mol\\cdot K}$, $T = 303\\,K$; $\\ln K = \\frac{\\Delta G^\\circ}{-RT} = \\frac{28.6\\,kJ/mol}{-8.314\\times10^{-3}\\,kJ/mol\\cdot K\\times303\\,K} = -11.35$; $K = e^{\\ln K} = e^{-11.35} = 1.17\\times10^{-5}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct equation relating $\\Delta G^\\circ$ and $K$ ($\\Delta G^\\circ_s = -RT\\ln K$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer ($K = 1.17\\times10^{-5}$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Sketch how water molecules and a pentane molecule interact when pentane is added to water. Represent pentane as a sphere (draw only one pentane molecule) and include approximately five water molecules around it to illustrate their interaction. Draw each water molecule with its bent molecular structure, clearly showing the hydrogen (H) atoms and oxygen (O) atoms. Label the pentane molecule to distinguish it from the water molecules.",
+        "key_complete": "<img alt='sketch with color code (red sphere: H atoms, blue sphere: O atoms, green sphere: pentane molecule): a green pentane sphere at the center surrounded by about five bent water molecules (blue O with two red H each) forming a hydrogen-bonded cage around it, with the water molecules in non-uniform orientations'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing water molecules forming a hydrogen bonded cage around the pentane (the bent structure of water molecules must be shown)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "demonstrating the correct non-uniform alignment of water molecules (i.e. hydrogen atoms shouldn't all be facing away from or toward the pentane molecule)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "g",
+        "stem": "Refer solely to the $\\Delta S^\\circ_h$ (change in standard entropy of hydrophobic hydration) value provided in the table (Note that the table lists $-\\Delta S^\\circ_h$, not $\\Delta S^\\circ_h$): Is dissolving pentane in water entropically favorable? Then, explain why the $\\Delta S^\\circ_h$ value makes sense, focusing on how the presence of pentane affects the arrangement and mobility of water molecules.",
+        "key_complete": "Dissolving pentane in water is not entropically favorable, because the table shows that $\\Delta S^\\circ_h$ of dissolving pentane in water is -188.7 J/mol·K, which is a negative value. When pentane is introduced, water molecules are forced to be in this \"cage\" conformation as indicated by the drawing in part f, reducing their mobility and making the system more ordered. This leads to a decrease in entropy.",
+        "key_breakdown": [
+          [
+            {
+              "key": "answering that dissolving pentane in water is entropically unfavorable",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "associating negative $\\Delta S^\\circ_h$ (-188.7 J/mol·K) with the reduced entropy and unfavorable dissolving",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that water molecules form a cage surrounding the pentane molecule",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "associating the cage formation with reduced mobility and/or a more ordered system, hence reducing entropy (mentioning either reduced mobility or more ordered system will receive full point)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "h",
+        "stem": "Based on the table, how can you make dissolving pentane in water more energetically favorable? Assume $\\Delta S^\\circ_h$ & $\\Delta H^\\circ$ are constant across all temperatures. (No calculations needed)",
+        "key_complete": "To make this reaction more energetically favorable (i.e., make the $\\Delta G^\\circ_S$ more negative), lower the temperature of the reaction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning lower the temperature of the reaction",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "In the nuclear model of the atom, electrons are assumed to revolve around a fixed nucleus. Classically, since the electrons are constantly accelerating, they should eventually lose all the energy and spiral into the nucleus. Bohr, however, makes the assumption that the angular momentum of the electrons must be quantized, allowing the nuclear model to work and enabling us to calculate the orbital energies and radii for one-electron systems.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The energy of the second excited state for a one-electron ion is -37.78 eV. Identify the ion (include both the element symbol and the ionic charge).",
+        "key_complete": "$E_n = -13.6\\,eV\\times\\left(\\frac{Z^2}{n^2}\\right) = -37.78\\,eV$; $-13.6\\,eV\\times\\left(\\frac{Z^2}{3^2}\\right) = -37.78\\,eV$; $\\frac{Z^2}{3^2} = 2.777841176 \\Rightarrow Z^2 = 25 \\Rightarrow Z = 5$. Therefore, this one-electron ion is $B^{4+}$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that the second excited state corresponds to n=3",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using the correct $E_n$ equation to solve for Z",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "getting the correct Z (Z = 5)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "getting the correct element symbol (B or boron)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct ionic charge (4+)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "Considering a one-electron beryllium ion ($Be^{3+}$), calculate the energy emitted (in eV) when the electron transitions from the $n = 4$ to the $n = 3$ state. Round your answer to three decimal places.",
+        "key_complete": "$\\Delta E = E_3 - E_4 = \\left[-13.6\\,eV\\left(\\frac{4^2}{3^2}\\right)\\right] - \\left[-13.6\\,eV\\left(\\frac{4^2}{4^2}\\right)\\right] \\approx -10.578\\,eV$; $E_{emitted} = -\\Delta E = 10.578\\,eV$",
+        "key_breakdown": [
+          [
+            {
+              "key": "setting up the correct equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obtaining the correct energy value (both 10.578 eV and -10.578 eV are accepted as correct)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Calculate the wavelength (in nm) of a photon emitted during an electronic transition that releases 16.528 eV of energy. Round your answer to the nearest integer.",
+        "key_complete": "$16.528\\,eV = 16.528\\times1.6021773\\times10^{-19}\\,J = 2.64807864\\times10^{-18}\\,J$; $\\lambda = \\frac{hc}{\\Delta E} = \\frac{6.626076\\times10^{-34}\\,J\\cdot s\\times2.99792458\\times10^{8}\\,m\\cdot s^{-1}}{2.64807864\\times10^{-18}\\,J} = \\frac{1.98644761\\times10^{-25}\\,J\\cdot m}{2.64807864\\times10^{-18}\\,J} = 7.5\\times10^{-8}\\,m = 75\\,nm$",
+        "key_breakdown": [
+          [
+            {
+              "key": "getting the correct wavelength value (75 nm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "A metal is irradiated with light that has a wavelength of 100 nm. Knowing that the ejected electron has a kinetic energy of 10 eV, calculate the work function of the metal (in eV, and round to the second decimal place).",
+        "key_complete": "$\\lambda = 100\\,nm$. Energy of the photon: $E = h\\frac{c}{\\lambda} = 6.626076\\times10^{-34}\\,J\\cdot s\\times\\frac{2.99792458\\times10^{8}\\,m/s}{100\\times10^{-9}\\,m} \\approx 1.986\\times10^{-18}\\,J = 12.40\\,eV$. Work function: $KE = h\\nu - \\phi = E_{photon} - \\phi$; $\\phi = E_{photon} - KE = 12.40\\,eV - 10\\,eV = 2.40\\,eV$",
+        "key_breakdown": [
+          [
+            {
+              "key": "getting the correct photon energy (12.40 eV)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using the correct equation to calculate the work function ($\\phi = E_{photon} - KE$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct work function (2.40 eV)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Using the kinetic energy of the electrons given in part d (10 eV), calculate the momentum p (in $kg\\cdot\\frac{m}{s}$) and the de Broglie wavelength $\\lambda$ (in pm) of the ejected electron. Hint: $p = mv = \\sqrt{2m\\times\\left(\\frac{1}{2}mv^2\\right)}$",
+        "key_complete": "$10\\,eV = 10\\times1.6021773\\times10^{-19}\\,J = 1.6021773\\times10^{-18}\\,J$. Momentum: $p = \\sqrt{2m_e\\times KE} = \\sqrt{2\\times9.109390\\times10^{-31}\\,kg\\times1.6021773\\times10^{-18}\\,J} \\approx 1.708\\times10^{-24}\\,kg\\cdot\\frac{m}{s}$. Wavelength: $\\lambda = \\frac{h}{mv} = \\frac{h}{p} = \\frac{6.626076\\times10^{-34}\\,J\\cdot s}{1.708\\times10^{-24}\\,kg\\cdot\\frac{m}{s}} \\approx 3.878\\times10^{-10}\\,m = 387.8\\,pm$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the relationship between p and KE ($p = \\sqrt{2m_e\\times KE}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct momentum ($1.708\\times10^{-24}\\,kg\\cdot m/s$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct wavelength (387.8 pm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Since electrons behave as circular standing waves around the nucleus, an integer number of complete wavelengths must fit around the circumference of the orbit, which gives us the equation $2\\pi r = n\\lambda$, where n=1,2,3,4… If this electron is in the first Bohr orbit (n=1) of the $Be^{3+}$, calculate the velocity of the electron.",
+        "key_complete": "$r_1 = \\frac{n^2 a_0}{Z} = \\frac{1^2\\times52.9\\,pm}{4} = 13.225\\,pm$; $2\\pi r = n\\lambda$; $2\\pi r = n\\frac{h}{mv}$; $\\Rightarrow v = \\frac{nh}{2\\pi rm} = \\frac{1\\times6.626076\\times10^{-34}\\,J\\cdot s}{2\\pi\\times13.225\\times10^{-12}\\,m\\times9.109390\\times10^{-31}\\,kg} \\approx 8.75\\times10^{6}\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "getting the correct Bohr radius (13.225 pm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "substituting $\\lambda$ with the de Broglie wavelength equation ($2\\pi r = n\\frac{h}{mv}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct velocity ($8.75\\times10^{6}\\,m/s$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "The Particle-in-a-box (PIB) model is a foundational quantum mechanics model describing a particle confined within an infinitely high potential, and the potential energy within the box is assumed to be zero. The wave function of a particle in a one-dimensional box is given by: $\\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin\\left(\\frac{n\\pi x}{L}\\right)$, where L is the length of the box, and n is the quantum number.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "A particle in a one-dimensional box has a wave function of $\\psi(x) = \\psi_n(x)$. Given that this wave function has four nodes (a node is where the wavefunction is zero and changes signs), and the distance between two nearby nodes is 20 pm, determine the length of the box L and the quantum number n.",
+        "key_complete": "4 nodes $\\to$ n = 5; length of the box: $20\\,pm\\times5 = 100\\,pm$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct quantum number n = 5 (from 4 nodes)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct length of the box L = 100 pm",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Sketch the probability density distribution function $|\\psi_n(x)|^2$ for a particle confined to a one-dimensional box of length 80 pm in the n=4 state. Additionally, sketch the probability density distribution function for the next energy state $|\\psi_{n+1}(x)|^2$. Clearly indicate the position of the nodes in your drawing. Assume that the box starts at x = 0 pm and ends at x=80 pm.",
+        "key_complete": "$|\\psi_n(x)|^2$: <img alt='plot of $\\psi_n^2(x)$ for n=4: four equal positive humps between x=0 and x=80 pm, touching zero at the walls and at the nodes'> For n=4, there are 3 nodes at x=20, 40, and 60 pm, with boundaries at x=0 and 80 pm. $|\\psi_{n+1}(x)|^2$: <img alt='plot of $\\psi_{n+1}^2(x)$ for n=5: five equal positive humps between x=0 and x=L, touching zero at the walls and at the nodes'> For n+1=5, there are 4 nodes at x=16, 32, 48, and 64 pm, with boundaries at x=0 and 80 pm.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct drawing (general shape) of the n=4 graph $|\\psi_4(x)|^2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly denoting the positions of the nodes and boundaries of the n=4 graph (nodes at x=20, 40, 60 pm; boundaries at x=0 and 80 pm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct drawing (general shape) of the n+1=5 graph $|\\psi_5(x)|^2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly denoting the positions of the nodes and boundaries of the n+1=5 graph (nodes at x=16, 32, 48, 64 pm; boundaries at x=0 and 80 pm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "What is the probability of finding the particle in part b (in the n=4 state) in the region $20\\,pm \\le x \\le 70\\,pm$?",
+        "key_complete": "$p(20\\,pm \\le x \\le 70\\,pm) = \\frac{(70-20)\\,pm}{80\\,pm} = \\frac{2.5}{4}\\times100\\% = 62.5\\% = 0.625$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct probability (62.5% or 0.625)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "Calculate the total energy of the particle (in J) in part b (in the n=4 state). Assume that the particle is an electron.",
+        "key_complete": "$E_{tot} = KE + 0 = \\frac{n^2h^2}{8mL^2} = \\frac{4^2h^2}{8\\times9.109390\\times10^{-31}\\,kg\\times(80\\times10^{-12}\\,m)^2} \\approx 1.5062\\times10^{-16}\\,J$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that the total energy is equal to kinetic energy",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct total energy ($1.5062\\times10^{-16}\\,J$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Knowing that an electron can be described as a standing de Broglie wave in a one-dimensional particle-in-a-box model, calculate its lowest allowed velocity in a one-dimensional box of length $2\\times10^{-13}$ m.",
+        "key_complete": "Lowest allowed velocity is found when the particle is in n=1 state. $\\lambda = 2L = 4\\times10^{-13}\\,m$; $p = \\frac{h}{\\lambda} = \\frac{6.626076\\times10^{-34}\\,J\\cdot s}{4\\times10^{-13}\\,m} = 1.656519\\times10^{-21}\\,kg\\cdot m\\cdot s^{-1}$; $v = \\frac{p}{m} = \\frac{1.656519\\times10^{-21}\\,kg\\cdot m\\cdot s^{-1}}{9.109390\\times10^{-31}\\,kg} \\approx 1.81847\\times10^{9}\\,m/s$. Alternative answer: $KE = \\frac{n^2h^2}{8mL^2} = \\frac{1^2h^2}{8\\times9.109390\\times10^{-31}\\,kg\\times(2\\times10^{-13}\\,m)^2} \\approx 1.506168\\times10^{-12}\\,J$; $\\frac{1}{2}mv^2 = 1.506168\\times10^{-12}\\,J \\Rightarrow v = \\sqrt{\\frac{2\\times1.506168\\times10^{-12}\\,J}{9.109390\\times10^{-31}\\,kg}} \\approx 1.81847\\times10^{9}\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying that n=1",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct wavelength ($\\lambda = 2L = 4\\times10^{-13}\\,m$)",
+              "point": 1
+            },
+            {
+              "key": "using the correct equation to calculate KE ($KE = \\frac{n^2h^2}{8mL^2}$) (alternative answer)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct momentum ($1.656519\\times10^{-21}\\,kg\\cdot m\\cdot s^{-1}$)",
+              "point": 1
+            },
+            {
+              "key": "correct KE ($1.506168\\times10^{-12}\\,J$) (alternative answer)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct velocity ($1.81847\\times10^{9}\\,m/s$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "f",
+        "stem": "Consider a modified model where the potential energy at the walls and outside the box is not infinitely large but instead has a finite value $V_0$. This adjustment allows the particle to have non-zero probability of being found outside the box. Describe qualitatively how this change would affect the probability distribution graphs you sketched in part b. Focus on how the probability varies across the available positions, without requiring precise mathematical details or exact function shapes.",
+        "key_complete": "Since the wavefunction would now have a non-zero value outside the box, the graph will need to extend into the region outside of the box.",
+        "key_breakdown": [
+          [
+            {
+              "key": "saying that the graph will extend into the region outside of the box",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "g",
+        "stem": "If $V_0 = 5\\times10^{-15}\\,J$ and the particle's total energy is $4\\times10^{-26}\\,J$, discuss why this scenario is problematic from a classical perspective.",
+        "key_complete": "Since the particle can be found outside of the box, the kinetic energy of the particle can be calculated by subtracting $V_0$ from $E_{tot}$. Since $V_0$ is way bigger than $E_{tot}$, the kinetic energy of the particle will be negative, which is classically impossible.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning that the particle can be found outside the box",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "identifying that the particle's kinetic energy will be negative",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Molecular orbital theory (MOT) is a theory used to describe the distribution of electrons over a molecule by looking at the interactions between atomic orbitals. In this theory, $n$ atomic orbitals interact to form $n$ molecular orbitals.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Briefly describe how the energy levels for bonding and antibonding molecular orbitals compare to one another.",
+        "key_complete": "Bonding orbitals, which experience a decrease in energy due to constructive interference, are lower in energy than antibonding orbitals,",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning that antibonding orbitals are higher in energy than bonding orbitals",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "To understand MOT, one must first look at the different characteristics of each atom and then molecule. The four quantum numbers used to describe these characteristics are $n$, $l$, $m_l$, and $m_s$.",
+        "total_point": 9,
+        "children": [
+          {
+            "part": "i",
+            "stem": "What does each quantum number determine? What are their possible values? $n$: ; $l$: ; $m_l$: ; $m_s$: ",
+            "key_complete": "n: determines size / energy level of the orbital $\\to$ n = 1, 2, 3, … l: determines shape / subshell of the orbital $\\to$ l = 0, 1, 2, …, n-1. $m_l$: determines orientation of orbitals, number of orbitals in a subshell $\\to$ $m_l$ = (-l, l). $m_s$: determines electron behavior in the presence of a magnetic field; spin of electrons $\\to$ $m_s = \\pm\\frac{1}{2}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "n: determines size / energy level of the orbital (keywords)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "n: possible values n = 1, 2, 3, …",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "l: determines shape / subshell of the orbital (keywords)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "l: possible values l = 0, 1, 2, …, n-1",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$m_l$: determines orientation of orbitals / number of orbitals in a subshell (keywords)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$m_l$: possible values $m_l$ = -l, …, l",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$m_s$: determines electron behavior in a magnetic field / spin of electrons (keywords)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$m_s$: possible values $m_s = \\pm\\frac{1}{2}$",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "ii",
+            "stem": "Fill in the chart below. <img alt='table with columns: Set of Quantum Numbers; Allowed? (yes or no); If not allowed, list a valid set of quantum numbers by changing one of the quantum numbers in the original set. Rows (sets given): (0, 0, 0, +1/2); (3, 3, -2, +1/2); (6, 4, -1, -1/2); (2, 0, -1, -1/2); (4, 1, 0, +1/2)'>",
+            "key_complete": "$(0, 0, 0, +\\frac{1}{2})$: No; $(1, 0, 0, +\\frac{1}{2})$ (change the 1st quantum number to a positive integer). $(3, 3, -2, +\\frac{1}{2})$: No; $(3, 2, -2, +\\frac{1}{2})$ (change the 2nd quantum number to 0, 1, or 2) or $(4, 3, -2, +\\frac{1}{2})$ (change the 1st quantum number to be greater than 3). $(6, 4, -1, -\\frac{1}{2})$: Yes; / or blank. $(2, 0, -1, -\\frac{1}{2})$: No; $(2, 0, 0, -\\frac{1}{2})$ (change the third quantum number to 0) or $(2, 1, -1, -\\frac{1}{2})$ (change the second quantum number to 1). $(4, 1, 0, +\\frac{1}{2})$: Yes; / or blank. Note: there are more than one answers for the corrected sets of quantum numbers.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$(0, 0, 0, +\\frac{1}{2})$: No",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(0, 0, 0, +\\frac{1}{2})$: a valid corrected set, e.g. $(1, 0, 0, +\\frac{1}{2})$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(3, 3, -2, +\\frac{1}{2})$: No",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(3, 3, -2, +\\frac{1}{2})$: a valid corrected set, e.g. $(3, 2, -2, +\\frac{1}{2})$ or $(4, 3, -2, +\\frac{1}{2})$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(6, 4, -1, -\\frac{1}{2})$: Yes",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(6, 4, -1, -\\frac{1}{2})$: / or blank",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(2, 0, -1, -\\frac{1}{2})$: No",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(2, 0, -1, -\\frac{1}{2})$: a valid corrected set, e.g. $(2, 0, 0, -\\frac{1}{2})$ or $(2, 1, -1, -\\frac{1}{2})$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(4, 1, 0, +\\frac{1}{2})$: Yes",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$(4, 1, 0, +\\frac{1}{2})$: / or blank",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 5
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "To develop a better understanding of MOT, you are assigned to study the molecule $O_2$.",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Fill in the molecular orbital diagram below for $O_2$. Make sure that you fill in the electrons for both the atomic orbitals and the molecular orbitals. <img alt='blank molecular orbital diagram for O2 on a Relative Energy axis: atomic orbitals 1s, 2s, 2px, 2py, 2pz on each side; molecular orbitals from bottom to top: σ1s, σ*1s, σ2s, σ*2s, σ2pz, π2px and π2py, π*2px and π*2py, σ*2pz'>",
+            "key_complete": "<img alt='filled O2 molecular orbital diagram as drawn in the key: each atomic 1s and 2s orbital holds a pair (↑↓); on each side two of the 2p orbitals hold one electron (↑) each; molecular orbitals σ1s, σ*1s, σ2s, σ*2s, σ2pz each hold a pair (↑↓); π2px and π2py each hold one electron; π*2px, π*2py and σ*2pz are empty'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly filling in the atomic orbitals",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly filling in the molecular orbitals",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Is $O_2$ a paramagnetic or a diamagnetic molecule? Explain.",
+            "key_complete": "$O_2$ is a paramagnetic molecule. This is because it has 2 unpaired electrons in the π molecular orbitals.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that $O_2$ is paramagnetic",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "mentioning unpaired electrons",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Using your answer from ii, determine if the following statement is true or false by circling your answer below: $O_2$ would be attracted to an external magnetic field. TRUE / FALSE",
+            "key_complete": "TRUE",
+            "key_breakdown": [
+              [
+                {
+                  "key": "TRUE",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "For $O_2$, sketch the molecular orbitals of $\\pi_{2p_x}$ and $\\pi^*_{2p_x}$ using the coordinate systems shown below. Note: make sure to use shading to indicate the correct phase of each lobe. <img alt='coordinate axes with x pointing up, z pointing right, y pointing toward the viewer, followed by two blank sets of perpendicular axes for the sketches'>",
+            "key_complete": "<img alt='$\\pi_{2p_x}$: two elongated lobes, one above and one below the horizontal (internuclear z) axis, each spanning both nuclei, with the bottom lobe shaded and the top lobe unshaded (one nodal plane along the internuclear axis). $\\pi^*_{2p_x}$: four lobes in the four quadrants, with diagonally opposite lobes shaded alike (top-left and bottom-right shaded), giving nodes along the internuclear axis and perpendicular to it between the nuclei'> (Students do not need to draw dash lines to indicate the nodes; they just have to make sure that nodes can be clearly seen.)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct drawing of the shape of the $\\pi_{2p_x}$ orbital",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correct indication of phase using shading for $\\pi_{2p_x}$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correctly showing the position of the nodes in the $\\pi_{2p_x}$ diagram (dash lines not required, nodes must be clearly seen)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correct drawing of the shape of the $\\pi^*_{2p_x}$ orbital",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correct indication of phase using shading for $\\pi^*_{2p_x}$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correctly showing the position of the nodes in the $\\pi^*_{2p_x}$ diagram (dash lines not required, nodes must be clearly seen)",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "The Lewis structure for the molecule $H_2N_2O_2$ (shown below) is incomplete. Sketch the proper Lewis structure and any equivalent resonance forms with all the atoms (except for H) have complete octets. Please be sure to include any lone pairs and formal charges. <img alt='skeleton structure: N bonded to two H atoms and to a second N, which is bonded to two O atoms; no lone pairs or multiple bonds shown'>",
+        "key_complete": "Answers: <img alt='three resonance structures of H2N-NO2: (1) H2N+=N+ double bond, with both O atoms single-bonded to the second N, each O carrying three lone pairs and a negative formal charge, first N positive and second N positive; (2) H2N (one lone pair on N) single-bonded to N+, which is double-bonded to the top O (two lone pairs) and single-bonded to the bottom O- (three lone pairs); (3) same as (2) but with the double bond to the bottom O and the top O carrying the negative charge'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "one correct Lewis structure",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "first additional correct resonance form",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "second additional correct resonance form (maximum +1 point for additional structures)",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "S-AdenosylMethionine (SAM)'s family is preparing for a trip to the Andes. As a chemistry enthusiast, SAM would like to determine how much time it would take to boil an egg in his hotel. For all following questions, ignore the temperature difference due to heat conductance (assume homogeneous temperature for all parts of the system in question).",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "At sea level (1 atm), water boils at 100 degrees celsius. The process of water boiling can be represented as: $H_2O(l) \\rightleftharpoons H_2O(g)$. Using $\\Delta G^\\circ = -RT\\ln K$, show why $\\Delta G^\\circ_{vap}$ for water at 100 °C is equal to 0 and explain your reasoning. ($\\Delta G^\\circ_{vap}$ is the change in standard Gibbs free energy for vaporization under standard conditions)",
+        "key_complete": "For the vaporization of water, $K = \\frac{P(H_2O)}{[H_2O]} = P(H_2O)$. At boiling point, vapor pressure of water is equal to the atmospheric pressure, which is 1 atm. So $K = 1$ and $\\Delta G^\\circ_{vap} = -RT\\ln K = 0$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying the expression for K ($K = P(H_2O)$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly relating K with vapor pressure of water and the atmospheric pressure",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly identifying that K=1",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly identifying $\\Delta G^\\circ_{vap} = 0$ by substitution K=1 into $\\Delta G^\\circ_{vap} = -RT\\ln K$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "Atmospheric pressure decreases with elevation according to the relation: $P(h) = 1\\,atm\\times(1 - 2.25577\\times10^{-5}\\,m^{-1}\\cdot h)^{5.25588}$, where $h$ is the elevation (in meters) with respect to sea level. Calculate the boiling point of water at the top of the Andes, at an elevation of 6962 m. Given: $\\Delta G^\\circ_{vap} = 0$ and $\\Delta S^\\circ_{vap}(H_2O) = 109.1\\,\\frac{J}{mol\\cdot K}$ at 373 K. You may assume that $\\Delta H^\\circ_{vap}(H_2O)$ and $\\Delta S^\\circ_{vap}(H_2O)$ are temperature and elevation independent.",
+        "key_complete": "$P(6962\\,m) = 0.4074\\,atm$. When boiling at an elevation of 6962 m, $P_{vap}$ (or $P^\\bullet$) $= P(6962\\,m) = 0.4074\\,atm$. Calculate $\\Delta H^\\circ_{vap}$: $\\Delta G^\\circ_{vap}(373\\,K) = \\Delta H^\\circ_{vap} - T\\Delta S^\\circ_{vap} = 0$, $\\Delta H^\\circ_{vap}(373\\,K) = T\\Delta S^\\circ_{vap}(373\\,K) = 373\\,K\\times109.1\\,J/(mol\\cdot K) = 40.6943\\,kJ/mol$. Method a: Clausius-Clapeyron: $\\ln\\frac{P_2}{P_1} = -\\frac{\\Delta H^\\circ_{vap}}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$; $\\ln\\frac{0.4074}{1} = -\\frac{40694.3\\,J/mol}{8.314\\,J/(mol\\,K)}\\left(\\frac{1}{T_2} - \\frac{1}{373\\,K}\\right)$; $T_2 = 349.11\\,K$. Method b: $\\ln P = -\\frac{\\Delta H^\\circ_{vap}}{RT} + \\frac{\\Delta S^\\circ_{vap}}{R}$; plug in $\\Delta H^\\circ_{vap}$ and $\\Delta S^\\circ_{vap}$ and solve for T: $T = 349.11\\,K$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct atmospheric pressure at an elevation of 6962 m (0.4074 atm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct $\\Delta H^\\circ_{vap}$ (40.6943 kJ/mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct boiling point (349.11 K), via Clausius-Clapeyron or $\\ln P = -\\frac{\\Delta H^\\circ_{vap}}{RT} + \\frac{\\Delta S^\\circ_{vap}}{R}$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Thinking about the process of an egg boiling as following first-order kinetics, we can equate the amount of time it takes for the egg to be half-boiled as its half life. At sea level, it takes 5 mins in boiling water for the egg to be half boiled, but 30 mins in 80 °C water. Using the Arrhenius equation and assuming the Arrhenius (pre-exponential) factor $A$ and activation energy $E_a$ are independent of temperature and elevation, calculate the time it takes for the egg to become half-boiled at 90 °C.",
+        "key_complete": "Calculate $E_a$: Half-life (First-order kinetics): $t_{1/2} = \\frac{\\ln 2}{k}$, where k is the rate constant. So, $k(T) = \\frac{\\ln 2}{t_{1/2}(T)}$, where T is temperature. $\\frac{k(100°C)}{k(80°C)} = \\frac{\\ln 2}{t_{1/2}(100°C)}\\cdot\\frac{t_{1/2}(80°C)}{\\ln 2} = \\frac{t_{1/2}(80°C)}{t_{1/2}(100°C)}$; $\\ln\\left(\\frac{k(100°C)}{k(80°C)}\\right) = \\frac{-E_A}{R}\\left(\\frac{1}{100°C} - \\frac{1}{80°C}\\right)$; $\\ln\\left(\\frac{t_{1/2}(80°C)}{t_{1/2}(100°C)}\\right) = \\frac{-E_A}{R}\\left(\\frac{1}{100°C} - \\frac{1}{80°C}\\right)$; $\\ln\\left(\\frac{30\\,mins}{5\\,mins}\\right) = \\frac{-E_A}{8.314\\,J/(mol\\,K)}\\left(\\frac{1}{373\\,K} - \\frac{1}{80+273\\,K}\\right)$; $E_A = 98.07\\,kJ/mol$. Calculate $t_{1/2}(90°C)$: $\\ln\\left(\\frac{t_{1/2}(90°C)}{t_{1/2}(100°C)}\\right) = \\frac{-E_A}{R}\\left(\\frac{1}{100°C} - \\frac{1}{90°C}\\right)$; $\\ln\\left(\\frac{t_{1/2}(90°C)}{t_{1/2}(100°C)}\\right) = \\frac{-98.07\\,kJ/mol}{8.314\\,J/(mol\\,K)}\\left(\\frac{1}{373\\,K} - \\frac{1}{90+273\\,K}\\right)$; $\\frac{t_{1/2}(90°C)}{t_{1/2}(100°C)} \\approx 2.39$; $t_{1/2}(90°C) = 2.39\\times t_{1/2}(100°C) \\approx 11.95\\,mins$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the correct relationship between $k$ and $t_{1/2}$ ($k(T) = \\frac{\\ln 2}{t_{1/2}(T)}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct Arrhenius equation to solve for activation energy",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct activation energy (98.07 kJ/mol)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct Arrhenius equation to solve for $t_{1/2}(90°C)$",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct answer (11.95 mins)",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "As a seasoned chemist, SAM is aware that the above calculations are over-simplifying the problem. In fact, we've been assuming that the pressure experienced by the liquid water is solely its vapor pressure, which is the partial pressure of water vapor. However, in reality, when boiling an egg, the water is also subject to atmospheric pressure in addition to the vapor pressure of water. To accurately determine the time required to boil an egg, we need to first explore the idea of chemical potential. The chemical potential of a substance $i$ in a system with multiple phases is defined as: $\\mu_i = \\overline{G_i}$. In essence, the chemical potential of substance $i$ ($\\mu_i$) in a particular phase is equal to its molar Gibbs free energy ($\\overline{G_i}$). Based on what you know, prove that for water at its boiling point (an equilibrium state), the chemical potential of the liquid phase must be equal to the chemical potential of the gaseous phase. Note: $\\mu_i$ must be the same in all phases of a system for equilibrium to exist.",
+        "key_complete": "For any phase change $i_{phase\\,1} \\leftrightarrow i_{phase\\,2}$, $\\Delta G = G_{i,phase\\,2} - G_{i,phase\\,1} = \\mu_{i,phase\\,2} - \\mu_{i,phase\\,1}$. At equilibrium, $\\Delta G = 0$. Therefore, $\\mu_{i,phase\\,2} = \\mu_{i,phase\\,1}$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly relating chemical potential with Gibbs free energy ($\\Delta G = \\mu_{i,phase\\,2} - \\mu_{i,phase\\,1}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning that $\\Delta G = 0$ for an equilibrium which gives rise to the constant chemical potential",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "The chemical potential of a liquid is related to pressure by the following equation: $\\mu_{liquid,i}(T, P_2) = \\mu_{liquid,i}(T, P_1) + \\overline{V}\\cdot(P_2 - P_1)$. Using this information, calculate the corrected boiling point of water at sea level, where the atmospheric pressure is 1 atm. Given: $P_1 = 1$ atm, $P_2 = P_1 + P_{atmospheric} = 2$ atm, $T = T_b$ (boiling point), $\\overline{V}$ is the molar volume of liquid $i$ (in this case, $H_2O$), $\\Delta S^\\circ_{vap}(H_2O) = 109.1\\,J/(mol\\cdot K)$, and $\\Delta H^\\circ_{vap}(H_2O) = 39\\,kJ/mol$. Hint: when boiling, $\\mu_{liquid,H_2O}(T_b, P_2) = \\mu_{gas,H_2O}(T_b, P_1)$",
+        "key_complete": "$\\mu_{liquid,H_2O}(T_b, P_2) = \\mu_{gas,H_2O}(T_b, P_1)$. Since $\\mu_{liquid,i}(T_b, P_2) = \\mu_{liquid,i}(T_b, P_1) + \\overline{V}\\cdot(P_2 - P_1)$, $\\mu_{liquid,H_2O}(T_b, P_1) + \\overline{V}\\cdot(P_2 - P_1) = \\mu_{gas,H_2O}(T_b, P_1)$; $\\mu_{gas,H_2O}(T_b, P_1) - \\mu_{liquid,H_2O}(T_b, P_1) = \\overline{V}\\cdot(P_2 - P_1)$; $\\Delta G^\\circ_{vap}(H_2O) = \\overline{V}\\cdot(P_2 - P_1)$; $\\Delta G^\\circ_{vap}(H_2O) = \\Delta H^\\circ_{vap}(H_2O) - T_b\\cdot\\Delta S^\\circ_{vap}(H_2O) = \\overline{V}\\cdot(P_2 - P_1)$; $\\overline{V} = \\frac{M}{\\rho} = \\frac{18.015\\,g/mol}{1.00\\,g/cm^3} = \\frac{18.015\\,g/mol}{1\\times10^6\\,g/m^3} = 1.80\\times10^{-5}\\,m^3/mol$; $T_b = \\frac{\\Delta H^\\circ_{vap}(H_2O) - \\overline{V}\\cdot(2\\,atm - 1\\,atm)}{\\Delta S^\\circ_{vap}(H_2O)} = \\frac{39000\\,J/mol - 1.80\\times10^{-5}\\,m^3/mol\\times(2\\,atm - 1\\,atm)\\times1.01325\\times10^5\\,Pa/atm}{109.1\\,J/(mol\\cdot K)} \\approx 357.45349\\,K$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct substitution of $\\Delta G^\\circ_{vap}$ ($\\Delta G^\\circ_{vap}(H_2O) = \\overline{V}\\cdot(P_2 - P_1)$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct molar volume ($1.80\\times10^{-5}\\,m^3/mol$)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "setting up the correct equation to solve for $T_b$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct corrected boiling point (357.45349 K)",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "In this question, we will explore the electron configuration of atoms, the rules behind electron filling, and the ionization of atoms.",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write out the full electron configuration of Cu without using noble gas abbreviation.",
+        "key_complete": "Cu: $1s^22s^22p^63s^23p^64s^13d^{10}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct configuration $1s^22s^22p^63s^23p^64s^13d^{10}$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Fill in the missing information in the table below. (For the violated electron filling rules: select from Aufbau Principle, Hund's Rule, and Pauli Exclusion Principle). <img alt='table with columns: Atomic Number; Electron Configuration; Ground or Excited State or Forbidden; # of unpaired electrons; Which Electron filling rules violated. Row 24: [Ar]4s^2 3d^4, (blank), 0, (blank). Row 27: (blank), Ground, (blank), None. Row 39: [Kr]5s^3, (blank), 1, (blank). Row 53: (blank), Excited, 1, (blank)'>",
+        "key_complete": "24: $[Ar]4s^23d^4$; Excited; 0 unpaired electrons; violates Hund's Rule and Aufbau Principle. 27: $[Ar]4s^23d^7$; Ground; 3 unpaired electrons; None. 39: $[Kr]5s^3$; Forbidden; 1 unpaired electron; violates Pauli Exclusion Principle. 53: $[Kr]5s^14d^{10}5p^6$; Excited; 1 unpaired electron; violates Aufbau Principle.",
+        "key_breakdown": [
+          [
+            {
+              "key": "24: Excited",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "24: rules violated: Hund's Rule, Aufbau Principle",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "27: electron configuration $[Ar]4s^23d^7$",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "27: 3 unpaired electrons",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "39: Forbidden",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "39: rule violated: Pauli Exclusion Principle",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "53: electron configuration $[Kr]5s^14d^{10}5p^6$",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "53: rule violated: Aufbau Principle",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "When forming a zinc ion ($Zn^{2+}$) from a zinc atom, why is the electron removed from the 4s orbital instead of the 3d orbital? Justify your answer in a few sentences.",
+        "key_complete": "Removing an electron from 4s orbital results in an electron configuration of $[Ar]4s^13d^{10}$, which is favorable because it has a half-filled 4s orbital and a fully-filled 3d orbital. However, removing a 3d electron would result in $[Ar]4s^23d^9$. This disrupts the stability of the fully filled 3d orbital. Hence, the former configuration is favored and 4s electrons will be removed first. Alternative Answer: Shielding. The 4s electrons experience more shielding and are farther from the nucleus compared to 3d electrons. Therefore, 4s electrons are less attracted to the nucleus and easier to remove.",
+        "key_breakdown": [
+          [
+            {
+              "key": "explaining the stability of the resulted ion when 4s electrons are removed (half-filled 4s and fully-filled 3d orbital)",
+              "point": 1
+            },
+            {
+              "key": "mentioning the more shielding experienced by 4s electrons, or that 4s electrons have lower effective nuclear charge (alternative answer)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct comparison of the two configurations ($[Ar]4s^23d^9$ disrupts the stability of the fully filled 3d orbital)",
+              "point": 1
+            },
+            {
+              "key": "explaining that 4s electrons are therefore less attracted to the nucleus and easier to be removed (alternative answer)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Radial wavefunctions describe the probability of finding an electron in a region of space as a function of distance from the nucleus. It is determined from the Schrödinger equation of H atom. In this question, a radial wavefunction is provided for an electron in 3s orbital. $R(r) = 2\\cdot\\left(\\frac{Z}{3a_0}\\right)^{\\frac{3}{2}}\\cdot\\left(1 - \\frac{2Zr}{3a_0} + \\frac{2(Zr)^2}{27a_0^2}\\right)\\cdot e^{-\\frac{Zr}{3a_0}}$, where $Z$ is the atomic number, and $a_0$ is the Bohr Radius.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Using the equation above and basic algebra, describe in a few sentences how the probability of finding an electron changes as the radius $r$ increases.",
+            "key_complete": "Initially, as the electron moves away from the nucleus, the possibility of finding it will increase, because the polynomial term will increase faster than the decrease of the exponential term ($e$ term). However, as $r$ gets larger, eventually the rate of decay for the exponential term will make the polynomial term negligible. So, the probability of finding electrons after electrons moved farther than a certain distance will keep decreasing. This observation makes sense because electrons are more likely to be found closer to the nucleus but can barely be found when the distance to the nucleus is very far.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that the probability will increase initially",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that the probability will decrease eventually",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "In Physical Chemistry, a node is defined as a position in space where the probability of finding the electron (or particle) is zero. The probability density of finding an electron is described as $R^2(r)$ (or $|R(r)|^2$). It is known that the 3s orbital has 2 radial nodes. Using this information, find the positions of radial nodes for the 3s orbital.",
+            "key_complete": "When there is a node, the probability of finding an electron is 0 ($R^2(r) = 0$). In this case, $R(r)$ must be equal to 0 as well. For $R(r)$ to be zero, the polynomial part needs to be 0, because $\\left(\\frac{Z}{3a_0}\\right)^{\\frac{3}{2}}$ and $e^{-\\frac{Zr}{3a_0}}$ cannot be 0. Therefore, $1 - \\frac{2Zr}{3a_0} + \\frac{2(Zr)^2}{27a_0^2} = 0$. This is a quadratic equation. We can treat $\\frac{Zr}{3a_0}$ as a single variable $x$, then we can use the formula $x = \\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$ to solve it. The two roots are $x = 2.366 = \\left(\\frac{3+\\sqrt{3}}{2}\\right)$ or $0.634 = \\left(\\frac{3-\\sqrt{3}}{2}\\right)$. Note that $x = \\frac{Zr}{3a_0}$, where $Z = 1$ (Hydrogen), $a_0 = 52.9$ pm. So, $r = \\frac{3a_0\\times2.366}{Z} = 187.744$ pm and $r = \\frac{3a_0\\times0.634}{Z} = 50.306$ pm",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying that the polynomial part will be 0, not the constant or the exponential decay part",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "setting up the correct quadratic equation ($1 - \\frac{2Zr}{3a_0} + \\frac{2(Zr)^2}{27a_0^2} = 0$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct positions of radial nodes (187.744 pm and 50.306 pm)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "Finally, we will come back to electron configuration. Considering that the electron configuration of Ru is $[Kr]5s^14d^7$, explain why the statement below is true. Make sure you include the electron configuration of $Ru^+$ in your explanation. \"The most probable distance of finding the highest energy valence electron in Ru is much larger than the most probable distance of finding the highest energy valence electron in $Ru^+$.\"",
+        "key_complete": "The electron configuration of Ru is $[Kr]5s^14d^7$, while $Ru^+$ is $[Kr]4d^7$. In Ru, the highest energy valence electron is in the 5s orbital, which has a principal quantum number of 5, while the highest energy valence electron in $Ru^+$ has a principal quantum number of 4. Because the quantum number is 1 less in the $Ru^+$ electron, the highest energy valence electron in $Ru^+$ will extend a shorter distance in the radial probability diagram. As a result, the most probable distance will be smaller as well.",
+        "key_breakdown": [
+          [
+            {
+              "key": "giving the correct electron configuration of $Ru^+$ ($[Kr]4d^7$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that $Ru^+$ has a smaller principal quantum number",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that due to the smaller n, the highest energy valence electron in $Ru^+$ will extend a shorter distance in the radial probability diagram (or simply say smaller most probable distance)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  }
+]

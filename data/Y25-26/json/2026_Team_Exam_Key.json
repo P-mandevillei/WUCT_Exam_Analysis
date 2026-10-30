@@ -1,0 +1,849 @@
+[
+  {
+    "part": "1",
+    "stem": "The time-independent Schrodinger equation is a differential equation that describes the quantum wavefunction of a stationary-state particle: $\\frac{-\\hbar^2}{2m}\\nabla^2\\psi(x) + V\\psi(x) = E\\psi(x)$. One solution to the time-independent Schrodinger equation comes from the 1D particle-in-a-box model in which a quantum particle is placed in a potential energy well of length L such that the potential energy inside the well is 0 and the potential outside is infinite. As a result, the particle is confined to the box, and the boundary conditions $\\psi(0) = \\psi(L) = 0$ are imposed. The solution is an amazingly simple but powerful model for the probability distribution and energy levels of a confined quantum particle in a given quantum state (n): $\\psi_n(x) = \\sqrt{\\frac{2}{L}}\\sin(\\frac{n\\pi}{L}x)$, $E_n = \\frac{h^2n^2}{8mL^2}$ <img alt='1D particle-in-a-box potential diagram: V = 0 between x = 0 and x = L, with shaded regions V = ∞ on both sides and vertical arrows labeled V = ∞ at x = 0 and x = L'>",
+    "total_point": 21,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Using the particle in a box model, explain why penta-1,3-diene is lower in energy than penta-1,4-diene (length is for bolded bonds). Use calculations to explain your answer. <img alt='skeletal structures of penta-1,3-diene with the bolded conjugated C-C bond labeled 1.4 Å, and penta-1,4-diene with the bolded C=C double bond labeled 1.34 Å'>",
+        "key_complete": "In penta-1,3-diene there is a conjugated pi system where the 4 pi electrons are shared across four atoms (key concept 1). In penta-1,4-diene, there are two isolated pi bonds such that each pair of pi bond electrons is only shared between two atoms (key concept 2). If you treat the pi bonds and conjugated system as boxes in which the electrons are confined, you will see the length of the conjugated box is more than three times as big as the individual isolated bonds and thus the energy is lower (key concept 3): $E_{conj.\\,system} = \\frac{n^2h^2}{8mL^2}$; $E_{isolated\\,pi\\,bonds} \\cong 2\\times\\frac{n^2h^2}{8m(\\frac{L}{3})^2} \\cong \\frac{9n^2h^2}{4mL^2} \\cong 2.25\\times E_{conj.}$; $E_{conjugated\\,system} < E_{isolated\\,pi\\,bonds}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "penta-1,3-diene has a conjugated pi system where the 4 pi electrons are shared across four atoms",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "penta-1,4-diene has two isolated pi bonds, each pair of pi electrons shared between only two atoms",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "treating the pi systems as boxes, the conjugated box is more than three times as long as the isolated bonds, so its energy is lower (supported by calculation)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "By squaring the wavefunction, we get a probability function that describes the likelihood of finding the particle at position x between 0 and L. $P(x) = \\psi^2(x) = \\frac{2}{L}\\sin^2(\\frac{n\\pi}{L}x)$. Determine one possible principal quantum number (n) that would result in the given probability at a position x in the box. i. $\\psi^2(\\frac{L}{2}) = 0$, n: ___; ii. $\\psi^2(\\frac{L}{8}) = \\frac{1}{L}$, n: ___; iii. $\\psi^2(\\frac{L}{6}) = \\frac{1}{2L}$, n: ___",
+        "key_complete": "i) $\\frac{2}{L}\\sin^2(\\frac{n\\pi}{2}) = 0$; any even integer ($n = 2, 4, 6, \\ldots$). ii) $\\frac{2}{L}\\sin^2(\\frac{n\\pi}{8}) = \\frac{1}{L}$; any integer that is $2 + 4x$ ($n = 2, 6, 10, 14, \\ldots$). iii) $\\frac{2}{L}\\sin^2(\\frac{n\\pi}{6}) = \\frac{1}{2L}$; any odd integer that is not a multiple of 3 ($n = 1, 5, 7, \\ldots$)",
+        "key_breakdown": [
+          [
+            {
+              "key": "i. any even integer ($n = 2, 4, 6, \\ldots$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "ii. any integer of the form $2 + 4x$ ($n = 2, 6, 10, 14, \\ldots$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "iii. any odd integer that is not a multiple of 3 ($n = 1, 5, 7, \\ldots$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Draw the probability function for the $n = 3$ energy state. Label the value for the maximum amplitude as well as the positions where the nodes are for your wavefunction. <img alt='empty axes: vertical axis ψ²(x), horizontal axis from 0 to L'>",
+        "key_complete": "<img alt='plot of ψ²(x) for n = 3: three identical positive humps between 0 and L, each reaching a maximum of 2/L, with nodes evenly spaced at 0, L/3, 2L/3 and L'> Correct Amplitude (same for all quantum numbers), Correct # of nodes (n-1), all positive amplitude, all peaks are same height, and nodes are evenly spaced.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct amplitude ($\\frac{2}{L}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct nodes (number & spacing)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct shape (positive amplitude only)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "By integrating the probability function over some interval within the box, you can calculate the probability that the particle will be found on that interval. Determine the value of each of the following integrals. Your answer should be a fraction between $0 - 1$ or written as a percentage $0 - 100\\%$. (HINT: you do not need to know how to solve integrals). $\\int_a^b \\psi^2(x)\\,dx$ = probability of finding the particle on the interval $[a, b]$. i. $\\int_{L/4}^{3L/4} \\psi^2(x)\\,dx$ = ___; ii. $\\int_{L/6}^{\\frac{3}{2}L} \\psi^2(x)\\,dx$ = ___",
+        "key_complete": "i. $50\\%$ or $0.5$; ii. $83\\%$, $\\frac{5}{6}$, $0.83$ ($L > 0$ then $P(x) = 0$)",
+        "key_breakdown": [
+          [
+            {
+              "key": "i. correct answer ($50\\%$ or $0.5$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "ii. correct answer ($83\\%$, $\\frac{5}{6}$, or $0.83$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "The time-independent Schrodinger equation can also be solved for 2D and 3D systems. In these cases, the total energy is the sum of the energy for each dimension (x, y, z). Consider a 3D particle with the following wavefunction (HINT: particle-in-a-box equations can be found on the reference sheet). $\\psi_{n_xn_yn_z}(x,y,z) = \\sqrt{\\frac{8}{(6\\,Å)(8\\,Å)(6\\,Å)}}\\sin(\\frac{3\\pi x}{6\\,Å})\\sin(\\frac{2\\pi y}{8\\,Å})\\sin(\\frac{3\\pi z}{6\\,Å})$ <img alt='blank 3D rectangular box with axes x, y, and z, in units of Å'>",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "On the blank box above, draw the total wavefunction for the given energy state of the system. Include all nodes and phases. Draw a scale on each axis.",
+            "key_complete": "<img alt='3D box with axis scales x from 0 to 6 Å, y from 0 to 8 Å, z from 0 to 6 Å; dashed nodal planes at x = 2 and 4 Å, y = 4 Å, and z = 2 and 4 Å, dividing the box into regions labeled with alternating + and − phases'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct number of nodes in all three dimensions (x, y, & z)",
+                  "point": 2
+                },
+                {
+                  "key": "correct number of nodes in only two dimensions",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct phasing (alternating)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Determine the coordinates for one point of maximum amplitude.",
+            "key_complete": "$x = 1$ or $3$ or $5$; $y = 2$ or $6$; $z = 1$ or $3$ or $5$; any combination of these possible values are correct",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct coordinates (any combination of $x = 1, 3, 5$; $y = 2, 6$; $z = 1, 3, 5$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Determine the coordinates for one point of 0 amplitude, not including boundaries.",
+            "key_complete": "$x = 2$ or $4$; $y = 4$; $z = 2$ or $4$. Only need to have one of these values for one dimension to be correct, other dimensions become arbitrary (EX: [2, 2.33, 4.27] would be correct as x = 2 is a node)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct answer: at least one coordinate lies on a node ($x = 2$ or $4$, $y = 4$, or $z = 2$ or $4$); other coordinates arbitrary",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "Determine the quantum numbers for the lowest energy degenerate states. State 1: $n_x$ = ___, $n_y$ = ___, $n_z$ = ___; State 2: $n_x$ = ___, $n_y$ = ___, $n_z$ = ___",
+            "key_complete": "State 1: $n_x = 1$, $n_y = 1$, $n_z = 2$; State 2: $n_x = 2$, $n_y = 1$, $n_z = 1$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct answer for both states (no partial credit)",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "f",
+        "stem": "Consider a 2D particle in a box system with dimensions $L_x = 2\\,Å$ and $L_y = 4\\,Å$. Calculate the wavelength (in nm) of light emitted when an electron in the 3rd excited state relaxes to the ground state.",
+        "key_complete": "Ground State: $n_x = 1$; $n_y = 1$; $\\frac{1}{4} + \\frac{1}{16} = \\frac{5}{16}$. 1st Excited State: $n_x = 1$; $n_y = 2$; $\\frac{1}{4} + \\frac{4}{16} = \\frac{8}{16}$. 2nd Excited State: $n_x = 1$; $n_y = 3$; $\\frac{1}{4} + \\frac{9}{16} = \\frac{13}{16}$. 3rd Excited State: $n_x = 2$; $n_y = 1$; $\\frac{4}{4} + \\frac{1}{16} = \\frac{17}{16}$. 4th Excited State: $n_x = 1$; $n_y = 4$; $\\frac{1}{4} + \\frac{16}{16} = \\frac{20}{16}$. 4th Excited State: $n_x = 2$; $n_y = 2$; $\\frac{4}{4} + \\frac{4}{16} = \\frac{20}{16}$. 5th Excited State: $n_x = 2$; $n_y = 3$; $\\frac{4}{4} + \\frac{9}{16} = \\frac{25}{16}$. 6th Excited State: $n_x = 1$; $n_y = 5$; $\\frac{1}{4} + \\frac{25}{16} = \\frac{29}{16}$. 7th Excited State: $n_x = 3$; $n_y = 1$; $\\frac{9}{4} + \\frac{1}{16} = \\frac{37}{16}$. $\\Delta E = \\frac{h^2}{8m}\\left(\\frac{2^2}{(2\\,Å)^2} + \\frac{1^2}{(4\\,Å)^2}\\right) = \\frac{(6.626\\times10^{-34}\\,Js)^2}{8(9.11\\times10^{-31}\\,kg)}\\left(\\frac{2^2}{(2\\,Å)^2} + \\frac{1^2}{(4\\,Å)^2}\\right) = 6.40\\times10^{-18}\\,J$; $\\lambda = \\frac{hc}{\\Delta E} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^8\\,\\frac{m}{s})}{6.40\\times10^{-18}\\,J} = 31\\times10^{-9}\\,m = 31\\,nm$",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct answer: 3rd excited state identified as $n_x = 2$, $n_y = 1$ and wavelength of 31 nm (the key gives no point breakdown for this part)",
+              "point": 4
+            }
+          ]
+        ],
+        "total_point": 4
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "The parietal cells of the human stomach produce strong hydrochloric acid to break down and digest food at a pH of $1 - 3$. To neutralize this acid so that it does not dissolve the stomach tissue, the human body produces a protective mucus and converts carbon dioxide and water to carbonic acid to form a bicarbonate buffer.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "A 50mL sample of gastric juice has a pH of 1.0. The mucus of the stomach then secretes 10mL of bicarbonate ions at a concentration of $0.05\\,M$ to neutralize the acid. The $K_{a1}$ for carbonic acid is $4.3\\times10^{-7}$ and $K_{a2}$ is $4.68\\times10^{-11}$.",
+        "total_point": 9,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write the relevant, balanced equation for the formation of bicarbonate ions from water and carbon dioxide.",
+            "key_complete": "$CO_2(g) + H_2O \\leftrightharpoons H^+ + HCO_3^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct balanced equation $CO_2(g) + H_2O \\leftrightharpoons H^+ + HCO_3^-$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Assuming a complete reaction occurs, calculate the final pH of the solution following the reaction.",
+            "key_complete": "pH of the initial (50mL sample): 1.00. Moles of bicarbonate ions: $0.05\\,M \\times 0.010\\,L = 0.0005\\,mol$. Moles of H in the 50mL HCl: $-\\log[H^+] = 1.00$, $[H^+] = 0.1\\,M$, $\\frac{0.1\\,mol}{1\\,L}\\times\\frac{1\\,L}{1000\\,mL}\\times\\frac{50\\,mL}{1} = 0.005\\,mol$. Combine the moles to find total moles of $H^+$ in the 60mL and find the pH: $\\frac{(0.005 - mol\\,HCO_3^-)}{60\\,mL}\\times\\frac{1000\\,mL}{1\\,L} = 0.075\\,M$; $pH = -\\log[0.075\\,M] = 1.12$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "fully correct final pH of 1.12 with supporting work (the key gives no point breakdown for this part)",
+                  "point": 4
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "iii",
+            "stem": "If instead the neutralization were incomplete and the resulting mixture formed a buffer of $H_2CO_3/HCO_3^-$, derive the Henderson-Hasselbach equation for this system, then calculate the pH if the reaction reaches equilibrium when 80% of the products have reacted.",
+            "key_complete": "80% $H_2CO_3$ and 20% $HCO_3^-$; $pH = pKa + \\log[\\frac{HCO_3^-}{H_2CO_3}]$; $pKa_1 = -\\log[4.3\\times10^{-7}] = 6.37$; $pH = 6.37 + \\log[\\frac{0.2}{0.8}] = 5.76$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "fully correct: Henderson-Hasselbach equation $pH = pKa + \\log[\\frac{HCO_3^-}{H_2CO_3}]$ and final pH of 5.76 (the key gives no point breakdown for this part)",
+                  "point": 4
+                }
+              ]
+            ],
+            "total_point": 4
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "<img alt='reaction scheme: triacylglycerol + water → diacylglycerol + carboxylate (R-COO⁻)'> Human Gastric Lipase is a specific enzyme produced by the body to break down lipids. It catalyzes the hydrolysis of a triacylglycerol to break down into diacylglycerol and carboxylate, facilitating the fat breakdown process before the fat is further digested by other enzymes. A specific triglyceride undergoes lipase-catalyzed hydrolysis in the stomach acid to create $0.015\\,mol$ a long-chain dicarboxylic fatty acid. This product acts as a weak diprotic acid with $pKa_1 = 4.8$ and $pKa_2 = 7.8$. As the acid exits the stomach, it mixes with $50\\,mL$ of $0.3\\,M$ NaOH from bile.",
+        "total_point": 10,
+        "children": [
+          {
+            "part": "i",
+            "stem": "How many moles of $H_2A$, $HA^-$, and $A^{2-}$ are present after all NaOH is consumed and the reaction reaches equilibrium?",
+            "key_complete": "pH of only the weak diprotic acid: $pH = \\frac{1}{2}(pK_{a1} + pK_{a2}) = \\frac{1}{2}(4.8 + 7.8) = 6.30$. Fractional species of the diprotic acid: $H_2A = \\frac{[H^+]^2}{[H^+]^2 + [H^+]K_{a1} + K_{a1}K_{a2}} = 0.0298$; $HA^- = \\frac{[H^+]K_{a1}}{[H^+]^2 + [H^+]K_{a1} + K_{a1}K_{a2}} = 0.941$; $A^{2-} = \\frac{K_{a1}K_{a2}}{[H^+]^2 + [H^+]K_{a1} + K_{a1}K_{a2}} = 0.297$. Moles of NaOH consumed: $\\frac{0.30\\,mol\\,NaOH}{1\\,L}\\times0.05\\,L = 0.015\\,mol\\,NaOH$. Moles of each species (final answer): $H_2A = (0.015)\\times(0.0298) = 4.5\\times10^{-4}\\,mol$; $HA^- = (0.015)\\times(0.941) = 1.4\\times10^{-2}\\,mol$; $A^{2-} = (0.15)\\times(0.0297) = 4.5\\times10^{-4}\\,mol$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "fully correct moles of each species: $H_2A = 4.5\\times10^{-4}\\,mol$, $HA^- = 1.4\\times10^{-2}\\,mol$, $A^{2-} = 4.5\\times10^{-4}\\,mol$ (the key gives no point breakdown for this part)",
+                  "point": 3
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Calculate the final pH of the solution resulting from the reaction above. (Assume total volume of $50\\,mL$).",
+            "key_complete": "Since this is an amphiprotic buffer where the middle form dominates, pH calculation can be simplified through this approximation: $pH \\approx \\frac{1}{2}(pK_{a1} + pK_{a2}) \\approx \\frac{1}{2}(4.8 + 7.8) = 6.30$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct final pH of 6.30",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Suppose 20% of the dicarboxylic acid remains sequestered inside of the cells and cannot react. Calculate the new final pH of the solution (Hint: Use henderson Hasselbach).",
+            "key_complete": "Total moles of acid available: $(0.015\\,mol)(0.80) = 0.012\\,mol$. $0.015 - 0.012 = 0.003\\,mol$ remaining after second reaction. 0.012 mol of HA - 0.003 mol of -OH = 0.003 mol of $A^{2-}$. $pH = 7.8 + \\log[\\frac{0.003}{0.009}] = 7.32$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "fully correct new final pH of 7.32 with supporting work (the key gives no point breakdown for this part)",
+                  "point": 3
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "iv",
+            "stem": "How does the sequestration of the dicarboxylic acid affect the buffering capacity of the solution (2-3 sentences).",
+            "key_complete": "The sequestration reduces the amount of acid available in this reaction from 0.015 moles to 0.012 moles. Because the base does not fully react anymore in the first reaction, the solution's buffering capacity changes (concept 1). Due to this, the OH- left in the solution reacts further to shift buffer system towards a $A^{2-}$ and $HA^-$ buffer system (concept 2). Now the buffer system stabalizes at a higher pH, leading to the increase shown (concept 3).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "because the base does not fully react anymore in the first reaction, the solution's buffering capacity changes",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the $OH^-$ left in the solution reacts further to shift the buffer system towards an $A^{2-}$ and $HA^-$ buffer system",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the buffer system stabilizes at a higher pH, leading to the increase shown",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "The ocean is the largest sink for carbon dioxide, which undergoes complex equilibrium in solution. Alkalinity measures the buffering capacity of a solution in units of concentration of $H^+$ neutralizable. In a sample of seawater, alkalinity was measured at $2.3\\,\\mu M$. In this question, assume $HCO_3^-$ is the only species contributing to alkalinity. Given: for carbonic acid, $pKa_1 = 6.35$ and $pKa_2 = 10.33$. Assume room temperature and atmospheric pressure.",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In the same sample, calcium concentration was measured at $400\\,\\frac{mg}{L}$. Given $Ksp = 3.8\\times10^{-9}$ for $CaCO_3$, what is the limiting alkalinity (in $\\mu M$) at which equilibrium is just achieved for the dissolution of calcium carbonate? Use a pH of 8.2 regardless of your answer for the last question.",
+        "key_complete": "$Ksp = [Ca^{2+}][CO_3^{2-}]$, $[CO_3^{2-}] = \\frac{Ksp}{[Ca^{2+}]} = \\frac{3.8\\times10^{-9}}{\\frac{400\\frac{mg}{L}}{40\\frac{g}{mol}}\\times10^{-3}\\frac{g}{mg}} = 3.8\\times10^{-7}\\,M$. $HCO_3^- \\leftrightarrow H^+ + CO_3^{2-}$, $pKa_2 = \\frac{[H^+][CO_3^{2-}]}{[HCO_3^-]} = \\frac{10^{-8.2}\\times3.8\\times10^{-7}}{[HCO_3^-]} = 10.33$. $Alkalinity = [HCO_3^-] = 2.32\\times10^{-16}\\,M = 2.32\\times10^{-10}\\,\\mu M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct $[CO_3^{2-}] = 3.8\\times10^{-7}\\,M$ from Ksp",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct alkalinity $[HCO_3^-] = 2.32\\times10^{-10}\\,\\mu M$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "The observed alkalinity is far greater than the theoretical limiting alkalinity for calcium carbonate to stay dissolved. What is causing this discrepancy? The researchers proposed two hypotheses: one based on kinetics and one on thermodynamics. The sample was heated to 310 K, and white precipitates were observed. Does this experiment support the hypothesis that the kinetics of the reaction prevented $CaCO_3$ from precipitating?",
+        "key_complete": "No. The ionization of $HCO_3^-$ is endothermic, so heating shifts its equilibrium to the right. Increased concentration of $CO_3^{2-}$ is expected to cause $CaCO_3$ precipitation. If heating disrupts equilibrium is mentioned without specifics, +1 point.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the ionization of $HCO_3^-$ is endothermic, so heating shifts its equilibrium to the right",
+              "point": 1
+            },
+            {
+              "key": "only mentioning that heating disrupts equilibrium, without specifics",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the increased concentration of $CO_3^{2-}$ is expected to cause $CaCO_3$ precipitation",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The thermodynamics hypothesis states that the presence of ions in the solution affects the activity of the species in question. The high concentration of $NaCl$ in seawater violates which assumption we made when calculating $Ksp(CaCO_3)$ using $[Ca^{2+}]$ and $[CO_3^{2-}]$?",
+        "key_complete": "The ideal solution assumption: the concentration of the solution is close to 0 so solute-solute interaction is negligible, or the activity of solute is equal to its concentration.",
+        "key_breakdown": [
+          [
+            {
+              "key": "either stating \"ideal solution\" or describing it (solute-solute interaction negligible / activity equal to concentration)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Activity coefficients correct for inter-solute interactions: $a = \\lambda[X]$ where $a$ is the activity of $X$, $[X]$ is the concentration of $X$, and $\\lambda$ is the activity coefficient for $X$. In seawater with 35% NaCl (w/w), $\\lambda(Ca^{2+}) = 0.25$, $\\lambda(CO_3^{2-}) = 0.02$, $\\lambda(HCO_3^-) = 0.55$, $\\lambda(H^+) = 0.7$. Assume all other species have $\\lambda = 1$. A large chunk of $CaCO_3$ is added into our sample ($[Ca^{2+}] = 400\\,\\frac{mg}{L}$, alkalinity $2.3\\,\\mu M$, pH 8.2, $K_{sp}[CaCO_3] = 3.8\\times10^{-9}$, $pKa_2[H_2CO_3] = 10.33$). What is the equilibrium alkalinity (in $\\mu M$) using activity corrections? Assume constant pH.",
+        "key_complete": "$[Ca^{2+}] = 10\\,mM = 10^{-2}\\,M$, $[HCO_3^-] = 2.3\\,\\mu M = 2.3\\times10^{-6}\\,M$. Since equilibrium was not achieved before, the net reaction must be dissolution. Let dissolved $CaCO_3$ be $x\\,M$. $CaCO_{3(s)} \\leftrightarrow Ca^{2+} + CO_3^{2-}$ (equilibrium: $10^{-2} + x$, $a$): $K_{sp} = \\frac{[0.25\\times(10^{-2}+x)]\\times[0.02a]}{1} = 3.8\\times10^{-9}$ — (1). $HCO_3^- \\leftrightarrow H^+ + CO_3^{2-}$ (equilibrium: $b$, $10^{-8.2}$, $a$): $K_{a2} = \\frac{[0.7\\times10^{-8.2}]\\times[0.02a]}{[0.55b]} = 10^{-10.33}$ — (2). Conservation of dissolved carbonate: dissolved carbonate must be either in the form of $HCO_3^-$ or $CO_3^{2-}$. $[CO_3^{2-}]_{eq} + [HCO_3^-]_{eq} = ([CO_3^{2-}]_0 + [HCO_3^-]_0) + [CO_3^{2-}]_{dissolved}$; $a + b = 2.3\\times10^{-6}\\,M + x$ — (3). Solve equations (1), (2) and (3) for $b$: (2) → $a = 0.29123\\,b$ — (4). Plug (4) into (3), $x = 1.29123\\,b - 2.3\\times10^{-6}$ — (5). Plug both (4), (5) to (1), $1.88\\times10^{-3}b^2 + 1.4558\\times10^{-5}b - 3.8\\times10^{-9} = 0$. Discard the negative root. $b = 2.5\\times10^{-4}\\,M = 250\\,\\mu M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct activity-corrected $K_{sp}$ expression: $K_{sp} = [0.25\\times(10^{-2}+x)][0.02a] = 3.8\\times10^{-9}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct activity-corrected $K_{a2}$ expression: $K_{a2} = \\frac{[0.7\\times10^{-8.2}][0.02a]}{[0.55b]} = 10^{-10.33}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct conservation of dissolved carbonate: $a + b = 2.3\\times10^{-6}\\,M + x$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer $b = 2.5\\times10^{-4}\\,M = 250\\,\\mu M$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Calcium carbonate crystals exist in various forms, the most common ones being calcite, vaterite, and aragonite. It has been shown that $Sr^{2+}$ in seawater favors aragonite by incorporating into calcite's crystal structure and increasing its energy. Below are schematics for the three crystals showing their relative lattice sizes. Note that aragonite has a larger crystal lattice than calcite, with $Ca^{2+}$ at the center of the lattice. <img alt='crystal lattice schematics (Ca green, C grey, O red): calcite with a CaO6 [6] coordination polyhedron, and aragonite with a larger CaO9 [9] coordination polyhedron (aragonite shown twice)'>",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Choose the most appropriate ranking for the standard enthalpy of formation ($\\Delta H_f^\\circ$) of different crystals, where Sr - calcite is calcite with $Sr^{2+}$ incorporated. A. $\\Delta H_f^\\circ(calcite) > \\Delta H_f^\\circ(aragonite) > \\Delta H_f^\\circ(Sr-calcite)$; B. $\\Delta H_f^\\circ(calcite) > \\Delta H_f^\\circ(Sr-calcite) > \\Delta H_f^\\circ(aragonite)$; C. $\\Delta H_f^\\circ(aragonite) > \\Delta H_f^\\circ(calcite) > \\Delta H_f^\\circ(Sr-calcite)$; D. $\\Delta H_f^\\circ(aragonite) > \\Delta H_f^\\circ(Sr-calcite) > \\Delta H_f^\\circ(calcite)$; E. $\\Delta H_f^\\circ(Sr-calcite) > \\Delta H_f^\\circ(calcite) > \\Delta H_f^\\circ(aragonite)$; F. $\\Delta H_f^\\circ(Sr-calcite) > \\Delta H_f^\\circ(aragonite) > \\Delta H_f^\\circ(calcite)$",
+            "key_complete": "F. $\\Delta H_f^\\circ(Sr-calcite) > \\Delta H_f^\\circ(aragonite) > \\Delta H_f^\\circ(calcite)$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "choosing F",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Further study showed that $Mg^{2+}$ favors aragonite by kinetically suppressing the growth of calcite. Which of the following energy diagrams shows the expected profile of calcium carbonate precipitation? Hint: consider the expected effect of $Mg^{2+}$ on crystal energy compared with $Sr^{2+}$. <img alt='four reaction energy diagrams starting from Ca²⁺, CO₃²⁻, Mg²⁺ at energy 0, each with transition states at 20 and 10 leading to two products. A: barrier 20 → Mg-Aragonite at −5, barrier 10 → Mg-Calcite at −10. B: barrier 10 → Mg-Aragonite at −5, barrier 20 → Mg-Calcite at −10 (paths cross). C: barrier 20 → Mg-Calcite at −5, barrier 10 → Mg-Aragonite at −10. D: barrier 10 → Mg-Calcite at −5, barrier 20 → Mg-Aragonite at −10 (paths cross)'>",
+            "key_complete": "B. Mg is smaller than Ca, so it fits into calcite better. This makes Mg-Calcite more stable than Mg-aragonite, whose larger lattice makes the interaction weaker for smaller metals. Since Mg favors the formation of aragonite kinetically, the transition state energy of Mg-Aragonite should be lower.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "choosing B",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "The solubility of poorly soluble salts may be influenced by two important factors: the pH and the presence of complex-formation reagents. Silver oxalate is such a salt. At 25 °C it has a solubility of $2.06\\times10^{-4}\\,mol/L$. The solubility of this salt is influenced by the pH as well as complex-forming agents, such as ammonia. The formation constants of the successive silver-ammonia complexes are $\\beta_1 = 2.09\\times10^3$, $\\beta_2 = 8.32\\times10^3$ and the successive acid-ionization constants for oxalic acid ($H_2C_2O_4$) are $K_{a1} = 5.90\\times10^{-2}$ and $K_{a2} = 6.40\\times10^{-5}$, respectively.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The oxalate ion is a weak base and is able to form its respective conjugate acids in acidic conditions. Explain why the solubility of silver oxalate varies with pH.",
+        "key_complete": "As pH decreases, more oxalate ions will form their conjugate acid counterparts (concept 1), resulting in a decrease in oxalate concentration. This will shift the solubility equilibria of silver oxalate towards its products, resulting in more dissolved silver oxalate solid (concept 2) and higher solubility.",
+        "key_breakdown": [
+          [
+            {
+              "key": "as pH decreases, more oxalate ions form their conjugate acid counterparts",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "this shifts the solubility equilibrium of silver oxalate towards its products, resulting in more dissolved silver oxalate solid",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Calculate the solubility of silver oxalate at pH 5.",
+        "key_complete": "Utilizing mass balance will make the computations easier: $S = \\frac{1}{2}[Ag^+] = [C_2O_4^{2-}]_{tot}$ or $\\frac{1}{2}[Ag^+] = [C_2O_4^{2-}] + [HC_2O_4^-] + [H_2C_2O_4]$. Put all oxalate containing species in terms of $[C_2O_4^{2-}]$: $S = \\frac{1}{2}[Ag^+] = [C_2O_4^{2-}] + \\frac{[H^+][C_2O_4^{2-}]}{K_{a1}} + \\frac{[H^+]^2[C_2O_4^{2-}]}{K_{a1}K_{a2}}$ or $\\frac{1}{2}[Ag^+] = [C_2O_4^{2-}](1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. Put $[C_2O_4^{2-}]$ in terms of $[Ag^+]$ by utilizing solubility equilibrium expression: $S = \\frac{1}{2}[Ag^+] = \\frac{K_{sp}}{[Ag^+]^2}(1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. This equation will be used to calculate final solubility, we will label it Equation 1. Utilize new mass balance equation to solve for free silver: $\\frac{1}{2}[Ag^+] = [C_2O_4^{2-}]_{tot} = [C_2O_4^{2-}] + [HC_2O_4^-] + [H_2C_2O_4]$. Put everything on the right in terms of $[C_2O_4^{2-}]$ by utilizing equilibrium expressions: $\\frac{1}{2}[Ag^+] = [C_2O_4^{2-}](1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. Put $[C_2O_4^{2-}]$ in terms of $[Ag^+]$: $\\frac{1}{2}[Ag^+] = \\frac{K_{sp}}{[Ag^+]^2}(1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. Isolate $[Ag^+]$ and solve for it: $[Ag^+] = (2K_{sp}[1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}}])^{1/3}$; $[Ag^+] = 4.12\\times10^{-4}\\,M$. Plug into Equation 1 to solve for S (total solubility): $S = 2.06\\times10^{-4}\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct solubility $S = 2.06\\times10^{-4}\\,M$ using mass balance with all oxalate species and the solubility equilibrium (the key gives no point breakdown for this part)",
+              "point": 6
+            }
+          ]
+        ],
+        "total_point": 6
+      },
+      {
+        "part": "c",
+        "stem": "Calculate the solubility of silver oxalate in a saturated solution with $pH = 5$ and $[NH_3] = 0.02\\,M$.",
+        "key_complete": "Utilizing mass balance will make the computations easier: $S = \\frac{1}{2}[Ag^+]_{tot} = [C_2O_4^{2-}]_{tot}$; $S = \\frac{1}{2}([Ag^+] + [Ag(NH_3)]^+ + [Ag(NH_3)_2]^+) = [C_2O_4^{2-}] + [HC_2O_4^-] + [H_2C_2O_4]$. Put all oxalate containing species in terms of $[C_2O_4^{2-}]$ and silver containing species in terms of $[Ag^+]$: $S = \\frac{1}{2}([Ag^+] + \\beta_1[Ag^+][NH_3] + \\beta_1\\beta_2[Ag^+][NH_3]^2) = [C_2O_4^{2-}] + \\frac{[H^+][C_2O_4^{2-}]}{K_{a1}} + \\frac{[H^+]^2[C_2O_4^{2-}]}{K_{a1}K_{a2}}$; $S = \\frac{1}{2}[Ag^+](1 + \\beta_1[NH_3] + \\beta_1\\beta_2[NH_3]^2) = [C_2O_4^{2-}](1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. Put $[C_2O_4^{2-}]$ in terms of $[Ag^+]$ by utilizing solubility equilibrium expression: $S = \\frac{1}{2}[Ag^+](1 + \\beta_1[NH_3] + \\beta_1\\beta_2[NH_3]^2) = \\frac{K_{sp}}{[Ag^+]^2}(1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$. This equation will be used to calculate final solubility, we will label it Equation 1. Utilize new mass balance equation to solve for free silver: $\\frac{1}{2}[Ag^+]_{tot} = [C_2O_4^{2-}]_{tot}$; $\\frac{1}{2}([Ag^+] + [Ag(NH_3)]^+ + [Ag(NH_3)_2]^+) = [C_2O_4^{2-}] + [HC_2O_4^-] + [H_2C_2O_4]$. Put $[C_2O_4^{2-}]$ in terms of $[Ag^+]$: $\\frac{1}{2}[Ag^+](1 + \\beta_1[NH_3] + \\beta_1\\beta_2[NH_3]^2) = \\frac{K_{sp}}{[Ag^+]^2}(1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})$; $[Ag^+] = [\\frac{2K_{sp}}{(1 + \\beta_1[NH_3] + \\beta_1\\beta_2[NH_3]^2)}(1 + \\frac{[H^+]}{K_{a1}} + \\frac{[H^+]^2}{K_{a1}K_{a2}})]^{\\frac{1}{3}}$; $[Ag^+] = 2.15\\times10^{-5}\\,M$; $S = \\frac{1}{2}[Ag^+](1 + \\beta_1[NH_3] + \\beta_2[NH_3]^2) = 7.54\\times10^{-2}\\,M$",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct solubility $S = 7.54\\times10^{-2}\\,M$ using mass balance including the silver-ammonia complexes and oxalate species (the key gives no point breakdown for this part)",
+              "point": 6
+            }
+          ]
+        ],
+        "total_point": 6
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Most periodic trends can be explained by the nature of its electrons.",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Listed to the right are the successive ionization energies of Group 5 elements <img alt='table of first ionization energies IE1 (kJ/mol): B 800.6, Al 577.7, Ga 578.8, In 558.3, Tl 589.4'>",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Explain why the first ionization energy tends to decrease as you go down a group",
+            "key_complete": "As you go down a group, an additional energy shell is added (concept 1), increasing the principle quantum number. As a result, the distance between the valence electrons and nucleus increases as well as the number of core electrons shielding the valence electrons (concept 2). Consequently the effective nuclear charge decreases (concept 3) so that the amount of energy required to remove the outermost electron (first ionization) decreases.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "an additional energy shell is added going down a group",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the distance between the valence electrons and nucleus increases, as well as the number of core electrons shielding the valence electrons",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the effective nuclear charge decreases, so less energy is required to remove the outermost electron",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Consider four unknown elements. Given the following statements regarding the relationships between the properties of the elements. Fill in the boxes below to match the following elements to the correct unknown: Cl, P, Al, and Na (place an x or a check mark). 1. Element 1 has a higher electronegativity than element 3. 2. Element 4 has a larger atomic radius than element 2. 3. Element 3 has a higher second ionization energy than element 4. 4. Element 4 is a non-metal. <img alt='empty matching table with rows Cl, P, Al, Na and columns Unknown 1, 2, 3, 4'>",
+            "key_complete": "Unknown 1 = Al; Unknown 2 = Cl; Unknown 3 = Na; Unknown 4 = P",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Al matched to unknown 1",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "Cl matched to unknown 2",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "Na matched to unknown 3",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "P matched to unknown 4",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "The chemical nature of molecules and atoms can also be explained by periodicity.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Explain why sulfur has a higher electron affinity than oxygen.",
+            "key_complete": "While oxygen is more electronegative than sulfur due to its higher effective nuclear charge, sulfur has a larger electron affinity due to its greater size (concept 1) which reduces repulsion between electrons within the electron cloud (concept 2) compared to oxygen's much smaller cloud in which an added electron experiences greater repulsion (concept 3).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "sulfur has a larger electron affinity due to its greater size",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the larger size reduces repulsion between electrons within the electron cloud",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "in oxygen's much smaller cloud an added electron experiences greater repulsion",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Conductivity can be explained by periodicity with Band Theory. Band gap theory describes the ability of certain materials to conduct electricity as the result of small or overlapping band gaps – the energy difference between the valence and conduction bands (bonding vs antibonding). The smaller the band gap, the more conductive a material is.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Rank the following Group 4 elements from most conductive to least conductive: Si, Ge, Sn (HINT: think about bond strength). ___ > ___ > ___",
+            "key_complete": "Sn > Ge > Si",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct ranking Sn > Ge > Si (the key gives no point breakdown for this part)",
+                  "point": 3
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Explain why elemental silicon is a better conductor than diamond, even though they possess analogous structures (diamond is made up of C-C bonds). Consider the relative bond structures: C-C: $348\\,\\frac{kJ}{mol}$, Si-Si: $280\\,\\frac{kJ}{mol}$",
+            "key_complete": "The Si-Si bond is weaker than the C-C bond strength in diamond (concept 1), indicating that the energy required to promote an electron from the valence shell the conducting shell is lower for silicon than diamond making it a much better conductor (concept 2).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "the Si-Si bond is weaker than the C-C bond in diamond",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the energy required to promote an electron from the valence shell to the conducting shell is lower for silicon than diamond, making it a better conductor",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Ferricyanide ions are well-known for their reversible reduction into ferrocyanide ions. Below is the balanced equation of a ferricyanide ion reduced to a ferrocyanide ion: $[Fe(CN)_6]^{3-} + e^- \\rightleftharpoons Fe(CN)_6]^{4-}$",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Name the two ions, ferrocyanide or ferricyanide, based on the information given, and state the oxidation states of each element in the ion. $[Fe(CN)_6]^{4-}$: Name: ___ Fe: ___ C: ___ N: ___; $[Fe(CN)_6]^{3-}$: Name: ___ Fe: ___ C: ___ N: ___",
+        "key_complete": "Ferrocyanide: $Fe(CN)_6]^{4-}$; Fe: +2; C: +4; N: -5. Ferricyanide: $[Fe(CN)_6]^{3-}$; Fe: +3; C: +2; N: -3",
+        "key_breakdown": [
+          [
+            {
+              "key": "$[Fe(CN)_6]^{4-}$ named ferrocyanide",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "Fe in $[Fe(CN)_6]^{4-}$: +2",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "C in $[Fe(CN)_6]^{4-}$: +4",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "N in $[Fe(CN)_6]^{4-}$: -5",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$[Fe(CN)_6]^{3-}$ named ferricyanide",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "Fe in $[Fe(CN)_6]^{3-}$: +3",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "C in $[Fe(CN)_6]^{3-}$: +2",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "N in $[Fe(CN)_6]^{3-}$: -3",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "Draw the structure of $[Fe(CN)_6]^{3-}$, draw any lone pairs, state its geometry, and calculate the formal charge for each atom.",
+        "key_complete": "<img alt='structure of [Fe(CN)6]3-: central Fe labeled 3- with six C≡N ligands bonded through carbon in an octahedral arrangement (wedge and dash bonds), with one lone pair on each nitrogen'> Geometry: Octahedral",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct structure with lone pairs drawn (one lone pair on each N)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "geometry: octahedral",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct formal charges",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "In electrochemistry, one of the common techniques for electrochemical characterisation is cyclic voltammetry (CV). This is done by applying an electric potential to a material in solution and recording the current as the voltage increases or decreases. Explain why current is measured in the solution in CVs.",
+        "key_complete": "Current is being measured because in electrochemistry, electrons are being transferred between the two electrodes (concept 1). Current is the measurement of the amount of electrons transferred per unit time, so measuring the current gives insight to the rate at which redox reactions are happening in solution (concept 2).",
+        "key_breakdown": [
+          [
+            {
+              "key": "electrons are being transferred between the two electrodes",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "measuring the current gives insight to the rate at which redox reactions are happening in solution",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "In an alkaline medium, 4 hydroxide ions can be oxidized to form oxygen gas and water. Write the balanced equation for this half reaction, including the number of electrons being transferred.",
+        "key_complete": "$4OH^- \\to O_2 + 2H_2O + 4e^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $4OH^- \\to O_2 + 2H_2O + 4e^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "In order for this to happen, a reduction reaction must also occur. If we are assuming that water is being reduced, write the balanced equation for 2 water molecules being reduced into hydrogen gas and hydroxide ions.",
+        "key_complete": "$2H_2O + 2e^- \\to H_2 + 2OH^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $2H_2O + 2e^- \\to H_2 + 2OH^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "f",
+        "stem": "Write the balanced equation for water splitting into hydrogen and oxygen gas.",
+        "key_complete": "$2H_2O \\to 2H_2 + O_2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $2H_2O \\to 2H_2 + O_2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "g",
+        "stem": "Would the voltage required to apply to an aqueous solution to split water change with pH? Explain your answer.",
+        "key_complete": "Because hydroxide ions are reactants in the balanced equations above, changes in concentrations of hydroxide ions, aka changing the pH of the solution to which electric potential is applied, will affect the equilibrium quotient (concept 2). According to the Nernst equation, this will change the electric potential of the cell required for water splitting (concept 2).",
+        "key_breakdown": [
+          [
+            {
+              "key": "changing the pH of the solution will affect the equilibrium quotient",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "according to the Nernst equation, this will change the electric potential of the cell required for water splitting",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "h",
+        "stem": "You found out that the electric potential required for water splitting is $1.23\\,V$ under standard conditions. You wanted to try this out and connected two electrodes immersed in water in the lab (in this case, a sodium hydroxide solution; do NOT try this at home!). You connected the two electrodes to a voltage source, and ramped the voltage across the two electrodes to $1.23\\,V$. The solution appears still. You increased the voltage further, and eventually you observed bubbles forming at the electrodes. Hypothesize why you do not see bubbles forming at either electrode initially.",
+        "key_complete": "Bubbles indicate that hydrogen gas and oxygen gas are being formed (hopefully). Reasons for not being able to observe this include: the resistance of the solution is too high (V=IR) (concept 1); thermodynamically 1.23 V might be enough for water splitting, but the rate at which the redox reactions are happening is way too slow (concept 2). *** partial credit for other related or reasonable guesses.",
+        "key_breakdown": [
+          [
+            {
+              "key": "the resistance of the solution is too high (V=IR)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "thermodynamically 1.23 V might be enough for water splitting, but the rate at which the redox reactions are happening is way too slow",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  }
+]

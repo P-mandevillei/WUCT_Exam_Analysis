@@ -1,0 +1,1065 @@
+[
+  {
+    "part": "1",
+    "stem": "Sulfuric acid, $H_2SO_4$, is a strong acid in water and has a unique structure from many of the other common acids. Sulfuric acid reacts with other compounds to form exceedingly reactive and dangerous products.",
+    "total_point": 11,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Draw the most preferred structure for sulfuric acid and one other valid Lewis structure. Please indicate all nonzero formal charges, if any. Circle your most preferred structure and label it as \"most preferred.\"",
+        "key_complete": "$H_2SO_4$ (sulfuric acid): $2(1) + 6 + 4(6) = 32$ valence $e^-$. <img alt='three Lewis structures of H2SO4: (1) S with one S=O double bond and one S–O single bond, formal charges -1 on the singly bonded terminal O and +1 on S; (2) S with all single bonds to four O, formal charges -1 on each of the two terminal O and +2 on S; (3) circled and labeled MOST PREFERRED: S with two S=O double bonds and two S–OH single bonds, no formal charges'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct most preferred structure (connectivity and number of bonds, no formal charges)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "one other resonance structure with correct connectivity, number of bonds, and formal charges",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Based on your most preferred structure in part a, report the number of electrons around the central sulfur atom and justify why this is allowed using an orbital argument.",
+        "key_complete": "Number of electrons: 12 $e^-$. Sulfur is located in the third row of the periodic table, therefore it can accept electrons into its empty d-orbitals to have an expanded octet and form 6 bonds. (Note: can receive the electron-count point as long as the number of electrons they report is consistent with the number of electrons around the sulfur in the structure they circled as most preferred in part a. Students do not need to say \"expanded octet\" to receive full points.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct number of electrons about the central sulfur (12 $e^-$, or consistent with the number of electrons around the sulfur in the structure circled as most preferred in part a)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept: sulfur has access to empty d-orbitals (does not need to say \"expanded octet\")",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "What is the orbital hybridization for the sulfur atom in sulfuric acid?",
+        "key_complete": "Hybridization: $sp^3$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct hybridization $sp^3$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "When concentrated sulfuric acid is combined with hydrogen peroxide in a 3:1 volume ratio, it produces Caro's Acid and water, commonly known as the Piranha Solution. This solution violently reacts with organic matter and is most often used as a cleaning agent for microelectronics. The reaction below is partially completed, but balanced properly: $H_2SO_4 + H_2O_2 \\to H_2O + Caro's\\ Acid$. Write the formula for Caro's Acid and determine the oxidation state for its central sulfur.",
+        "key_complete": "Formula: $H_2SO_5$; Sulfur Oxidation State: +8",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct formula $H_2SO_5$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct sulfur oxidation state (+8)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Suppose you have 0.150 L of 30% aqueous hydrogen peroxide solution by weight. If you are preparing a Piranha Solution using the 3:1 volume ratio described above in part d, what concentration of sulfuric acid would you need to completely react with the hydrogen peroxide? Note: the density of hydrogen peroxide in water is 1.45 g/mL.",
+        "key_complete": "Finding moles of $H_2SO_4$: $0.150\\,L\\,solution\\times\\frac{1000\\,mL\\,solution}{1\\,L\\,solution}\\times\\frac{1.45\\,g\\,solution}{1\\,mL\\,solution}\\times\\frac{30\\,g\\,H_2O_2}{100\\,g\\,solution} = 65.3\\,g\\,H_2O_2$; $65.3\\,g\\,H_2O_2\\times\\frac{1\\,mol\\,H_2O_2}{34.014\\,g\\,H_2O_2}\\times\\frac{1\\,mol\\,H_2SO_4}{1\\,mol\\,H_2O_2} = 1.92\\,mol\\,H_2SO_4$. Finding liters of $H_2SO_4$: $0.150\\,L\\,H_2O_2\\times\\frac{3\\,L\\,H_2SO_4}{1\\,L\\,H_2O_2} = 0.450\\,L\\,H_2SO_4$. Concentration of $H_2SO_4$: $\\frac{moles\\ of\\ H_2SO_4}{liters\\ of\\ H_2SO_4} = \\frac{1.92\\,mol\\,H_2SO_4}{0.450\\,L\\,H_2SO_4} = 4.26\\,M$. (Note: students may choose to do this in one long step of dimensional analysis. As long as the substitution and final answer are correct, we will take this for full credit.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct moles of $H_2SO_4$, including factoring in the density",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct liters of $H_2SO_4$, including factoring in the 3:1 ratio",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct concentration of $H_2SO_4$ (4.26 M)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "By adding different solutes to a solvent, we can observe changes in the solvent's vapor pressure, boiling point, freezing point, and osmotic pressure. These are referred to as colligative properties.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Consider a solution of sodium chloride ($NaCl$) dissolved in water and a solution of glucose ($C_6H_{12}O_6$) dissolved in water. Would you expect the boiling point elevation of the two solutions to differ or be equal? If they differ, which solution's boiling point elevation is greater? Assume the same amounts of solute and solvent are used in both. Circle your answers below. Boiling Point Elevations: Differ / Equal; If Differ: Sodium Chloride / Glucose",
+        "key_complete": "Boiling Point Elevations: Differ. If Differ: Sodium Chloride.",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling Differ",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "circling Sodium Chloride",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Consider a solution of aqueous sucrose, $C_{12}H_{22}O_{11}$, at 25 °C and 760 torr. Predict how the osmotic pressure of the solution would be affected in the following scenarios. Fill in the blanks below with increase, decrease, or stay the same.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "The temperature of the solution is doubled",
+            "key_complete": "increase",
+            "key_breakdown": [
+              [
+                {
+                  "key": "increase",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "The same mass of sucrose is dissolved in the same mass of hexane (a solvent less dense than water)",
+            "key_complete": "decrease",
+            "key_breakdown": [
+              [
+                {
+                  "key": "decrease",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "The sucrose is dissolved in water in a lab space at 800 torr",
+            "key_complete": "stay the same",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stay the same",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Sucrose was added into 355 g of ethanol ($C_2H_5OH$) instead of water (as in part b), and the concentration of the resulting solution was to be 1.50 M. What is the freezing point of this solution? Note: freezing point of pure ethanol = -114.7 °C, $K_f$ of ethanol = 1.99 °C/molality, density of ethanol = 0.789 g/mL.",
+        "key_complete": "$\\Delta T_f = -K_f m_{solute}$; $\\frac{1.50\\,mol\\,sucrose}{1\\,L\\,ethanol}\\times\\frac{1\\,L\\,ethanol}{1000\\,mL\\,ethanol}\\times\\frac{1\\,mL\\,ethanol}{0.789\\,g\\,ethanol}\\times355\\,g\\,ethanol = 0.675\\,mol\\,sucrose$; $m_{solute} = \\frac{0.675\\,mol\\,sucrose}{355\\,g\\,ethanol}\\times\\frac{1000\\,g\\,ethanol}{1\\,kg\\,ethanol}\\times\\frac{1\\,particle}{1\\,mol\\,sucrose} = 1.9\\,particles/kg\\,ethanol$; $\\Delta T_f = -K_f m_{solute} = -1.99\\,\\frac{°C}{molality}\\left(\\frac{1.9\\,particles}{1\\,kg\\,ethanol}\\right) = -3.78\\,°C$; Resultant Freezing Point $= -114.7\\,°C - 3.78\\,°C = -118.48\\,°C$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the new moles of sucrose",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating molality (even if it is not correct)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the freezing point depression (even using an incorrect molality)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct new freezing point",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "d",
+        "stem": "There are other various factors that affect boiling points of substances besides colligative properties. One such influence is the presence of different types of intermolecular forces. For each of the following substances, list all intermolecular interactions (hydrogen bonding, dipole-dipole, and/or London dispersion) that exist within a solution of each type of particle, and determine if the substance is polar or not. Fill in the first blank with the name(s) of the intermolecular force(s) and the second blank with a yes or no. i. $SO_2$: ____ Polar? ____; ii. $CH_2Cl_2$: ____ Polar? ____; iii. $PCl_5$: ____ Polar? ____",
+        "key_complete": "i. $SO_2$: dipole-dipole, London dispersion; Polar? yes. ii. $CH_2Cl_2$: dipole-dipole, London dispersion; Polar? yes. iii. $PCl_5$: London dispersion; Polar? no.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct intermolecular forces for $SO_2$ (dipole-dipole, London dispersion)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct intermolecular forces for $CH_2Cl_2$ (dipole-dipole, London dispersion)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct intermolecular forces for $PCl_5$ (London dispersion)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "a fully correct set of polar blanks (yes, yes, no)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Out of the following molecules, predict which one would have the higher boiling point and provide a brief justification as to why, referring to the intermolecular forces involved. i. <img alt='structural formula of CH3I (iodomethane): C bonded to three H and one I'> ii. <img alt='structural formula of CH3F (fluoromethane): C bonded to three H and one F'>",
+        "key_complete": "i. ($CH_3I$) is circled. The greater size and polarizability of the electron cloud on iodine allows for greater london dispersion forces and therefore higher boiling point.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct circle (i, $CH_3I$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept 1: some discussion of size/polarizability (for either molecule)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept 2: relating this to LDF and boiling point",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Below are several orientations of two molecules of $CH_2F_2$. Using your knowledge of intermolecular forces, circle which orientation would be the most stable. Provide a brief justification as to why. i. <img alt='two bent CH2F2 molecules side by side, both pointing the same direction (F atoms of each on the right), aligned head-to-tail'> ii. <img alt='two bent CH2F2 molecules stacked vertically, both with F atoms pointing to the right'> iii. <img alt='two bent CH2F2 molecules facing each other, F atoms of each molecule pointing toward the other'>",
+        "key_complete": "i. is circled. In this arrangement, the dipoles of the two molecules line up head-to-tail allowing for a greater total dipole moment and therefore stronger dipole-dipole intermolecular interactions and an overall more stable molecule.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct circle (i)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept 1: some discussion on the alignment of molecular dipoles",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept 2: relating this alignment to stronger dipole-dipole",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "In chemical engineering, a reaction chamber is a device or vessel within which chemical processes are carried out for experimental or manufacturing purposes. Consider the Haber process taking place in a simplified reaction chamber at a constant volume. This process reversibly manufactures ammonia gas from nitrogen gas and hydrogen gas. Ammonia is an important chemical component of fertilizers and cleaning supplies.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write the complete balanced equation of the Haber process, including states for each species.",
+        "key_complete": "$N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$. Note: reaction must have reactants and products on their respective sides, all gas phases, and reversible arrows to get credit.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$ (reactants and products on their respective sides, all gas phases, and reversible arrows)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Given that $K_p$ for this reaction is $1.45\\times10^{-5}$ at 500 °C, calculate $K_c$ at 500 °C. Note: this is a unitless quantity.",
+        "key_complete": "$K_p = K_c(RT)^{\\Delta n} \\to K_c = \\frac{K_p}{(RT)^{\\Delta n}}$; $\\Delta n\\,(Haber) = product\\ moles - reactant\\ moles = 2 - 4 = -2$; $K_c = \\frac{(1.45\\times10^{-5})}{((0.08206\\,L\\,atm\\,mol^{-1}K^{-1})(273.15\\,K + 500\\,°C))^{-2}} = 0.0584$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct equation $K_p = K_c(RT)^{\\Delta n}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct substitution, including a correct $\\Delta n$ (can leave R as \"R\")",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (0.0584)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Before the reaction has reached equilibrium, the partial pressures of each gas are as follows: nitrogen gas = 1.12 atm, hydrogen gas = 1.56 atm, and ammonia gas = 0.47 atm. Determine the reaction quotient at this moment and what direction the reaction will proceed in. Report your answers on the designated lines provided. Note: this particular reaction is taking place at 500 °C.",
+        "key_complete": "Reaction Quotient: Q = 0.05195; Reaction Direction: Toward reactants or Left. $P_{N_2} = 1.12\\,atm$, $P_{H_2} = 1.56\\,atm$, $P_{NH_3} = 0.47\\,atm$. Equilibrium Expression: $Q_p = \\frac{P_{NH_3}^2}{P_{N_2}^1 P_{H_2}^3} = \\frac{(0.47)^2}{(1.12)(1.56)^3} = 0.051952$; $K_p = 1.45\\times10^{-5}$; $Q_p > K_p$. Therefore, the reaction proceeds toward the reactants (to the left). Note: some students may compare their Q to the $K_c$ they calculated in part b (i.e. $Q_p < K_c$). This is conceptually incorrect, as this is a gas phase Q. Students who do this can only receive the first point here for correct Q and no others.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct reaction quotient (Q = 0.05195)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "some comparison between Q and $K_p$ (does not need to be correct Q); comparing Q to $K_c$ from part b receives no credit here",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct direction based on Q vs. $K_p$ comparison (toward reactants if their calculated Q is greater than K, toward products if their calculated Q is less than K); no credit if Q was compared to $K_c$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "When a chemist utilizing the Haber process to produce ammonia wants to increase the product yield, they lower the temperature of the reaction. Based off this information, is the Haber process endothermic or exothermic? Circle your answer. Endothermic / Exothermic",
+        "key_complete": "Exothermic",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling Exothermic",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "Use Le Chatêlier's Principle to determine which direction the reaction describing the Haber process shifts when the following stress is applied. Fill in the blanks with either toward reactants, toward products, or no shift.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Increasing the pressure in the reaction chamber",
+            "key_complete": "Toward products",
+            "key_breakdown": [
+              [
+                {
+                  "key": "toward products",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Adding a catalyst",
+            "key_complete": "No shift",
+            "key_breakdown": [
+              [
+                {
+                  "key": "no shift",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Adding gaseous hydrochloric acid",
+            "key_complete": "Toward products",
+            "key_breakdown": [
+              [
+                {
+                  "key": "toward products",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "Adding argon gas",
+            "key_complete": "No shift",
+            "key_breakdown": [
+              [
+                {
+                  "key": "no shift",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "f",
+        "stem": "Before being used to produce ammonia, the gaseous nitrogen is stored in a 400 gallon chamber at atmospheric pressure and a temperature of 4 °C. If the chamber is filled to capacity, how many moles of nitrogen gas are present? Assume ideal gas behavior.",
+        "key_complete": "$P = 1\\,atm$; $V = 400\\,gal\\times\\frac{3.78541\\,L}{1\\,gal} = 1514.164\\,L$; $R = 0.08206\\,\\frac{L\\,atm}{mol\\,K}$; $T = 4\\,°C + 273.15\\,K = 277.15\\,K$; $PV = nRT$; $n = \\frac{PV}{RT} = \\frac{(1\\,atm)(1514.164\\,L)}{(0.08206\\,\\frac{L\\,atm}{mol\\,K})(277.15\\,K)} = 66.577\\,mol\\,N_2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct substitution into the Ideal Gas Law (not including the unit conversion from gallons to liters)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct moles of nitrogen gas (66.577 mol $N_2$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Use the following unbalanced redox reaction to answer the questions below. Round all numerical answers to three decimal places. Work must be shown to support your answers for all parts of this question. $Cr_2O_7^{2-} + H_2O_2 \\to Cr^{3+} + O_2 + H_2O$",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Assign oxidation states to each of the elements. <img alt='table with header row Cr_2O_7^{2-} + H_2O_2 → Cr^{3+} + O_2 + H_2O; second row lists the elements Cr, O | H, O | Cr | O | H, O; the bottom row is blank for the oxidation states'>",
+        "key_complete": "$Cr_2O_7^{2-}$: Cr = +6, O = -2; $H_2O_2$: H = +1, O = -1; $Cr^{3+}$: Cr = +3; $O_2$: O = 0; $H_2O$: H = +1, O = -2",
+        "key_breakdown": [
+          [
+            {
+              "key": "Cr in $Cr_2O_7^{2-}$ = +6",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "O in $Cr_2O_7^{2-}$ = -2",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "H in $H_2O_2$ = +1",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "O in $H_2O_2$ = -1",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "Cr in $Cr^{3+}$ = +3",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "O in $O_2$ = 0",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "H in $H_2O$ = +1",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "O in $H_2O$ = -2",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "b",
+        "stem": "Balance the REDUCTION half reaction involving chromium in basic medium.",
+        "key_complete": "Reduction half reaction: $Cr_2O_7^{2-} \\to Cr^{3+}$. Balance all species that are not O and H (the Cr): $Cr_2O_7^{2-} \\to 2Cr^{3+}$. Balance the O's with $H_2O$: $Cr_2O_7^{2-} \\to 2Cr^{3+} + 7H_2O$. Balance the H's with $H^+$: $Cr_2O_7^{2-} + 14H^+ \\to 2Cr^{3+} + 7H_2O$. Add $OH^-$ to both sides to get rid of the $H^+$: $Cr_2O_7^{2-} + 14H^+ + 14OH^- \\to 2Cr^{3+} + 7H_2O + 14OH^-$. Combine the $H^+$ and $OH^-$ to form water ($H_2O$): $Cr_2O_7^{2-} + 14H_2O \\to 2Cr^{3+} + 7H_2O + 14OH^-$. Cancel out as many waters as possible on both sides: $Cr_2O_7^{2-} + 7H_2O \\to 2Cr^{3+} + 14OH^-$. Balance the charges with electrons: $Cr_2O_7^{2-} + 7H_2O + 6e^- \\to 2Cr^{3+} + 14OH^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the reduction half reaction $Cr_2O_7^{2-} \\to Cr^{3+}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "combining the $H^+$ and $OH^-$ to form water ($Cr_2O_7^{2-} + 14H_2O \\to 2Cr^{3+} + 7H_2O + 14OH^-$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "balancing the charges with electrons: $Cr_2O_7^{2-} + 7H_2O + 6e^- \\to 2Cr^{3+} + 14OH^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Balance the REDUCTION half reaction involving the hydrogen peroxide in basic medium.",
+        "key_complete": "Reduction half reaction: $H_2O_2 \\to H_2O$. Balance the O's with $H_2O$: $H_2O_2 \\to 2H_2O$. Balance the H's with $H^+$: $H_2O_2 + 2H^+ \\to 2H_2O$. Add $OH^-$ to both sides to get rid of the $H^+$: $H_2O_2 + 2H^+ + 2OH^- \\to 2H_2O + 2OH^-$. Combine the $H^+$ and $OH^-$ to form water ($H_2O$): $H_2O_2 + 2H_2O \\to 2H_2O + 2OH^-$. Cancel out as many waters as possible on both sides: $H_2O_2 \\to 2OH^-$. Balance the charges with electrons: $H_2O_2 + 2e^- \\to 2OH^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the reduction half reaction $H_2O_2 \\to H_2O$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "combining the $H^+$ and $OH^-$ to form water ($H_2O_2 + 2H_2O \\to 2H_2O + 2OH^-$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "balancing the charges with electrons: $H_2O_2 + 2e^- \\to 2OH^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Balance the OXIDATION half reaction involving the hydrogen peroxide in basic medium.",
+        "key_complete": "Oxidation half reaction: $H_2O_2 \\to O_2$. Balance the O's with $H_2O$ (already balanced): $H_2O_2 \\to O_2$. Balance the H's with $H^+$: $H_2O_2 \\to O_2 + 2H^+$. Add $OH^-$ to both sides to get rid of the $H^+$: $H_2O_2 + 2OH^- \\to O_2 + 2H^+ + 2OH^-$. Combine the $H^+$ and $OH^-$ to form water ($H_2O$): $H_2O_2 + 2OH^- \\to O_2 + 2H_2O$. Cancel out as many waters as possible on both sides (nothing to cancel): $H_2O_2 + 2OH^- \\to O_2 + 2H_2O$. Balance the charges with electrons: $H_2O_2 + 2OH^- \\to O_2 + 2H_2O + 2e^-$",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the oxidation half reaction $H_2O_2 \\to O_2$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "combining the $H^+$ and $OH^-$ to form water ($H_2O_2 + 2OH^- \\to O_2 + 2H_2O$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "balancing the charges with electrons: $H_2O_2 + 2OH^- \\to O_2 + 2H_2O + 2e^-$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Write out the fully balanced redox reaction in basic medium.",
+        "key_complete": "Balanced reduction half reaction involving chromium: $Cr_2O_7^{2-} + 7H_2O + 6e^- \\to 2Cr^{3+} + 14OH^-$. Balanced reduction half reaction involving $H_2O_2$: $H_2O_2 + 2e^- \\to 2OH^-$. Balanced oxidation half reaction involving $H_2O_2$ multiplied by 4 to balance the electrons: $[H_2O_2 + 2OH^- \\to O_2 + 2H_2O + 2e^-]\\times4$, i.e. $4H_2O_2 + 8OH^- \\to 4O_2 + 8H_2O + 8e^-$. Add them together: $Cr_2O_7^{2-} + 7H_2O + 6e^- + H_2O_2 + 2e^- + 4H_2O_2 + 8OH^- \\to 2Cr^{3+} + 14OH^- + 2OH^- + 4O_2 + 8H_2O + 8e^-$. Combine like terms on the same side and cancel out like terms on opposite sides: $Cr_2O_7^{2-} + 5H_2O_2 \\to 2Cr^{3+} + 8OH^- + 4O_2 + H_2O$",
+        "key_breakdown": [
+          [
+            {
+              "key": "multiplying the oxidation half reaction involving $H_2O_2$ by 4 to balance the electrons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "adding the separate reactions together",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct fully balanced reaction $Cr_2O_7^{2-} + 5H_2O_2 \\to 2Cr^{3+} + 8OH^- + 4O_2 + H_2O$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Acids and bases are very important in the study of chemistry and have a wide range of biological and analytical applications.",
+    "total_point": 11,
+    "children": [
+      {
+        "part": "a",
+        "stem": "At room temperature, 20 mL of 2.0 M NaOH is added to 100 mL of a 1.0 M unknown weak acid, which creates a buffer solution. The solution reaches a pH of 2.96. Of the options listed below, determine the identity of the unknown acid. Circle your answer and show all necessary work to support it. A. Oxalic Acid ($K_{a1} = 5.4\\times10^{-2}$); B. Nitrous Acid ($K_a = 7.3\\times10^{-4}$); C. Benzoic Acid ($K_a = 6.3\\times10^{-5}$); D. Sulfurous Acid ($K_{a1} = 1.3\\times10^{-2}$)",
+        "key_complete": "B. Nitrous Acid ($K_a = 7.3\\times10^{-4}$). Starting moles: $mol\\,OH^- = 2.0\\,M\\times0.02\\,L = 0.04\\,mol$; $mol\\,HA = 1.0\\,M\\times0.100\\,L = 0.10\\,mol$. Ending moles: $mol\\,HA = 0.10\\,mol - 0.04\\,mol = 0.06\\,mol$; $mol\\,A^- = mol\\,OH^- = 0.04\\,mol$. Henderson-Hasselbach: $pH = pKa - \\log\\left(\\frac{[HA]}{[A^-]}\\right)$; $2.96 = pKa - \\log\\left(\\frac{0.06}{0.04}\\right)$; $pKa = 2.96 + \\log\\left(\\frac{0.06}{0.04}\\right) = 3.136$; $Ka = 10^{-3.136} = 7.30\\times10^{-4}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "determining the moles of the acid and conjugate base after the addition of the NaOH",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly choosing to use the Henderson-Hasselbalch equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct $K_a$ of the acid ($7.30\\times10^{-4}$) and circling nitrous acid",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Describe two key characteristics of a buffer solution.",
+        "key_complete": "Key Concept 1: A buffer solution consists of a weak acid-base conjugate pair. Key Concept 2: A buffer solution exists for pH = pKa ∓ 1. Key Concept 3: A buffer solution resists changes to pH. Key Concept 4: A buffer solution is prepared using nearly equal number of moles the of conjugate acid/base pair (between 0.1 - 10 mole ratio).",
+        "key_breakdown": [
+          [
+            {
+              "key": "one correct characteristic (any of Key Concepts 1-4: weak acid-base conjugate pair; exists for pH = pKa ∓ 1; resists changes to pH; prepared using nearly equal moles of the conjugate acid/base pair, between 0.1 - 10 mole ratio)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "a second, different correct characteristic (another of Key Concepts 1-4)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Quantitatively describe how to prepare a buffer solution with a pH of 4.36 using 1.0 M acetic acid ($pK_a = 4.76$) and 1.0 M sodium hydroxide.",
+        "key_complete": "$4.36 = 4.76 + \\log\\frac{[A^-]}{[HA]}$; $\\log\\frac{[A^-]}{[HA]} = -0.4$; $\\frac{[A^-]}{[HA]} = 10^{-0.4} = 0.398$. To prepare a buffer solution, acetic acid and sodium hydroxide would be combined in either of the following ratios: $[A^-]:[HA] = 0.398:1$ (sodium hydroxide to acetic acid); $[HA]:[A^-] = 2.513:1$ (acetic acid to sodium hydroxide). (Note: look at the fraction within the log to confirm the work supports the final answer.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly substituting the two pH values into Henderson-Hasselbach",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "either ratio ($[A^-]:[HA] = 0.398:1$ or $[HA]:[A^-] = 2.513:1$), but work must support final answer (look at the fraction within the log to confirm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "$Ca(OH)_2$ is an insoluble salt in pure water at 25 °C. Why is the solubility of $Ca(OH)_2$ increased significantly when it is dissolved in an acidic solution? Justify your answer in 1-2 sentences by referencing the solubility equilibrium below. $Ca(OH)_2(s) \\rightleftharpoons Ca^{2+}(aq) + 2OH^-(aq)$",
+        "key_complete": "The hydronium ions from the acid will neutralize/consume the hydroxide ions from the calcium hydroxide and shift the solubility equilibrium to the right, which increases the solubility of the calcium hydroxide. (Note: students do not necessarily have the state that a shift to the right increases solubility.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "Key Concept 1: mentioning that a neutralization is happening and hydroxide is disappearing",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key Concept 2: a decrease in hydroxide shifts the reaction to the right (does not need to state that a shift to the right increases solubility)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "The inductive effect refers to the phenomenon of a highly electronegative atom pulling electron density away from nearby atoms. When the electron density is pulled away from an O-H bond, the bond is weakened and the acidity of the hydrogen increases. Using this principle, rank the acidity of the three acids below from most acidic to least acidic by filling in the blanks with the name of the acid. <img alt='skeletal structures of three dicarboxylic acids: Malonic Acid (HOOC–CH2–COOH), Succinic Acid (HOOC–CH2–CH2–COOH), and Oxalic Acid (HOOC–COOH)'> ____ > ____ > ____ (Most Acidic to Least Acidic)",
+        "key_complete": "Oxalic Acid (pKa = 1.25) > Malonic Acid (pKa = 2.83) > Succinic Acid (pKa = 4.21). Score of 1 out of 2 if they switch the first two.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly determining that Succinic Acid is the least acidic",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly determining that Oxalic Acid is the most acidic and Malonic Acid is in the middle",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Some compounds are labeled as insoluble, however, this is not entirely true. Even \"insoluble\" compounds still dissociate in some small amount to ions when in solution.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Silver chloride is an insoluble compound, but when put in water, an extremely small amount of it dissociates into ions.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write out the balanced dissociation equation describing this process, including the states of each species.",
+            "key_complete": "$AgCl(s) \\rightleftharpoons Ag^+(aq) + Cl^-(aq)$. Note: reaction must be as written here with reactants and products on their respective sides, correct states, and reversible arrows to receive full credit.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $AgCl(s) \\rightleftharpoons Ag^+(aq) + Cl^-(aq)$ (reactants and products on their respective sides, correct states, and reversible arrows)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "In the box provided, draw a diagram of solid silver chloride and its ions dissociated in water. Include properly oriented water molecules in your diagram, as well as qualitatively accurate amounts of solid vs. aqueous silver chloride.",
+            "key_complete": "<img alt='beaker diagram: a lattice of alternating Ag+ and Cl- ions as solid AgCl at the bottom of the container, with only a few separated Ag+ and Cl- ions in solution above; water molecules surround the ions, oriented with oxygen toward Ag+ and hydrogens toward Cl-'> Note: ions do not need to be the correct size relative to each other, but the correct orientation of the water molecules must be clear.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "drawing $Ag^+$ and $Cl^-$ ions in solution",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "drawing solid $AgCl$ at the bottom of the container (must be more particles represented in the solid than represented as ions)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct orientation of water molecules around the solid/ions (ions do not need to be the correct relative size, but the water orientation must be clear)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "0.016 g of $AgCl$ is completely dissolved into 10 L of $H_2O$.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Given that the $K_{sp}$ of the dissociation of $AgCl$ is $1.70\\times10^{-10}$ at 25 °C, find the solubility, s, of $AgCl$ in mol/L.",
+            "key_complete": "ICE table for $AgCl \\rightleftharpoons Ag^+ + Cl^-$: Initial: —, 0, 0; Change: —, +x, +x; Equilibrium: —, x, x. $Ksp = [Ag^+][Cl^-]$; $Ksp = (x)(x) = x^2$; $x^2 = 1.70\\times10^{-10}$; $x = 1.3038\\times10^{-5}\\,M$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct $K_{sp}$ equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer with correct units ($1.3038\\times10^{-5}$ M or mol/L)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Ignoring your answer in part b(i), say the solubility of $AgCl$ is $1.50\\times10^{-5}$ mol/L. Will the $AgCl$ solution described in the preamble of part b be unsaturated, saturated, or supersaturated? Circle your final conclusion and show all work to support your answer. Unsaturated / Saturated / Supersaturated",
+            "key_complete": "Unsaturated. $0.016\\,g\\,AgCl\\times\\frac{1\\,mol\\,AgCl}{143.323\\,g\\,AgCl} = 1.1164\\times10^{-4}\\,mol\\,AgCl$; $1.1164\\times10^{-4}\\,mol\\,AgCl\\times\\frac{1}{10\\,L} = 1.1164\\times10^{-5}\\,mol/L$; $1.1164\\times10^{-5}\\,mol/L < 1.50\\times10^{-5}\\,mol/L$. Since the amount of $AgCl$ in solution is less than the solubility of $AgCl$, the solution is unsaturated.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct conversion from g of $AgCl$ to mol $AgCl$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "comparing the amount of $AgCl$ in solution to the solubility of $AgCl$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly concluding that the solution is unsaturated",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "A 0.1 M solution of NaCl in water is prepared. Then, $2.0\\times10^{-6}$ g of $AgCl$ is mixed in. For each of the following situations, indicate which way the reaction you wrote out in part a(i) will shift based on Le Chatelier's Principle. Put an \"X\" in the box corresponding to your answer for each scenario. Note: you should have one \"X\" per column. <img alt='table with columns: NaCl is added to the solution | The solution is diluted with water | Some solid AgCl is taken out | Adding a compound that precipitates out Ag+ (e.g., Na2S); and rows: Towards reactants | Towards products | No change'>",
+        "key_complete": "$NaCl$ is added to the solution: Towards reactants. The solution is diluted with water: Towards products. Some solid $AgCl$ is taken out: No change. Adding a compound that precipitates out $Ag^+$ (e.g., $Na_2S$): Towards products.",
+        "key_breakdown": [
+          [
+            {
+              "key": "$NaCl$ is added to the solution: towards reactants",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the solution is diluted with water: towards products",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "some solid $AgCl$ is taken out: no change",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "adding a compound that precipitates out $Ag^+$: towards products",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "d",
+        "stem": "Similarly, lead (II) iodide, $PbI_2$, is a sparingly soluble salt in water at 25 °C. The $\\Delta H_f^\\circ$ for $PbI_2(s)$ is -175.39 kJ/mol, the $\\Delta H_f^\\circ$ for $Pb^{2+}(aq)$ is 0.92 kJ/mol, and the $\\Delta H_f^\\circ$ for $I^-(aq)$ is -56.78 kJ/mol. The $\\Delta S^\\circ$ of dissolution of the solubility equilibrium given below is 174.85 J/(mol K). $PbI_2(s) \\rightleftharpoons Pb^{2+}(aq) + 2I^-(aq)$",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calculate the $\\Delta H^\\circ_{RXN}$ in kJ/mol. Is this reaction endothermic or exothermic? Circle your answers. Endothermic / Exothermic",
+            "key_complete": "Endothermic. $\\Delta H^\\circ_{RXN} = \\sum n_{product}\\Delta H_f^\\circ(products) - \\sum n_{reactant}\\Delta H_f^\\circ(reactants)$; $\\Delta H^\\circ_{RXN} = \\left(0.92\\,\\frac{kJ}{mol} + 2\\left(-56.78\\,\\frac{kJ}{mol}\\right)\\right) - \\left(-175.39\\,\\frac{kJ}{mol}\\right)$; $\\Delta H^\\circ_{RXN} = 62.75\\,\\frac{kJ}{mol}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution into the equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct $\\Delta H^\\circ_{RXN}$ (62.75 kJ/mol)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct circle, based on $\\Delta H^\\circ_{RXN}$ (positive = endo, negative = exo)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Explain why $\\Delta S^\\circ$ is positive for the forward direction of this reaction.",
+            "key_complete": "As the reaction proceeds to the right (in the forward direction), a solid $PbI_2$ particle dissociates into separate $Pb^{2+}$ and $I^-$ ions. This is an increase in disorder of the system, making $\\Delta S^\\circ$ positive.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "a correct connection between dissociation and disorder",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "If the temperature of the solution is increased, how would that affect the solubility of lead (II) iodide? Circle your answer. Increase / Decrease / Stay the Same",
+            "key_complete": "Increase. (Answer should correspond to their answer in part d(i): Endothermic → Increase; Exothermic → Decrease)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "an answer that corresponds to their answer in part d(i) (Endothermic → Increase; Exothermic → Decrease)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "7",
+    "stem": "Uric acid is a compound found in your urine at high concentrations if you don't drink enough water throughout the day.",
+    "total_point": 10,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Uric acid contains 35.7% C, 2.4% H, 33.3% N, and 28.6% O by mass. Determine the molecular formula for uric acid. Hint: one mole of uric acid contains 3 moles of oxygen.",
+        "key_complete": "For 100 g of Uric Acid: $35.7\\,g\\,C\\times\\frac{1\\,mol\\,C}{12.011\\,g\\,C} = 2.97\\,mol\\,C$; $2.4\\,g\\,H\\times\\frac{1\\,mol\\,H}{1.008\\,g\\,H} = 2.38\\,mol\\,H$; $33.3\\,g\\,N\\times\\frac{1\\,mol\\,N}{14.01\\,g\\,N} = 2.38\\,mol\\,N$; $28.6\\,O\\times\\frac{1\\,mol\\,O}{15.999\\,g\\,O} = 1.79\\,mol\\,O$. $1.79\\,mol\\,O\\times\\frac{1\\,mol\\,uric\\,acid}{3\\,mol\\,O} = 0.597\\,mol\\,uric\\,acid$; $2.97\\,mol\\,C/0.597\\,mol\\,uric\\,acid = 5\\,C$; $2.4\\,mol\\,H/0.597 = 4\\,H$; $2.38\\,mol\\,N/0.597 = 4\\,N$. Uric Acid Formula: $C_5H_4N_4O_3$",
+        "key_breakdown": [
+          [
+            {
+              "key": "determining the moles of each element using their percent by mass",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "determining the moles of uric acid present using what you know about oxygen",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct uric acid molecular formula $C_5H_4N_4O_3$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Uric acid is an immune system stimulant and antioxidant. You decide to purify uric acid from your urine.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "The average, well-hydrated person has 0.04 g/L to 0.085 g/L of uric acid in their urine. Convert the range into molarity, M, and report your answer on the line below. Note: use a molar mass of 168.11 g/mol for uric acid no matter the chemical formula you calculated in part a. Range in Molarity: ____",
+            "key_complete": "Lower Bound: $M = \\frac{0.04\\,g/L}{168.11\\,g/mol} = 2.38\\times10^{-4}\\,M$. Upper Bound: $M = \\frac{0.085\\,g/L}{168.11\\,g/mol} = 5.056\\times10^{-4}\\,M$. Full Range: $2.38\\times10^{-4}\\,M$ to $5.056\\times10^{-4}\\,M$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly calculating the lower bound of the range in molarity ($2.38\\times10^{-4}$ M)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the upper bound of the range in molarity ($5.056\\times10^{-4}$ M)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "You purify 0.003 moles of uric acid from a 500 mL sample of urine. Does the person need to drink more water, assuming they want to stay within the healthy limits given in part b(i)? Circle yes or no below, and show all work to support your answer. Yes / No",
+            "key_complete": "Yes. $M\\ of\\ uric\\ acid = \\frac{0.003\\,mol}{0.5\\,L} = 6\\times10^{-3}\\,M\\ urine > upper\\ bound\\ (5.056\\times10^{-4})$. Therefore, yes, the person needs to drink more water to dilute their urine, as it is too concentrated with uric acid.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "calculating the concentration of uric acid ($6\\times10^{-3}$ M)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "comparing their calculated value to the upper bound of the healthy range",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "circling whatever their work supports (greater than the upper bound = yes, less than the upper bound = no)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Your purification process for uric acid from a sample of urine fails. Instead, you decide to try to synthesize uric acid from a compound called Xanthine. The reaction below is partially complete (with common names rather than chemical formulae), but it is properly balanced: $xanthine + H_2O + O_2 \\to uric\\ acid + H_2O_2$. Using your uric acid formula for part a, determine the chemical formula of xanthine.",
+        "key_complete": "Xanthine $= C_5H_4N_4O_2$. (Note: if the student did not obtain a formula in part a, they are not eligible for this point - i.e. they are not allowed to guess. If the student got the wrong uric acid formula and used that to determine a wrong xanthine formula, they can still receive this point.)",
+        "key_breakdown": [
+          [
+            {
+              "key": "a formula consistent with what it should be to make the equation properly balanced, using their uric acid formula from part a ($C_5H_4N_4O_2$); not eligible if no formula was obtained in part a",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "In the human body, a precursor (a compound used to form another) of uric acid is guanine. Determine guanine's chemical formula from the following structure. Reminder: bond-line structure depicts implicit carbons and hydrogens. At every vertex, there is a carbon, and each carbon always makes four bonds to complete its octet. Any bonds not explicitly shown with other atoms are made up with hydrogens. <img alt='bond-line structure of guanine: a fused purine ring system (six-membered ring fused to a five-membered imidazole ring) with a C=O carbonyl, an NH in the six-membered ring, an NH2 substituent, and an N-H in the five-membered ring'>",
+        "key_complete": "Guanine $= C_5H_5N_5O$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct formula $C_5H_5N_5O$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  }
+]

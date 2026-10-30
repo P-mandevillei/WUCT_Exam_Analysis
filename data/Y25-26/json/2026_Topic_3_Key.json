@@ -1,0 +1,1050 @@
+[
+  {
+    "part": "1",
+    "stem": "Before Walter White had turned into a super villain in Breaking Bad, he was a chemistry teacher in a local high school. There is a scene from the show in which White demonstrates how mayonnaise is made to his students. In this question, we will explore the principle behind a good mayonnaise— emulsification and some useful applications of this phenomenon. A good emulsion, like a mayonnaise, typically would not form instantaneously. Shaking or mixing of the two liquids is usually required. In the show, Walter White added an egg to the mixture, which serves as an emulsifier in this process. Emulsifiers are agents that facilitate emulsification.",
+    "total_point": 20,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Given the information above, circle the shaking/mixing method below that will exhibit higher kinetic stability (i.e., greater resistance to change) with an emulsifier present. Justify your argument with a few sentences. (Hint: think about surface area and emulsifier) Fast Stirring / Slow Stirring",
+        "key_complete": "Fast Stirring. Faster stirring produces a more stable emulsion (i.e., more resistant to change) in the presence of an emulsifier. This is because stirring the mixture rapidly creates numerous small droplets. These small droplets increase the surface area of the mixture contacting the emulsifier. Therefore, the emulsification process will be promoted by increased interaction of the droplets with the emulsifier. Rubric: +0 points if only the correct choice is made with no reasoning. +0 points if the wrong answer is selected.",
+        "key_breakdown": [
+          [
+            {
+              "key": "choosing Fast Stirring with reasoning provided (awarded even if the reasoning is incorrect; 0 points if only the correct choice is made with no reasoning or if the wrong answer is selected)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating fast stirring increases surface area",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly connecting the surface area to the interaction with the emulsifier",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "The quality of an emulsion is characterized by a formula known as the Creaming Index (CI). The CI of an emulsion is given as: $CI = \\frac{B}{A} * 100\\%$ where $A$ represents the height of the emulsion, while $B$ represents the height of the creaming layer (i.e., the droplet that migrates to the top of the emulsion).",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "If we place mayonnaise in the refrigerator for 30 days and it separates into two layers, the top layer is measured to be 3 mm, and the bottom layer is 110 mm. What is the creaming index for this mixture?",
+            "key_complete": "$CI = \\frac{B}{A} * 100\\%$. We have a top layer = 3 mm and a bottom layer = 110 mm. The total height of the emulsion is $3 + 110 = 113$ mm. So, we have $B = 3\\,mm$ and $A = 113\\,mm$. $CI = \\frac{B}{A} * 100\\% = \\frac{3\\,mm}{113\\,mm} * 100\\% = 2.65\\%$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly calculating the total height ($A$) of the mixture",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "obtaining the correct creaming index (CI)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Does a high creaming index indicate a better mixture? Briefly explain your choice.",
+            "key_complete": "No, in fact, a high creaming index indicates an unstable mixture. Based on the definition of creaming index, if the ratio is higher, it either means that the numerator ($B$: the height of the creaming layer) is large, or the denominator ($A$: the height of the emulsion) is small. Both of which will indicate an unstable emulsion.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly stating that a high creaming index indicates an unstable mixture",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "attributing the increase in the ratio to either the increase in the numerator or the decrease in the denominator",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Let us go back to the discussion of emulsifiers. In the show, an egg acts as the emulsifier. In fact, it is the yolk in the egg that is playing this important role. Scientists have identified a substance in the yolk, lecithin, that is the key player here. Lecithin is a type of phospholipid, namely, it has both a hydrophilic head and a hydrophobic tail. Explain how lecithins can promote the emulsion of water and oil on a molecular level by drawing a picture below.",
+        "key_complete": "<img alt='drawing of the oil/water interface: a row of lecithin molecules aligned along the boundary, each drawn as a circular hydrophilic head sitting in the water layer below with a wavy hydrophobic tail extending up into the oil layer'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "the structure includes a hydrophilic head and a hydrophobic tail",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the hydrophilic heads are pointing toward the aqueous layer, and the hydrophobic tails are lying within the oil layer",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "an alignment of the same molecule is drawn, not just a single molecule",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Emulsions have important applications in cleaning as well. For example, dish detergent is a surfactant, which can be understood as an emulsifier in this context. Altering the pH of the mixture can break the emulsion. For example, adding vinegar to your dishwashing process can make your detergent useless. It is well known that the active ingredient in dish soap is $C_{17}H_{35}COO^-Na^+$. Household vinegar contains acetic acid, which has the molecular formula of $CH_3COOH$. Write a chemical formula with phase symbols to explain how vinegar deactivates the detergent.",
+        "key_complete": "$C_{17}H_{35}COO^-Na^+(aq) + CH_3COOH(aq) \\to C_{17}H_{35}COOH(aq) + CH_3COO^-(aq)$",
+        "key_breakdown": [
+          [
+            {
+              "key": "the correct chemical species were placed on both sides of the formula",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the phases were included and correct",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "In the final two parts of this question, we will extend the discussion of emulsions to common laboratory techniques used in chemistry to separate mixtures. One of the most useful methods in organic chemistry for separating desired products from a mixture of side products is chromatography. Thin-layer chromatography (TLC) is one example of that. A standard TLC is composed of a stationary phase (the polar silica \"thin-layer\") and a mobile phase (the solvent). The mixture will be spotted on the silica plate at the baseline, and the thin-layer plate will be placed in the solvent for chromatography. TLC separates products based on their affinity to each phase, which you can understand as the \"like-dissolves-like\" principle. Imagine you performed a TLC experiment using hexane (a non-polar solvent) as the solvent and observed two spots on the TLC plate: one near the top and the other near the baseline. Based on the condition given, circle the dot that represents the more polar product. Justify your answer. Lower Dot / Top Dot",
+        "key_complete": "Lower Dot. The lower dot will be the more polar product. Based on the \"like-dissolves-like\" principle, the product with a higher affinity for the mobile phase (solvent) will travel farther on the plate and leave a mark near the top of the thin layer. On the other hand, the product with a lower affinity for the stationary phase (polar silica plate) will interact more strongly with the thin layer and therefore remain near the baseline, where the samples are spotted. From this rationale, the one near the baseline will represent the more polar product. Rubric: +0 points if only the correct choice is made with no reasoning. +0 points if the wrong answer is selected.",
+        "key_breakdown": [
+          [
+            {
+              "key": "choosing the Lower Dot with reasoning provided (awarded even if the reasoning is incorrect; 0 points if only the correct choice is made with no reasoning or if the wrong answer is selected)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly answering that the location of the dot is linked to the \"like-dissolve-like\" principle or interaction with the stationary and mobile phases",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly connecting the explanation to the experimental result proposed",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "There is one value in the TLC that researchers are particularly interested in— $R_f$ value, which is calculated using the formula: $R_f = \\frac{\\text{Distance traveled by the compound}}{\\text{Distance traveled by the solvent front}}$",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Here is an example TLC plate. For this question, calculate the $R_f$ value for spot 1 on the diagram. <img alt='TLC plate diagram: the solvent front is 7.0 cm above the bottom of the plate and the baseline is 1.0 cm above the bottom; spot 1 in the left lane is 4.8 cm above the baseline, with another spot lower in the left lane and one on the baseline; the right lane has four spots: one near the solvent front, one in the middle, one lower, and one on the baseline'>",
+            "key_complete": "Evoking the formula given: $R_f = \\frac{\\text{Distance traveled by the compound}}{\\text{Distance traveled by the solvent front}}$. Notice that the distance traveled by the compound and that of the solvent front is with respect to the baseline of spotting, not the bottom line of the plate. By reading the diagram, the distance traveled by the compound (spot 1) is 4.8 cm, and the distance traveled by the solvent front is (7.0 - 1.0) cm = 6.0 cm. Therefore, the $R_f$ value for spot 1 will be: $R_f = \\frac{4.8\\,cm}{6.0\\,cm} = 0.8$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "the correct distance traveled by the compound is identified (4.8 cm)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the correct distance traveled by the solvent front is calculated (7.0 - 1.0 = 6.0 cm)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the correct $R_f$ value (0.8) is obtained by using the correct formula",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Consider the lane on the right on the TLC plate given. Imagine you load the sample into a flash chromatography system, which uses a solvent to \"flush\" the mixture of products through a large silica column. You can think of it as a fancier TLC. Circle the product (spot) that elutes first and explain. <img alt='TLC plate diagram: the solvent front is 7.0 cm above the bottom of the plate and the baseline is 1.0 cm above the bottom; spot 1 in the left lane is 4.8 cm above the baseline, with another spot lower in the left lane and one on the baseline; the right lane has four spots: one near the solvent front, one in the middle, one lower, and one on the baseline'>",
+            "key_complete": "<img alt='the same TLC plate with the top spot of the right lane (closest to the solvent front) circled'> Flash chromatography works under the same principle as TLC. The product that interacts least with the silica column will travel with the solvent and elute first. In this TLC plate, the circled spot has the lowest affinity for the stationary phase (silica thin layer), and in flask chromatography, this spot elutes first. Rubric: +0 points if only the correct choice is made with no reasoning. +0 points if the wrong answer is selected.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "circling the correct spot on the TLC plate (the top spot of the right lane) with reasoning provided (0 points if only the correct choice is made with no reasoning or if the wrong answer is selected)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct reasoning connecting the working principle of a TLC and a Flash chromatography",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "Again, in an episode of the popular television show Breaking Bad, the two main characters construct a galvanic cell using mercury (II) oxide and zinc to escape a predicament. Answer the following questions regarding this scenario.",
+    "total_point": 13,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In building their galvanic cell, they used potassium hydroxide as a salt bridge. Explain the function of a salt bridge in a galvanic cell, and explain whether potassium hydroxide is a good choice for it.",
+        "key_complete": "The purpose of a salt bridge is to balance the charges created when electrons move from one side of the cell to the other. Thus, a salt bridge must be composed of a strong electrolyte, and KOH is a good electrolyte due to its ion mobility. Therefore, it is a good choice.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct explanation of salt bridge (balancing the charges created when electrons move from one side of the cell to the other)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct application of salt bridge principles to KOH (strong electrolyte with ion mobility, so a good choice)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Given the following redox half reactions and their respective reduction potentials, determine the following information: $Zn^{2+} + 2e^- \\rightleftarrows Zn_{(s)}$, $E^\\circ = -0.7618\\,V$; $HgO_{(s)} + 2H^+ + 2e^- \\rightleftarrows Hg_{(l)} + H_2O_{(l)}$, $E^\\circ = 0.926\\,V$",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "The overall reaction occurring in the cell, with phase symbols.",
+            "key_complete": "$Zn_{(s)} + HgO_{(s)} + 2H^+_{(aq)} \\rightleftarrows Zn^{2+}_{(aq)} + Hg_{(l)} + H_2O_{(l)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct chemical formula in the reaction",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct corresponding phase symbols",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "The voltage of the cell under standard conditions.",
+            "key_complete": "$0.926\\,V - (-0.7618\\,V) = 1.6878\\,V$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct calculation setup and use of reduction potentials",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "calculating the correct answer (1.6878 V)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "The anode and cathode species.",
+            "key_complete": "HgO is the cathode, and Zn is the anode.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly identifying BOTH the cathode (HgO) and anode (Zn)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "Identify the species that undergoes oxidation, and the one that undergoes reduction.",
+            "key_complete": "HgO undergoes reduction, and Zn undergoes oxidation.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly stating BOTH corresponding species for oxidation (Zn) and reduction (HgO)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Suppose they construct this cell under standard conditions, and it does not produce sufficient voltage. Given the following additional redox half reactions, circle which of the following species would be a better choice of anode. Choice A: $Mn^{2+} + 2e^- \\rightleftarrows Mn_{(s)}$, $E^\\circ = -1.18\\,V$; Choice B: $Br_2 + 2e^- \\rightleftarrows 2Br^-$, $E^\\circ = 1.09\\,V$; Choice C: $Ag^+ + e^- \\rightleftarrows Ag_{(s)}$, $E^\\circ = 0.8\\,V$; Choice D: $Fe^{2+} + 2e^- \\rightleftarrows Fe_{(s)}$, $E^\\circ = -0.44\\,V$",
+        "key_complete": "Choice A",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct answer (Choice A)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "Suppose the galvanic cell was constructed under standard conditions using the original setup with a zinc anode of mass 1.50g. If a current of 0.40A is drawn from the battery for 15 minutes, how much zinc is left unreacted after the 15 minutes have elapsed?",
+        "key_complete": "First calculate the total charge passed. $Q = I \\times t = (0.40\\,A)(900\\,s) = 360\\,C$. Convert charge to moles of electrons. moles $e^- = 360 / 96485 = 3.73\\times10^{-3}\\,mol\\,e^-$. From the half-reaction $Zn \\to Zn^{2+} + 2e^-$: moles Zn reacted $= (3.73\\times10^{-3}) / 2 = 1.87\\times10^{-3}\\,mol$. Convert to mass. mass Zn reacted $= (1.87\\times10^{-3}\\,mol)(65.38\\,g/mol) \\approx 0.122\\,g$. Subtract from the initial mass. $1.50\\,g - 0.122\\,g = 1.378\\,g$ Zn remaining. 0.122g reacted, therefore 1.378g remaining",
+        "key_breakdown": [
+          [
+            {
+              "key": "calculating the total charge passed (360 C)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "converting charge to moles of electrons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the moles of Zn reacted",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct answer (1.378 g Zn remaining)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "A popular reaction in high school chemistry classrooms is also featured in an episode of The Big Bang Theory: \"Elephant's Toothpaste,\" in which Sheldon Cooper performs a classic prank on his rival, Barry Kripke. The reaction involves the catalyzed decomposition of $H_2O_2$ into water and a gas, resulting in foaming of the mixture and making Barry's office a complete mess while he was on a tour for the Caltech presidents.",
+    "total_point": 8,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Identify the gas produced in the decomposition reaction.",
+        "key_complete": "Oxygen gas, $O_2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying oxygen gas or writing the correct chemical formula ($O_2$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "What is the role of a catalyst, and by what means does it achieve this?",
+        "key_complete": "The role of a catalyst is to speed up the rate of a reaction by lowering the activation energy or by allowing an alternative, faster mechanism for the reaction to occur.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating catalysts speed up the rate of a reaction",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating catalysts speed up a reaction by lowering the activation energy OR by allowing an alternate, faster mechanism for the reaction to take place",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "On a single set of axes, draw two separate labelled reaction-energy diagrams, one representing the uncatalyzed reaction and one representing the catalyzed reaction. Clearly indicate which is which. The reaction is exothermic.",
+        "key_complete": "<img alt='reaction-energy diagram with potential energy on the y-axis and reaction coordinate (progress of reaction) on the x-axis; reactants start at a higher level and products end at a lower level (ΔE_rxn negative); the uncatalyzed curve (red) has a taller hump labeled ‡uncat with activation energy E_a,uncat, and the catalyzed curve (purple) has a lower hump labeled ‡cat with activation energy E_a,cat'> Note: Do not need to show all components of this diagram to receive full credit.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly labelled axes: potential energy/energy on the y-axis and reaction progress/reaction coordinate on the x-axis",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "qualitatively correct positions of reactants and products: products lower than reactants because delta H (or delta R reaction) is negative",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "clearly showing that the activation energy \"hump\" is lower for the catalyzed reaction",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Suppose 100g of $H_2O_2$ is decomposed by way of catalysis by iodide ions ($I^-$). If 10g of KI is added to the $H_2O_2$ as a catalyst, how much will be left over after the reaction proceeds to completion? Show all supporting work and/or explanations. (Given that one mol of $I^-$ reacts with 2 mols of $H_2O_2$ in part of the reaction mechanism)",
+        "key_complete": "The catalyst will be regenerated, therefore not consumed during the reaction. It only creates an alternative pathway with a lower activation energy for the reaction to proceed. Hence, 10g of KI will remain after the reaction proceeds to completion.",
+        "key_breakdown": [
+          [
+            {
+              "key": "the correct answer, which is 10g",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining that catalysts are not consumed by the time the reaction is over, which is why 10g are still left",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Dr. Owens assigns Dustin to synthesize a luminescent, cobalt-based coordination compound (\"Bluefire\") to detect interdimensional rifts. The synthesis must be done rapidly, in a portable shelter outside Hawkins Lab using only general-chemistry techniques: aqueous precipitation, redox manipulation, solubility control, and gas handling. The targeted complex is the hypothetical hexamminecobalt(III) ion: $[Co(NH_3)_6]^{3+}$. To make it, the team must: 1. Generate $NH_3(aq)$ from solid ammonium sulfite. 2. Oxidize $Co^{2+}$ to $Co^{3+}$ without decomposing $NH_3$. 3. Precipitate interfering ions from groundwater selectively. 4. Control ligand concentration and temperature to prevent formation of mixed ammine–aqua complexes. Everything below occurs inside a sealed bunker at 12 °C.",
+    "total_point": 20,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Let's first focus on the ammonia generation thermodynamics. Solid ammonium sulfite decomposes according to the following equation: $(NH_4)_2SO_3(s) \\to 2NH_3(g) + H_2O(g) + SO_2(g)$. At 12 °C (285 K), the total pressure in the sealed generator after decomposition is 0.920 atm. Assume all gases form only from this reaction and behave ideally.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Given that the mole ratio of gases is $NH_3 : H_2O : SO_2 = 2 : 1 : 1$, write the expression of Kp for this reaction.",
+            "key_complete": "$K_p = (P_{NH_3})^2 \\times P_{H_2O} \\times P_{SO_2}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct expression with exponents matching stoichiometric coefficients; solid omitted",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Determine the equilibrium partial pressures of all gases and compute Kp at 12°C.",
+            "key_complete": "Given: total pressure $P_{tot} = 0.920$ atm and gas mole ratio $NH_3 : H_2O : SO_2 = 2 : 1 : 1$. Total \"parts\" = 2 + 1 + 1 = 4. $P_{NH_3} = (2/4)\\times0.920\\,atm = 0.460\\,atm$; $P_{H_2O} = (1/4)\\times0.920\\,atm = 0.230\\,atm$; $P_{SO_2} = (1/4)\\times0.920\\,atm = 0.230\\,atm$. Then: $K_p = (0.460)^2\\times(0.230)\\times(0.230)$; $K_p \\approx 0.0112 \\approx 1.1\\times10^{-2}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct partial pressures",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct numerical Kp value",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Explain why colder temperatures help more $NH_3$ dissolve in water, and why this increases the formation of $[Co(NH_3)_6]^{3+}$ later. (Hint: Your answer should mention Henry's law and Le Châtelier's principle.)",
+            "key_complete": "Lowering the temperature increases the solubility of ammonia in water. By Henry's law, the amount of dissolved $NH_3$ increases when the gas dissolves more easily at lower temperature. Also, since dissolving $NH_3$ is exothermic, Le Châtelier's principle predicts that cooling shifts the equilibrium toward the dissolved form of $NH_3$. With more $NH_3(aq)$ available, the reaction that forms $[Co(NH_3)_6]^{3+}$ is pushed toward the product, improving complex formation.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct reference to Henry's law and increased $NH_3$ solubility at lower T",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct Le Châtelier explanation and connection to more $[Co(NH_3)_6]^{3+}$ formed",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "The following section addresses the selective removal of $Ca^{2+}$ and $Mg^{2+}$ from groundwater. The groundwater supply contains: $Ca^{2+}$ at $4.0\\times10^{-3}$ M; $Mg^{2+}$ at $2.5\\times10^{-3}$ M; $Co^{2+}$ at $1.0\\times10^{-3}$ M. Owens seeks to remove $Ca^{2+}$ and $Mg^{2+}$ without precipitating $Co(OH)_2(s)$. Ksp values: $Ca(OH)_2$: $K_{sp} = 5.5\\times10^{-6}$; $Mg(OH)_2$: $K_{sp} = 1.5\\times10^{-11}$; $Co(OH)_2$: $K_{sp} = 1.3\\times10^{-15}$",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Using supporting calculations, determine whether Owens could adjust the pH of the solution to precipitate $Mg^{2+}$ to less than 1% of its original concentration while keeping over 99% of $Co^{2+}$ in solution. If so, determine this pH value. If not, justify your answer.",
+            "key_complete": "Step 1: Condition to \"fully\" precipitate $Mg^{2+}$ (leaving ≤1% in solution). Initial $[Mg^{2+}]_0 = 2.5\\times10^{-3}$ M. Require $[Mg^{2+}]_{eq} \\le 0.01\\times[Mg^{2+}]_0 = 2.5\\times10^{-5}$ M. At equilibrium with solid $Mg(OH)_2$ present: $K_{sp}(Mg) = [Mg^{2+}]_{eq}[OH^-]^2$. So, $[OH^-]^2 = K_{sp}/[Mg^{2+}]_{eq} = (1.5\\times10^{-11})/(2.5\\times10^{-5}) = 6.0\\times10^{-7}$; $[OH^-] = \\sqrt{6.0\\times10^{-7}} \\approx 7.75\\times10^{-4}$ M; $pOH = -\\log_{10}(7.75\\times10^{-4}) \\approx 3.11$; $pH = 14.00 - 3.11 \\approx 10.89$. So to reduce $Mg^{2+}$ to ≤1% of its initial concentration, you need about pH ≈ 10.9. Step 2: Condition to keep >99% of $Co^{2+}$ in solution. Initial $[Co^{2+}]_0 = 1.0\\times10^{-3}$ M. \">99% in solution\" means $[Co^{2+}]_{eq} \\ge 0.99\\times10^{-3} = 9.9\\times10^{-4}$ M. If $Co(OH)_2(s)$ is present at equilibrium, then: $K_{sp}(Co) = [Co^{2+}]_{eq}[OH^-]^2$. To maintain $[Co^{2+}]_{eq} \\ge 9.9\\times10^{-4}$ M, we require: $[OH^-]^2 \\le K_{sp}/(9.9\\times10^{-4}) = (1.3\\times10^{-15})/(9.9\\times10^{-4}) \\approx 1.31\\times10^{-12}$; $[OH^-] \\le \\sqrt{1.31\\times10^{-12}} \\approx 1.15\\times10^{-6}$ M; $pOH \\ge -\\log_{10}(1.15\\times10^{-6}) \\approx 5.94$; $pH \\le 14 - 5.94 \\approx 8.06$. Conclusion: To precipitate $Mg^{2+}$ down to ≤1%, you need pH ≈ 10.9 (high $[OH^-]$). To keep >99% of $Co^{2+}$ in solution, you must stay at or below about pH ≈ 8.1 (very low $[OH^-]$). These two requirements are incompatible: there is no pH at which $Mg^{2+}$ is essentially fully precipitated while >99% of $Co^{2+}$ remains in solution if one relies only on simple hydroxide precipitation.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct setup of the \"percent remaining\" conditions",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct use of Ksp expressions and inequalities",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct calculation for $Mg^{2+}$ precipitation (pH ≈ 10.9)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct calculation for $Co^{2+}$ remaining in solution (pH ≤ 8.06)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct chemical conclusion (the two requirements are incompatible; no such pH exists)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 5
+          },
+          {
+            "part": "ii",
+            "stem": "Explain why $Ca^{2+}$ can start to precipitate before $Co^{2+}$ when $OH^-$ is added, even though $Ca(OH)_2$ is more soluble. (Hint: Your answer should mention how both Ksp and the initial metal concentration affect when precipitation begins.)",
+            "key_complete": "The hydroxide concentration needed to start precipitation depends on both Ksp and how much metal ion is present. Because $Ca^{2+}$ is at a higher concentration in the water, the ion product $[Ca^{2+}][OH^-]^2$ can reach its Ksp before $[Co^{2+}][OH^-]^2$ reaches the much smaller Ksp of $Co(OH)_2$. So $Ca^{2+}$ will begin to precipitate first, even though $Ca(OH)_2$ is more soluble.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "mentioning that precipitation depends on both Ksp and $[M^{2+}]$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "the correct conclusion that $Ca^{2+}$ precipitates before $Co^{2+}$ because $[Ca^{2+}]$ is higher",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "The team uses hydrogen peroxide (30% w/w, density 1.11 g/mL) as the oxidant: $2Co^{2+}(aq) + H_2O_2(aq) + 2NH_3(aq) \\to 2[Co(NH_3)_6]^{3+}(aq) + 2OH^-(aq)$ (NOTE: This is a fictitiously simplified stoichiometry to test reasoning.) Dustin adds: 1.00 L of groundwater after $Ca^{2+}/Mg^{2+}$ removal; Excess $NH_3(aq)$ at 12 °C, concentration 0.400M; Hydrogen peroxide: 8.00 mL of 30% solution.",
+        "total_point": 8,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Determine moles of $H_2O_2$ added.",
+            "key_complete": "Mass of solution $= (8.00\\,mL)(1.11\\,g/mL) = 8.88\\,g$. Mass of $H_2O_2 = 0.30\\times8.88\\,g = 2.664\\,g$. Molar mass of $H_2O_2 \\approx 34.0\\,g/mol$. $n(H_2O_2) = 2.664\\,g / 34.0\\,g\\cdot mol^{-1} \\approx 7.83\\times10^{-2}\\,mol$. Acceptable answer: $n(H_2O_2) \\approx 7.8\\times10^{-2}\\,mol$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "calculating the mass of $H_2O_2$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct numeric value ($\\approx 7.8\\times10^{-2}$ mol; allow small rounding differences)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Determine the limiting reagent in forming $[Co(NH_3)_6]^{3+}$.",
+            "key_complete": "Stoichiometry: $2Co^{2+} : 1H_2O_2 : 2NH_3 \\to 2$ complexes. From $Co^{2+}$ (2 $Co^{2+}$ per 1 $H_2O_2$): $n(Co^{2+}) = 1.0\\times10^{-3}\\,mol$. If $H_2O_2$ is in excess, this $Co^{2+}$ can all be consumed. From $H_2O_2$: $n(H_2O_2) \\approx 7.8\\times10^{-2}\\,mol$. This is enough to oxidize $2\\times7.8\\times10^{-2} \\approx 1.6\\times10^{-1}\\,mol\\,Co^{2+}$, which is far greater than the $1.0\\times10^{-3}\\,mol$ actually present. From $NH_3$ (using the simplified stoichiometry 2 $NH_3$ per 2 $Co^{2+}$, i.e. 1:1): To react $1.0\\times10^{-3}\\,mol\\,Co^{2+}$ you would need only $1.0\\times10^{-3}\\,mol\\,NH_3$, and you have 0.400 mol, so $NH_3$ is also in very large excess. Conclusion: $Co^{2+}$ is the limiting reagent.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "the correct comparison $Co^{2+}$ vs $H_2O_2$ (clearly identifying $H_2O_2$ as in large excess)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "recognizing that $NH_3$ is also in excess and explicit conclusion that $Co^{2+}$ is limiting",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Compute the maximum moles of product formed and the concentration of $[Co(NH_3)_6]^{3+}$ in solution.",
+            "key_complete": "From the balanced (simplified) reaction, $2Co^{2+} \\to 2[Co(NH_3)_6]^{3+}$, so moles of complex formed = moles of $Co^{2+}$ consumed. $n([Co(NH_3)_6]^{3+})_{max} = 1.0\\times10^{-3}\\,mol$. Solution volume ≈ 1.00 L, so $[[Co(NH_3)_6]^{3+}] \\approx (1.0\\times10^{-3}\\,mol)/(1.00\\,L) = 1.0\\times10^{-3}\\,M$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "calculating the correct moles ($1.0\\times10^{-3}$ mol)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "calculating the correct concentration ($1.0\\times10^{-3}$ M)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iv",
+            "stem": "Explain why performing the oxidation by $H_2O_2$ at low temperature helps maximize the formation of $[Co(NH_3)_6]^{3+}$. (Hint: Your answer should include considerations of the basicity of $NH_3$ and the stability of $H_2O_2$)",
+            "key_complete": "At lower temperatures, ammonia stays dissolved better and remains a stronger base, so there is more $NH_3$ available to bind $Co^{3+}$. This helps prevent water molecules from replacing $NH_3$ on the metal, reducing the formation of aqua complexes such as $[Co(H_2O)_6]^{3+}$. Low temperature also slows the decomposition of $H_2O_2$, so more oxidant is available to convert $Co^{2+}$ to $Co^{3+}$. Together, these effects increase the yield and stability of $[Co(NH_3)_6]^{3+}$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "mentioning all three required effects ($NH_3$ solubility/base strength ↑, fewer aquo complexes, $H_2O_2$ decomposition ↓)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "a clear explanation that these effects help form and maintain the hexaammine complex",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "During Homer's late-night shift at the Springfield Nuclear Power Plant, disaster inevitably strikes—not from a meltdown, but from his dinner. While chomping on his usual jelly donut, Homer accidentally drops the half-eaten pastry into the reactor coolant. The moment it sinks, strange reactions begin: pressure surges, an eerie green glow fills the room, and soon the entire town of Springfield starts to feel bizarre side effects. Alarmed, Professor Frink rushes to the scene, declaring that only a chemical analysis can reveal the truth about this mutated treat. You, the resident chemist, are called in to investigate. The jelly inside the donut is suspected to be made of one peculiar compound containing only carbon, hydrogen, nitrogen, and oxygen. To determine its identity, you analyze a sample of the radioactive jelly weighing 2.62 g. When the compound is completely combusted, it produces 7.04 g of carbon dioxide and 0.900 g of water. A separate analysis of a leftover crumb reveals that nitrogen accounts for 10.75% of the sample's mass.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Based on this information, your task is to determine the empirical formula of the radioactive jelly at the heart of Homer's glowing donut.",
+        "key_complete": "Step 1: Find moles and mass of C from $CO_2$. $n_{CO_2} = 7.04\\,g / 44.01\\,g/mol \\approx 0.160\\,mol$. Each $CO_2$ has 1 C: $n_C = 0.160\\,mol$. Mass of C: $m_C = 0.160\\times12.01 \\approx 1.92\\,g$. Step 2: Find moles and mass of H from $H_2O$. $n_{H_2O} = 0.900\\,g / 18.02\\,g/mol \\approx 0.0500\\,mol$. Each $H_2O$ has 2 H: $n_H = 2\\times0.0500 = 0.100\\,mol$. Mass of H: $m_H = 0.100\\times1.008 \\approx 0.101\\,g$. Step 3: Find mass and moles of N from % given. $m_N = 0.1075\\times2.62\\,g \\approx 0.282\\,g$; $/ 14.01\\,g/mol \\approx 0.0201\\,mol$. Step 4: Get mass and moles of O by difference. Total mass of C + H + N: $m_{C+H+N} \\approx 1.92 + 0.101 + 0.282 \\approx 2.30\\,g$. Mass of O: $m_O = 2.62 - 2.30 \\approx 0.316\\,g$. Moles of O: $n_O = 0.316\\,g / 16.00\\,g/mol \\approx 0.0198\\,mol$. Step 5: Mole ratio C : H : N : O. Use the moles we found: $n_C \\approx 0.160$, $n_H \\approx 0.100$, $n_N \\approx 0.0201$, $n_O \\approx 0.0198$. Divide all by the smallest (≈ 0.0198): $n_C/0.0198 \\approx 8.1 \\Rightarrow 8$; $n_H/0.0198 \\approx 5.1 \\Rightarrow 5$; $n_N/0.0198 \\approx 1.0 \\Rightarrow 1$; $n_O/0.0198 \\approx 1.0 \\Rightarrow 1$. So the empirical formula is: $C_8H_5NO$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly finding the moles (or masses) of C, H, N, and O, using the proper steps from $CO_2$, $H_2O$, %N, and mass difference",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct mole-to-mole ratio setup and dividing by the smallest value properly to get whole number ratios close to 8 : 5 : 1 : 1",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the correct empirical formula $C_8H_5NO$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Homer tries to contain the nitrogen gas ($N_2$) released from the reaction between the unusual donut and the chemical reactor by storing it in a pressurized tank. However, he doesn't realize that the tank is connected to another vault filled with oxygen gas ($O_2$). The nitrogen tank has a volume of 2.0 liters and contains gas at a pressure of 3.0 atm, while the oxygen vault has a volume of 3.0 liters and a pressure of 5.0 atm. Both containers have the same and stable temperature. When the valve between them is opened, the gases react to form a nitrogen oxide compound of unknown composition, $N_xO_y$. After the reaction is complete, the resulting gas exerts a total pressure of 1.2 atm in the combined 5.0-liter system. Determine the chemical formula of the nitrogen oxide compound of unknown composition which is produced (i.e., the values of x and y in the chemical formula, $N_xO_y$).",
+        "key_complete": "Step 1: Find the initial mole ratio of $N_2$ and $O_2$: At constant T, $n \\propto PV$. $n_{N_2} \\propto PV = 3.0\\times2.0 = 6.0$; $n_{O_2} \\propto PV = 5.0\\times3.0 = 15.0$. So: $n_{O_2}/n_{N_2} = 15/6 = 2.5$. Thus initially: $n_{O_2} = 2.5\\,n_{N_2}$. Step 2: Use final gas moles to learn about N. Final gas: $P_{final}V_{total} \\propto n_{final} = 1.2\\times5.0 = 6.0$. $n_{final} = n_{N_2,initial}$. That means: All nitrogen ends up in the product. The number of moles of gas after reaction = moles of $N_2$ we started with. So each molecule of product must contain 2 nitrogen atoms, like $N_2$ does. So product must be of the form: $N_2O_x$. Step 3: Use oxygen balance to find x. Initial $O_2$ moles: $n_{O_2} = 2.5\\,n_{N_2}$. Moles of O atoms initially: $n_{O\\,atoms} = 2\\cdot n_{O_2} = 2\\cdot2.5\\,n_{N_2} = 5\\,n_{N_2}$. Final product: formula $N_2O_x$. Moles of product: $n_{prod} = n_{final} = n_{N_2,initial}$. O atoms in product: $n_{O\\,atoms,final} = x\\cdot n_{prod} = x\\cdot n_{N_2}$. Conservation of oxygen: $x\\cdot n_{N_2} = 5\\cdot n_{N_2} \\Rightarrow x = 5$. So the compound is: $N_2O_5$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using $n \\propto PV$ or $PV = nRT$ to relate the initial amounts of $N_2$ and $O_2$ (e.g., gets $O_2:N_2$ = 2.5:1 or equivalent)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly using final pressure/volume to see that final moles equal initial $N_2$ moles",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "concluding the product has 2 N atoms ($N_2O_x$), then using O-atom conservation to find x = 5",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating the correct nitrogen oxide formula $N_2O_5$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "After the nitrogen oxide reaction in the connected tanks, Springfield starts experiencing strange weather patterns — acid rain begins to fall across town. Lisa, ever the scientist, collects samples of rainwater from four different locations: the Power Plant (X), Moe's Tavern (Y), Springfield Elementary (Z), and the Kwik-E-Mart (W). To determine how acidic the rainfall is in each area, she tests all four samples using several acid–base indicators: phenol red, methyl red, bromothymol blue, and azolitmin. The observed colors for each sample combination are shown in the table below: | Solution | Phenol Red (pH 6.8–8.4) Yellow-Red | Methyl Red (pH 4.2–6.3) Red-Yellow | Bromothymol Blue (pH 6.0–7.6) Yellow-Blue | Azolitmin (pH 5.0–8.0) Red-Blue | X + Y | Orange | Yellow | Green | Purple | X + Z | Yellow | Orange | Yellow | Purple | W + Y | Red | Yellow | Blue | Blue | W + Z | Yellow/Orange | Orange | Yellow–Green–Blue | Purple/Blue | Based on the indicator results, rank the four samples (X, Y, Z, and W) in order of increasing acidity (from lowest pH to highest pH) to help Lisa determine which part of Springfield suffered the most from the acid rain, given that each solution has the same concentration.",
+        "key_complete": "X > W (> / =) Z > Y",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct ranking: X > W (> / =) Z > Y",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "After Springfield's acid rain crisis, Lisa and Professor Frink notice that the nitrogen oxides ($NO_x$) released from the radioactive donut are still reacting in the atmosphere above the town. The reaction follows the equilibrium. $NO(g) + O_3(g) \\rightleftharpoons NO_2(g) + O_2(g)$, $\\Delta H = -18.7\\,kJ$. Lisa decides to study how different changes affect the balance between gases to predict Springfield's air quality. Complete the table with the prediction of the equilibrium after being interrupted by different factors. Table columns: No. | Disturbance of equilibrium | Direction of the reaction | NO (Increase/Decrease) | O3 (Increase/Decrease) | NO2 (Increase/Decrease) | O2 (Increase/Decrease). Rows: 1. Add NO(g); 2. Get rid of O3 from the system; 3. Increase Temperature; 4. Decrease the system volume; 5. Add NO2(g); 6. Get rid of O2 in the system; 7. Add Catalyst; 8. Add He(g); 9. Decrease Temperature; 10. Increase systemic volume",
+        "key_complete": "Direction of the reaction; NO; O3; NO2; O2 for each row: 1. Add NO(g): To the right; Increase; Decrease; Increase; Increase. 2. Get rid of O3 from the system: To the left; Increase; Decrease; Decrease; Decrease. 3. Increase Temperature: To the left; Increase; Increase; Decrease; Decrease. 4. Decrease the system volume: No difference; No difference; No difference; No difference; No difference. 5. Add NO2(g): To the left; Increase; Increase; Increase; Decrease. 6. Get rid of O2 in the system: To the right; Decrease; Decrease; Increase; Decrease. 7. Add Catalyst: No difference; No difference; No difference; No difference; No difference. 8. Add He(g): No difference; No difference; No difference; No difference; No difference. 9. Decrease Temperature: To the right; Decrease; Decrease; Increase; Increase. 10. Increase systemic volume: No difference; No difference; No difference; No difference; No difference.",
+        "key_breakdown": [
+          [
+            {
+              "key": "fully correct 1st row (Add NO(g): To the right; NO Increase; O3 Decrease; NO2 Increase; O2 Increase)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 2nd row (Get rid of O3: To the left; NO Increase; O3 Decrease; NO2 Decrease; O2 Decrease)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 3rd row (Increase Temperature: To the left; NO Increase; O3 Increase; NO2 Decrease; O2 Decrease)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 4th row (Decrease the system volume: No difference in all columns)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 5th row (Add NO2(g): To the left; NO Increase; O3 Increase; NO2 Increase; O2 Decrease)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 6th row (Get rid of O2: To the right; NO Decrease; O3 Decrease; NO2 Increase; O2 Decrease)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 7th row (Add Catalyst: No difference in all columns)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 8th row (Add He(g): No difference in all columns)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 9th row (Decrease Temperature: To the right; NO Decrease; O3 Decrease; NO2 Increase; O2 Increase)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "fully correct 10th row (Increase systemic volume: No difference in all columns)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 10
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "In forensic investigations portrayed in television shows such as CSI, the compound luminol ($C_8H_7N_3O_2$) is used to detect trace amounts of blood. In basic solution and in the presence of an oxidant such as hydrogen peroxide, luminol undergoes a sequence of reactions that produce an electronically excited species. As this species relaxes to its ground state, it emits blue light ($\\lambda \\approx 425$ nm). Below is the organic skeletal structure of luminol: <img alt='skeletal structure of luminol: a benzene ring fused to a six-membered ring containing two C=O groups and an NH–NH unit (phthalhydrazide core), with an NH2 group on the benzene ring adjacent to one carbonyl'>",
+    "total_point": 21,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Luminol contains two acidic protons that can be removed under basic conditions.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Explain why luminol must be deprotonated twice to become reactive in the chemiluminescent pathway.",
+            "key_complete": "Luminol must be doubly deprotonated to form the luminol dianion, which is the reactive species in the chemiluminescent mechanism. Mono-deprotonation does not sufficiently activate the molecule toward oxidation or formation of the cyclic peroxide intermediate.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identification of dianion (the reactive species)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that mono-deprotonation is insufficient",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Explain how deprotonation affects the electronic structure of luminol and facilitates oxidation by $H_2O_2$.",
+            "key_complete": "Deprotonation increases electron density and delocalization across the conjugated π system, lowering the oxidation potential and enabling reaction with hydrogen peroxide to form an excited intermediate.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying that increased electron density/conjugation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "linking the concept to oxidation feasibility",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "As noted in the introduction above, the luminol reaction emits light at 425 nm.",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calculate the energy of a single photon emitted and include units.",
+            "key_complete": "$E = \\frac{hc}{\\lambda} = \\frac{(6.63\\times10^{-34})(3.00\\times10^{8})}{4.25\\times10^{-7}} \\approx 4.68\\times10^{-19}\\,J$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct use of $E = \\frac{hc}{\\lambda}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct substitution of values",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer with units",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Calculate the energy released as light when 2.00 mol of photons are emitted and include units.",
+            "key_complete": "$E_{mol} = (4.68\\times10^{-19})(2\\times6.02\\times10^{23}) \\approx 5.63\\times10^{5}\\,\\frac{J}{mol}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution of values (still awarded if they forget to time 2)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer with units",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "If the total enthalpy change of the reaction is $-320\\,kJ\\cdot mol^{-1}$, calculate the maximum theoretical chemiluminescence efficiency. Report the final answer in percentage with 2 significant figures.",
+            "key_complete": "$\\%\\text{Maximum Theoretical Efficiency} = \\frac{2.82\\times10^{5}}{3.20\\times10^{5}}\\times100\\% \\approx 88\\%$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution of values",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer with the correct number of significant figures (88%)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Blood enhances luminol chemiluminescence due to iron-containing hemoglobin.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Identify the oxidation states of iron involved.",
+            "key_complete": "Iron cycles between $Fe^{2+}$ and $Fe^{3+}$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying $Fe^{2+}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "identifying $Fe^{3+}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Explain how hemoglobin accelerates the reaction without altering thermodynamics.",
+            "key_complete": "Hemoglobin provides an alternative reaction pathway with lower activation energy but does not change ΔH or ΔG of the overall reaction.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "lower activation energy",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "unchanged thermodynamics (ΔH or ΔG) of the overall reaction",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Explain why the luminol glow is intense but short-lived.",
+        "key_complete": "The reaction has a high initial rate due to high reactant concentrations, producing many excited molecules simultaneously. Rapid depletion of hydrogen peroxide or luminol causes the emission to fade quickly.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating a high initial rate due to high reactant concentrations",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "producing many excited molecules simultaneously",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "rapid depletion of hydrogen peroxide",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Although luminol is a powerful tool for identifying bloodstains at crime scenes and has wide application in forensic science, it can yield false positives. For instance, bleach (NaOCl) can also cause luminol to glow.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Identify the redox role of hypochlorite.",
+            "key_complete": "Hypochlorite acts as a strong oxidizing agent (itself being reduced).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying hypochlorite as a strong oxidizing agent or itself being reduced",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Write the balanced net ionic equation between hypochlorite and luminol. (Hint: You do not have to write the chemical formula of luminol.)",
+            "key_complete": "$OCl^- + luminol^{2-} \\to oxidized\\ luminol + Cl^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct species",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "charge balance",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  }
+]

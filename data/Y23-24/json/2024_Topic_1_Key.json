@@ -1,0 +1,1391 @@
+[
+  {
+    "part": "1",
+    "stem": "The idea of the atom, an “indivisible” particle that is the building block of all matter was first proposed by the Greek philosopher Democritus in 430 B.C.E. Since then, scientists have been further examining the atom and its properties, and performing experiments to better understand what really constitutes matter.",
+    "total_point": 12,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In the late 19th century, physicist J.J. Thomson performed experiments with cathode ray tubes where a beam of particles streamed from a negatively-charged cathode to a positively-charged cathode. These rays were passed through electric plates and magnets, where it was discovered that this beam of particles consisted of negatively-charged electrons. Given below is a diagram for how a positive charge would move through an electric field created by two electric plates. <img alt='diagram of two horizontal electric plates, positive plate on top and negative plate on the bottom, with a horizontal arrow entering between them and curving downward toward the negative plate'> What must Thomson and his colleagues have observed for how an electron would move through these plates?",
+        "key_complete": "The electron would be accelerated towards the positive plate. The electron would move up. The trajectory would curve upward.",
+        "key_breakdown": [
+          [
+            {
+              "key": "any of these explanations: the electron would be accelerated towards the positive plate / the electron would move up / the trajectory would curve upward",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "From the discovery of the electron, Thomson was also able to establish that atoms contain a positive charge as well. How was Thomson able to figure this out?",
+        "key_complete": "The atom is known to have an overall neutral charge. Therefore, if there are negative charges present, there must also be positive charges present to bring the overall charge back to neutral.",
+        "key_breakdown": [
+          [
+            {
+              "key": "connecting the presence of negative charges to the need for there to be positive charges to maintain neutrality",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Consider the following:",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "An electron and a proton with charges of -1 and +1 respectively are passed through the same electric field at different times as shown above. Which of the following would be true? Circle your answer. a. The electron and proton would be deflected with the same acceleration. b. The electron would be deflected with a greater acceleration than the proton. c. The proton would be deflected with a greater acceleration than the electron.",
+            "key_complete": "b. The electron would be deflected with a greater acceleration than the proton.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "b. The electron would be deflected with a greater acceleration than the proton",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Provide an explanation for your choice.",
+            "key_complete": "The same amount of force acts on the electron and proton as they are passing through the same electric field. Force is equal to mass times acceleration. Since the electron has a smaller mass than the electron, for the same force, the electron will have a greater acceleration compared to the proton.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that the proton and electron experience the same amount of force",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "using F = ma to say that smaller mass implies greater acceleration",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "In the early 20th century, Robert Millikan performed an experiment where he sprayed charged oil drops through electrical plates and adjusted the electric field until the force from the plates and the force from gravity balanced to suspend the oil drops in air. This allowed him to determine the charge of an electron to be $-1.602\\times10^{-19}\\,C$, which is the fundamental unit of charge (i.e. the smallest unit of charge possible). If a similar experiment was performed using an electric field of $2.74\\times10^{3}\\,N/C$ for an oil drop containing 4 fundamental units of charge, solve for the mass in kg of the oil drop used in the experiment.",
+        "key_complete": "Force of gravity = Force of electric field: $ma = qE$; $m\\times9.81\\,m/s^2 = 4(1.602\\times10^{-19}\\,C)\\times(2.74\\times10^{3}\\,N/C)$; $m\\times9.81\\,m/s^2 = 1.76\\times10^{-15}\\,N$; $m = 1.79\\times10^{-16}\\,kg$",
+        "key_breakdown": [
+          [
+            {
+              "key": "equating the force of gravity to the force of the electric field",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "In the original experiment, the electric field was created with a positive electric plate on top and a negative electric plate underneath. If the two plates were switched, which, if any, of the oil droplets would be suspended? Why or why not?",
+        "key_complete": "Yes, the positively charged oil droplets would be suspended rather than the negatively charged ones as the force from the electric field would act in an upwards direction while the force from gravity would act in a downwards direction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that the positive charges will be suspended because the direction of the electric field switches",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "f",
+        "stem": "Circle the following response that makes each statement true based on Part D:",
+        "total_point": 1,
+        "children": [
+          {
+            "part": "i",
+            "stem": "An oil droplet with twice the charge and half the mass as the one used in Part D would need a(n) _______ electric field to be suspended compared to the electric field in Part D. A) Stronger B) Weaker C) Equal D) More information is needed",
+            "key_complete": "B) Weaker",
+            "key_breakdown": [
+              [
+                {
+                  "key": "B) Weaker",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "ii",
+            "stem": "If the charge-to-mass ratio of the oil drop in Part D is tripled, the electric field must be made ______ to balance the oil drop between the plates. A) Stronger B) Weaker C) Equal D) More information is needed",
+            "key_complete": "B) Weaker",
+            "key_breakdown": [
+              [
+                {
+                  "key": "B) Weaker",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "g",
+        "stem": "Following Thomson's and Millikan's experiments, it was deduced that the atom was made up of diffuse, positive material with negatively charged electrons embedded, a depiction known as the Plum Pudding Model. In order to test this theory, a man of the name Ernest Rutherford devised an experiment where he would shoot positively charged alpha particles at a high velocity at a sheet of gold foil and observe how the particles were deflected. Given below are two images of the results Rutherford expected from the experiment and what actually occurred. <img alt='two circles representing atoms: image A shows positive charges spread diffusely throughout the atom with alpha particle arrows passing through with only slight wiggles; image B shows the positive charge concentrated in a small central nucleus, with most arrows passing straight through and a few sharply deflected or bounced back'>",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Which image represents Rutherford's expected deflection results?",
+            "key_complete": "A",
+            "key_breakdown": [
+              [
+                {
+                  "key": "A",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Which image represents the actual results Rutherford observed?",
+            "key_complete": "B",
+            "key_breakdown": [
+              [
+                {
+                  "key": "B",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Provide an explanation for what was wrong with the Plum Pudding Model that accounted for Rutherford's actual observations.",
+            "key_complete": "The Plum Pudding Model didn't account that the atom is mostly made up of empty space, where all the positive charge is located in the nucleus in the center of the atom.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "something along the lines of “mostly empty space” and “concentrated positive charge”",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "When it comes to the electron, there was one question that plagued scientists of the 19th and 20th centuries: is it a particle or is it a wave? Spoiler alert: it's both! Electrons have wave-particle duality, so it exhibits properties of both. Investigate the findings of the following experiments and explore the story of the electron!",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In 1905, Albert Einstein proposed that light exists in tiny packets known as photons. When a photon strikes the surface of a metal, it can knock electrons off only if it has the minimum amount of energy required to do so.",
+        "total_point": 3.5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "A photon with a wavelength of 150 nm strikes a titanium surface. It takes 4.33 eV of energy to eject an electron from titanium. What is the speed of the electron that is ejected?",
+            "key_complete": "$KE = \\frac{hc}{\\lambda} - \\phi = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{150\\,nm\\times\\frac{1\\,m}{1\\times10^{9}\\,nm}} - \\left(4.33\\,eV\\times\\frac{1.602\\times10^{-19}\\,J}{1\\,eV}\\right) = 6.31\\times10^{-19}\\,J$; $KE = \\frac{1}{2}m_ev^2$; $6.31\\times10^{-19}\\,J = \\frac{1}{2}(9.11\\times10^{-31}\\,kg)v^2$; $v = 1.18\\times10^{6}\\,m/s$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "solving for KE using the difference between the photon energy and the work function",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating KE and speed with the right equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct speed in m/s",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Does this experiment support the wave nature of the electron, the particle nature, or both? Circle your answer. (Wave / Particle / Both)",
+            "key_complete": "Particle",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Particle",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "In 1802, Thomas Young conducted the double-slit experiment by passing light through a double slit. On the other side of the slits was a detector where he observed his results. A schematic of his set-up is provided below. He expected to see two bright spots directly across from the center of each slit, however he ended up with a pattern of constructive and destructive interference. <img alt='schematic of the double-slit experiment: light arrows from the left hit a metal sheet with two narrow slits separated by distance d; a screen is placed a distance L to the right'>",
+        "total_point": 3.5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "If the distance between the slits ($d$) must be between $\\frac{1}{10}\\lambda$ and $10\\lambda$ in order to see the desired pattern, what is the minimum and maximum slit distance necessary when using light with a frequency of $6.60\\times10^{15}$ Hz? Label each of your answers as the minimum or maximum and report them in nanometers.",
+            "key_complete": "$6.60\\times10^{15}\\,Hz = \\frac{c}{\\lambda}$; $\\lambda = \\frac{2.998\\times10^{8}\\,m/s}{6.60\\times10^{15}\\,Hz} = 4.54\\times10^{-8}\\,m = 45.4\\,nm$; $d_{min} = \\frac{1}{10}\\lambda = 4.54\\,nm$; $d_{max} = 10\\lambda = 454\\,nm$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly solving for $\\lambda$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly reporting $\\frac{1}{10}\\lambda$ as the minimum ($d_{min}$ = 4.54 nm)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly reporting $10\\lambda$ as the maximum ($d_{max}$ = 454 nm)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Does this experiment support the wave nature of the electron, the particle nature, or both? Circle your answer. (Wave / Particle / Both)",
+            "key_complete": "Wave",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Wave",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "In 1923, Arthur Compton conducted the Compton scattering experiments right here at WashU! Compton Hall is named in honor of him. He shot x-rays at electrons and observed how the electron scattered and a photon of lesser energy also scattered.",
+        "total_point": 4.5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "An x-ray with a wavelength of 8 nm is shot at an electron. The electron is scattered with a speed of $4.6\\times10^{6}$ m/s. What is the frequency of the photon that is also scattered (in Hz)?",
+            "key_complete": "$E_{x-ray} = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{8\\,nm\\times\\frac{1\\,m}{1\\times10^{9}\\,nm}} = 2.483\\times10^{-17}\\,J$; $KE_{electron} = \\frac{1}{2}m_ev^2 = \\frac{1}{2}(9.11\\times10^{-31}\\,kg)(4.6\\times10^{6}\\,\\frac{m}{s})^2 = 9.638\\times10^{-18}\\,J$; $E_{photon} = E_{x-ray} - KE_{electron} = (2.483\\times10^{-17}\\,J) - (9.638\\times10^{-18}\\,J) = 1.519\\times10^{-17}\\,J$; $\\nu_{photon} = \\frac{E_{photon}}{h} = \\frac{1.519\\times10^{-17}\\,J}{6.626\\times10^{-34}\\,Js} = 2.293\\times10^{16}\\,Hz$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution to solve for $E_{x-ray}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct substitution to solve for $KE_{electron}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct substitution to solve for $E_{photon}$ by taking the difference of the previous two energies",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer of the frequency of the photon",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "ii",
+            "stem": "Does this experiment support the wave nature of the electron, the particle nature, or both? Circle your answer. (Wave / Particle / Both)",
+            "key_complete": "Particle",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Particle",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "In 1924, Louis de Broglie proposed the following relationship between the wavelength of a particle and the momentum of that particle: $\\lambda = \\frac{h}{p}$",
+        "total_point": 3.5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calculate the wavelength of a proton (in femtometers, fm) moving at 75% the speed of light.",
+            "key_complete": "$v_{proton} = (0.75)\\times(2.998\\times10^{8}\\,\\frac{m}{s}) = 2.2485\\times10^{8}\\,\\frac{m}{s}$; $m_{proton} = 1.67\\times10^{-27}\\,kg$; $\\lambda = \\frac{h}{p} = \\frac{h}{mv} = \\frac{6.626\\times10^{-34}\\,Js}{(1.67\\times10^{-27}\\,kg)(2.2485\\times10^{8}\\,\\frac{m}{s})} = 1.765\\times10^{-15}\\,m$; $1.765\\times10^{-15}\\,m\\times\\frac{1\\times10^{15}\\,fm}{1\\,m} = 1.765\\,fm$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution to find the speed of the proton",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer in either meters or femtometers",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Does this relationship support the wave nature of the electron, the particle nature, or both? Circle your answer. (Wave / Particle / Both)",
+            "key_complete": "Both",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Both",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "iii",
+            "stem": "Why don't we observe cars behaving as waves when they speed down the highway at 100 miles an hour? Justify your answer in 1-2 sentences.",
+            "key_complete": "According to de Broglie's equation, anything with mass also has wavelength. However, the mass of a car is so large that the wavelength is very small, making it unobservable.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "relating the large mass to an unobservable wavelength",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "The periodic table is an iconic staple of any chemistry classroom. According to chemistry lore, its structure came to Dmitri Mendeleev in a dream, which he quickly wrote down when he woke up. He observed the properties of the elements known at the time and changed the order of them accordingly, becoming the first to organize them not just in atomic mass order. Mendeleev was unaware of it then, but he actually put everything in order of atomic number! He left blank spaces in his table and predicted the properties of elements yet to be discovered. Gallium, germanium, and scandium were later discovered and had the exact same properties that Mendeleev predicted they would. Thanks Dmitri!",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Use the periodic table to write out the electronic configuration for the following species. Do not use any noble gas abbreviations.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Ge",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^2$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^2$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "$Cu^{2+}$",
+            "key_complete": "$1s^22s^22p^63s^23p^63d^9$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$1s^22s^22p^63s^23p^63d^9$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Sm",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^24f^6$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^24f^6$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "$Rb^+$",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^6$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^6$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Using your electron configurations from part (a), determine whether each species is paramagnetic (at least one electron unpaired) or diamagnetic (all electrons paired up). Circle your answer.",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Ge: paramagnetic / diamagnetic",
+            "key_complete": "paramagnetic",
+            "key_breakdown": [
+              [
+                {
+                  "key": "paramagnetic",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "ii",
+            "stem": "$Cu^{2+}$: paramagnetic / diamagnetic",
+            "key_complete": "paramagnetic",
+            "key_breakdown": [
+              [
+                {
+                  "key": "paramagnetic",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "iii",
+            "stem": "Sm: paramagnetic / diamagnetic",
+            "key_complete": "paramagnetic",
+            "key_breakdown": [
+              [
+                {
+                  "key": "paramagnetic",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "iv",
+            "stem": "$Rb^+$: paramagnetic / diamagnetic",
+            "key_complete": "diamagnetic",
+            "key_breakdown": [
+              [
+                {
+                  "key": "diamagnetic",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Rank the following species using the periodic table trends listed below:",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Atomic Radius: In, K, Cr, Sn",
+            "key_complete": "In > Sn > K > Cr",
+            "key_breakdown": [
+              [
+                {
+                  "key": "In > Sn > K > Cr",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Electronegativity: S, As, Cd, Si",
+            "key_complete": "S > As > Si > Cd",
+            "key_breakdown": [
+              [
+                {
+                  "key": "S > As > Si > Cd",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "First Ionization Energy: Sr, Rb, Ca, Zr",
+            "key_complete": "Zr > Ca > Sr > Rb",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Zr > Ca > Sr > Rb",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Circle the correct class of elements that best matches with the properties described below:",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "I easily lose my electrons and a subclass of me typically form vibrantly colored complexes. I am a: (Metal / Metalloid / Nonmetal)",
+            "key_complete": "Metal",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Metal",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "The majority of me are gaseous at room temperature and a subclass of me link up with hydrogen to form very dangerous acids. I am a: (Metal / Metalloid / Nonmetal)",
+            "key_complete": "Nonmetal",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Nonmetal",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          },
+          {
+            "part": "iii",
+            "stem": "I am easily shattered and one of me is used in almost all of your electronic devices. I am a: (Metal / Metalloid / Nonmetal)",
+            "key_complete": "Metalloid",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Metalloid",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 0.5
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "Use the following hints and the periodic table trends you are familiar with to identify the species being described by parts (i) through (v). No work is required for this question, but you can use the space to write notes for yourself. i. There is no simple way for me to tell you how many valence electrons I have. ii. My atomic radius is larger than Xenon, but smaller than Rubidium. iii. Palladium has a larger first ionization energy than me. iv. I have the same number of protons as I do electrons. v. When I form a cation with a 2+ charge, I have 5 electrons in my outermost d-orbital. What species am I? Write my chemical symbol and indicate any charges.",
+        "key_complete": "i. Must be a transition metal, lanthanoid, or actinoid. ii. Somewhere in row 5. iii. Somewhere from strontium to rhodium. iv. Neutral atom, not an ion. v. Technetium (transition metals lose their s-electrons first). Answer: Tc (Technetium)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct final answer Tc (Technetium), no partial credit",
+              "point": 4
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "f",
+        "stem": "Use the following hints and the periodic table trends you are familiar with to identify the species being described by parts (i) through (v). No work is required for this question, but you can use the space to write notes for yourself. i. I am a brittle semiconductor. ii. I have the same number of valence electrons as oxygen. iii. Sulfur has a higher electron affinity than me. iv. I am a charged species. v. In my abbreviated electron configuration, the noble gas used is [Kr]. What species am I? Write my chemical symbol and indicate any charges.",
+        "key_complete": "i. Metalloid. ii. Group 6, will form a 2- anion. iii. Selenium, tellurium, or polonium. iv. Will be a 2- anion. v. Tellurium. Answer: $Te^{2-}$ (Tellurium 2- Anion)",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct final answer $Te^{2-}$ (Tellurium 2- anion), no partial credit",
+              "point": 4
+            }
+          ]
+        ],
+        "total_point": 4
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Thermodynamics is a branch of physics that deals with heat, work, and temperature, and it has a wide application in various fields of science and engineering. The first book on thermodynamics was written during the time of the industrial revolution. One of the most important technologies developed during the industrial revolution is the steam engine. The word “thermodynamics” is originally a word that was used to describe “thermo-dynamic engines,” which are the devices that convert heat into motion (i.e. work).",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Suppose that there is a steam engine that converts 1 kg of water at 100 ℃ into steam at 100 ℃. Calculate the enthalpy change during this process. Note: $\\Delta H_{vap,water} = 40.79\\,J/g$.",
+        "key_complete": "$\\Delta H = \\Delta H_{vap}(water)\\times1000\\,g = 40.79\\,J/g\\times1000\\,g = 40790\\,J = 40.79\\,kJ$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct final answer in either J or kJ",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "In 1824, a French Physicist Sadi Carnot proposed an ideal thermodynamic cycle that provides an upper limit for the efficiency of any thermodynamics engine that converts heat into work. Consider a heat engine like following: Heat $Q_H$ is transferred from a hot reservoir with a temperature of $T_H$ to the engine in the middle. Then, the engine converts some of the heat into work $W$. The rest of the heat, $Q_C$, is transferred to the cold reservoir whose temperature is $T_C$. Calculate the heat and work done in each step. Note: $Q_H$, $Q_C$, $W$ are all greater than zero. <img alt='heat engine schematic: hot reservoir T_H on the left transfers heat Q_H by an arrow to a circular engine in the middle, which outputs work W downward and transfers heat Q_C by an arrow to the cold reservoir T_C on the right'>",
+        "total_point": 8,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Step 1: a reversible isothermal expansion. In the engine, there is 1 mole of monatomic ideal gas that has an initial temperauture of $T_H$, initial volume of $V_1$, the end volume is $V_2$. Calculate the work and heat exchange in this process in terms of the variables given and R.",
+            "key_complete": "$w = -nRT\\ln(\\frac{V_2}{V_1}) = -RT_H\\ln(\\frac{V_2}{V_1})$ (Note: < 0 → word done by the engine on surroundings); $q = Q_H = -w = RT_H\\ln(\\frac{V_2}{V_1})$ (Note: > 0 → heat transferred from the hot reservoir to the engine)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct work $w = -RT_H\\ln(\\frac{V_2}{V_1})$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct heat $q = Q_H = RT_H\\ln(\\frac{V_2}{V_1})$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Step 2: a reversible adiabatic expansion. The initial temperature is $T_H$, the final temperature is $T_C$, and the final volume is $V_3$. Calculate the work and heat exchange in this process in terms of the variables given and R.",
+            "key_complete": "$w = C_V\\ln(\\frac{T_C}{T_H}) = \\frac{3}{2}R\\ln(\\frac{T_C}{T_H}) = -R\\ln(\\frac{V_3}{V_2}) = R\\ln(\\frac{V_2}{V_3})$ (Note: < 0 → work done by the engine on surroundings); $q = 0\\,J$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct work $w = \\frac{3}{2}R\\ln(\\frac{T_C}{T_H}) = R\\ln(\\frac{V_2}{V_3})$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "$q = 0\\,J$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Step 3: a reversible isothermal compression. The initial volume is $V_3$ and the final volume is $V_4$. Calculate the work and heat exchange in this process in terms of the variables given and R.",
+            "key_complete": "$w = -RT_C\\ln(\\frac{V_4}{V_3})$ (Note: > 0 → work done by the surroundings on the engine); $q = -Q_C = -w = RT_C\\ln(\\frac{V_4}{V_3})$ (Note: < 0 → heat transferred from the engine to the cold reservoir)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct work $w = -RT_C\\ln(\\frac{V_4}{V_3})$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct heat $q = -Q_C = RT_C\\ln(\\frac{V_4}{V_3})$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iv",
+            "stem": "Step 4: a reversible adiabatic compression. The initial volume is $V_4$, the final volume is $V_1$, and the final temperature is $T_H$. Calculate the work and heat exchange in this process in terms of the variables given and R.",
+            "key_complete": "$w = C_V\\ln(\\frac{T_H}{T_C}) = \\frac{3}{2}R\\ln(\\frac{T_H}{T_C}) = -R\\ln(\\frac{V_1}{V_4}) = R\\ln(\\frac{V_4}{V_1})$ (Note: > 0 → work done by the surroundings on the engine); $q = 0\\,J$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct work $w = \\frac{3}{2}R\\ln(\\frac{T_H}{T_C}) = R\\ln(\\frac{V_4}{V_1})$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "$q = 0\\,J$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Calculate the net work $W$ in this cycle. Using that $W$, calculate the efficiency η of the conversion of heat into work ($\\frac{W}{Q_H}$). Then express the net efficiency using an expression that contains only two variables, $T_H$ and $T_C$. Note that $\\frac{V_4}{V_3} = \\frac{V_1}{V_2}$.",
+        "key_complete": "$W = \\left|-RT_H\\ln(\\frac{V_2}{V_1}) + \\frac{3}{2}R\\ln(\\frac{T_C}{T_H}) + (-RT_C\\ln(\\frac{V_4}{V_3})) + \\frac{3}{2}R\\ln(\\frac{T_H}{T_C})\\right| = \\left|-RT_H\\ln(\\frac{V_2}{V_1}) - RT_C\\ln(\\frac{V_4}{V_3})\\right| = RT_H\\ln(\\frac{V_2}{V_1}) + RT_C\\ln(\\frac{V_4}{V_3})$; $Q_H = RT_H\\ln(\\frac{V_2}{V_1})$; $\\frac{W}{Q_H} = \\frac{RT_H\\ln(\\frac{V_2}{V_1}) + RT_C\\ln(\\frac{V_4}{V_3})}{RT_H\\ln(\\frac{V_2}{V_1})} = 1 + \\frac{T_C\\ln(\\frac{V_4}{V_3})}{T_H\\ln(\\frac{V_2}{V_1})}$; $\\frac{W}{Q_H} = 1 + \\frac{T_C\\ln(\\frac{V_4}{V_3})}{T_H\\ln(\\frac{V_2}{V_1})} = 1 + \\frac{T_C\\ln(\\frac{V_1}{V_2})}{T_H\\ln(\\frac{V_2}{V_1})} = 1 + \\frac{-T_C\\ln(\\frac{V_2}{V_1})}{T_H\\ln(\\frac{V_2}{V_1})} = 1 - \\frac{T_C}{T_H}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct expression for W",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct unsimplified ratio of W to $Q_H$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct simplified ratio of W to $Q_H$ ($1 - \\frac{T_C}{T_H}$), using the fact that $\\frac{V_4}{V_3} = \\frac{V_1}{V_2}$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Derive the expression of net efficiency η that contains only two variables $T_H$ and $T_C$ again using the fact that the net entropy change is 0. Hint: What does the net entropy change tell you about the relationship among $Q_H$, $Q_C$, $T_H$ and $T_C$?",
+        "key_complete": "$\\frac{W}{Q_H} = \\frac{Q_H - Q_C}{Q_H} = 1 - \\frac{Q_C}{Q_H}$. Since $\\Delta S_{net} = S_1 + S_3 = 0 \\Rightarrow \\frac{Q_H}{T_H} + \\frac{-Q_C}{T_C} = 0 \\Rightarrow \\frac{Q_C}{Q_H} = \\frac{T_C}{T_H}$. Therefore, $\\frac{W}{Q_H} = \\frac{Q_H - Q_C}{Q_H} = 1 - \\frac{Q_C}{Q_H} = 1 - \\frac{T_C}{T_H}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct ratio of W to $Q_H$ in terms of Q's",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "the implication derived from knowing that $\\Delta S = 0$ ($\\frac{Q_C}{Q_H} = \\frac{T_C}{T_H}$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct ratio of W to $Q_H$ in terms of T's",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Scientists have come up with many methods to classify acidic and basic compounds, such as the ancient Greeks categorizing sour-tasting compounds as acids and bitter-tasting compounds as bases. While this was helpful at the time to begin distinguishing the chemical properties of these substances, modern acid-base theory has evolved to now include several definitions for acids and bases that can be used without posing such a health risk.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The first modern theory for describing acids and bases was proposed by Svante Arrhenius in 1884 based on the ionization of hydrogen-containing and hydroxide-containing compounds.",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Under the Arrhenius definition, chlorous acid ($HClO_2$), chloric acid ($HClO_3$), and perchloric acid ($HClO_4$) are categorized as acids. An aqueous solution of each acid is made. Each solution has the same concentration of acid, but the solutions of chloric acid and perchloric acid have much lower pH values compared to chlorous acid. Propose a reason as to why this is. A molecular-level explanation is not necessary.",
+            "key_complete": "Chlorous acid is a weak acid, therefore it does not completely ionize in aqueous solutions, while chloric acid and perchloric acid are strong acids that will completely ionize in aqueous solutions. There will therefore be a greater H+ concentration for chloric acid and perchloric acid giving them a lower pH value.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying that chlorous acid is weak, while chloric and perchloric acids are strong",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating acid strength to concentration of $H^+$ to pH",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "In 1923, chemists Johannes Nicolaus Brønsted and Thomas Martin Lowry separately came up with a new classification for acids and bases depending on a compound's ability to donate or accept protons. In the Brønsted-Lowry theory, the process of donating and accepting protons leads to the formation of conjugate acids and bases.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "For the following acidic species, identify their conjugate base: $[Co(NH_3)_5(OH_2)]^{3+}$: ____; $H_2O$: ____; $CH_3CH_2OH$: ____",
+            "key_complete": "$[Co(NH_3)_5(OH_2)]^{3+}$: $[Co(NH_3)_5(OH)]^{2+}$; $H_2O$: $OH^-$; $CH_3CH_2OH$: $CH_3CH_2O^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$[Co(NH_3)_5(OH)]^{2+}$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$OH^-$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$CH_3CH_2O^-$",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1.5
+          },
+          {
+            "part": "ii",
+            "stem": "For the following basic species, identify their conjugate acid: $O^{2-}$: ____; $HCO_3^-$: ____; $[Co(CO)_4]^-$: ____",
+            "key_complete": "$O^{2-}$: $OH^-$; $HCO_3^-$: $H_2CO_3$; $[Co(CO)_4]^-$: $HCo(CO)_4$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$OH^-$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$H_2CO_3$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "$HCo(CO)_4$",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1.5
+          },
+          {
+            "part": "iii",
+            "stem": "Write an acid-base reaction for water demonstrating its amphoteric properties (its ability to act as both an acid and a base):",
+            "key_complete": "$H_2O + H_2O \\rightleftharpoons H_3O^+ + OH^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct reaction $H_2O + H_2O \\rightleftharpoons H_3O^+ + OH^-$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "What is the relationship between the strength of acids and the strengths of their conjugate bases?",
+            "key_complete": "The stronger the acid, the weaker its conjugate base.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "the stronger the acid, the weaker its conjugate base",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "In 1923, Gilbert N. Lewis proposed Lewis acid-base theory which expands the concept of acids and bases beyond the Arrhenius and Bronsted-Lowry theories. In this theory, acids are defined as a substance that can accept a pair of electrons, and bases are defined as a substance that can donate a pair of electrons.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Rank the following Lewis bases in terms of their basicity (from highest to lowest) and justify the reason: $CH_3O^-$, $CH_3N^{2-}$, $CH_3F$",
+            "key_complete": "$CH_3N^{2-} > CH_3O^- > CH_3F$. The higher the electronegativity of the electron-donor is, the weaker the lewis base is.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct ranking $CH_3N^{2-} > CH_3O^- > CH_3F$ with justification (the higher the electronegativity of the electron-donor, the weaker the Lewis base)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Rank the following Lewis acids in terms of their acidity (from highest to lowest): $Al^{3+}$, $K^+$, $Ca^{2+}$, $Na^+$",
+            "key_complete": "$Al^{3+} > Ca^{2+} > Na^+ > K^+$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct ranking $Al^{3+} > Ca^{2+} > Na^+ > K^+$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Label the Lewis acid and base from the reactants of this reaction. <img alt='Lewis structures: carbonate ion CO3^{2-} plus SO3 (S bonded to three O atoms), with a curved arrow showing a carbonate oxygen lone pair attacking sulfur, yields the sulfate-type ion [SO4]^{2-} (S bonded to four O atoms) plus CO2 (O=C=O)'>",
+            "key_complete": "Lewis Acid: $SO_3$; Lewis Base: $CO_3^{2-}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Lewis acid: $SO_3$",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "Lewis base: $CO_3^{2-}$",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "For the molecules given below, classify them as the most specific acid-base definition (if any) they fall under. Note that the Lewis theory is the most broad definition and the Arrhenius theory is the most specific. $CH_3COOH$; $CH_4$; $BF_3$; $Mg(OH)_2$; $NH_3$ (Reaction: $NH_3 + H_2O \\rightleftharpoons NH_4^+ + OH^-$); $CO_2$",
+        "key_complete": "$CH_3COOH$: Arrhenius; $CH_4$: None; $BF_3$: Lewis; $Mg(OH)_2$: Arrhenius; $NH_3$: Brønsted-Lowry; $CO_2$: Lewis",
+        "key_breakdown": [
+          [
+            {
+              "key": "$CH_3COOH$: Arrhenius",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$CH_4$: None",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$BF_3$: Lewis",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$Mg(OH)_2$: Arrhenius",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$NH_3$: Brønsted-Lowry",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "$CO_2$: Lewis",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Formic acid ($HCOOH$) is a naturally-occuring monoprotic acid. At 25°C, it has $K_a = 1.77\\times10^{-4}$. Calculate the pH value of a solution made by adding 300 mg of pure formic acid into 100 mL of pure water at 25°C.",
+        "key_complete": "Mass of HCOOH = $300\\,mg = 0.3\\,g$; MW of HCOOH = $12.011\\,g/mol + 1.0079\\,g/mol\\times2 + 15.999\\,g/mol\\times2 = 46.0248\\,g/mol$; Moles of HCOOH = $\\frac{0.3\\,g}{46.0248\\,g/mol} \\approx 0.006518\\,mol$; Molarity of HCOOH = $\\frac{0.006518\\,mol}{0.1\\,L} = 0.06518\\,M$; $HCOOH + H_2O \\rightleftharpoons HCOO^- + H_3O^+$; $K_a = 1.77\\times10^{-4} = \\frac{x^2}{0.06518 - x}$, $x = [H_3O^+] \\approx 0.003309\\,M$; $pH = -\\log[H_3O^+] = -\\log(0.003309) \\approx 2.48$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly determining the molarity of HCOOH",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using the correct expression for $K_a$ to solve for the concentration of $H_3O^+$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final pH",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "You have the option to choose one of the following chemicals to make an aqueous buffer at 25°C with a pH of 9. Sodium hydroxide ($NaOH$) is also available. <img alt='table of acids with columns Acid Name, Acid Formula, K_a: Formic Acid, HCOOH, 1.77×10^{-4}; Hydrofluoric Acid, HF, 6.6×10^{-4}; Carbonic Acid, H2CO3, 4.3×10^{-7}; Hydrocyanic Acid, HCN, 6.17×10^{-10}; Acetic Acid, CH3COOH, 1.76×10^{-5}'>",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Which acid would you use to prepare this buffer solution?",
+            "key_complete": "Formic Acid: $pK_a = 3.75$; Hydrofluoric Acid: $pK_a = 3.18$; Carbonic Acid: $pK_a = 6.37$; Hydrocyanic Acid: $pK_a = 9.21$; Acetic Acid: $pK_a = 4.75$. Since the pH of the buffer is 9, need an acid with a $pK_a$ around that value. Therefore, hydrocyanic acid is the best choice. Note: no further explanation is necessary for full credit",
+            "key_breakdown": [
+              [
+                {
+                  "key": "choosing hydrocyanic acid (no further explanation is necessary for full credit)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "What is the ratio of the moles of conjugate acid to conjugate base needed to produce the desired buffer? Use the acid you chose in part (i) and its conjugate base. If you did not get an answer for part (i), use hydrocyanic acid for this part.",
+            "key_complete": "$pH = pK_a - \\log(\\frac{[HA]_o}{[A^-]_o})$; $9 = 9.21 - \\log(\\frac{[HCN]_o}{[CN^-]_o})$; $\\log(\\frac{[HCN]_o}{[CN^-]_o}) = -0.21$; $\\frac{[HCN]_o}{[CN^-]_o} = 10^{-0.21} \\approx 0.62$. Use a ratio of 0.62:1 for $HCN:CN^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct substitution into the Henderson-Hasselbach equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct ratio (this point may still be given if the student stops at the second to last line of work shown)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Until about 150 years ago, aluminum was more valuable than gold because it was so difficult to extract from minerals. In 1886, two chemists, Hall and Heroult, independently found a way to extract aluminum metal from naturally occurring alumina, an ionic salt containing aluminum and oxygen.",
+    "total_point": 12,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Alumina has the empirical formula, $Al_2O_3$. What is the oxidation state(s) of aluminum and of oxygen in alumina?",
+        "key_complete": "Aluminum: +3; Oxygen: -2",
+        "key_breakdown": [
+          [
+            {
+              "key": "Aluminum: +3",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Oxygen: -2",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "The overall unbalanced reaction of the Hall-Heroult extraction of aluminum is given as: $Al_2O_3 + C \\to Al + CO_2$",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write down the half reaction that occurs at the anode. DO NOT include oxygen atoms in either reactants or products. You do not have to specify physical states (i.e. solid, liquid, etc).",
+            "key_complete": "$C \\to C^{4+} + 4e^-$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$C \\to C^{4+} + 4e^-$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "The process that occurs at the anode is called (circle one): Oxidation / Reduction",
+            "key_complete": "Oxidation",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Oxidation",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Write down the half reaction that occurs at the cathode. DO NOT include oxygen atoms in either reactants or products. You do not have to specify physical states.",
+            "key_complete": "$Al^{3+} + 3e^- \\to Al$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$Al^{3+} + 3e^- \\to Al$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "The process that occurs at the cathode is called (circle one): Oxidation / Reduction",
+            "key_complete": "Reduction",
+            "key_breakdown": [
+              [
+                {
+                  "key": "Reduction",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "v",
+            "stem": "Write down the balanced chemical equation of the Hall-Heroult extraction of aluminum. INCLUDE oxygen atoms and the physical states of all reactants and products under standard temperature and pressure.",
+            "key_complete": "$2Al_2O_{3(s)} + 3C_{(s)} \\to 2Al_{(s)} + 3CO_{2(g)}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct chemical species and stoichiometric coefficients",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct states",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "The reduction potentials are as given: Aluminum 3+ ($Al^{3+}$) to aluminum metal ($Al$): -1.677 V; Carbon dioxide ($CO_2$) to carbon ($C$): + 0.207 V",
+        "total_point": 1,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calculate the overall voltage of this reaction.",
+            "key_complete": "$\\varepsilon_{red} + (-\\varepsilon_{ox}) = \\varepsilon_{overall}$; $-1.677\\,V + (-0.207\\,V) = -1.884\\,V$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct overall voltage $-1.884\\,V$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Does this reaction require an electrolytic cell or a galvanic cell? No justification is required.",
+        "key_complete": "Electrolytic cell. The overall reaction has a negative voltage, so it requires energy. Note: no explanation is required to receive full credit",
+        "key_breakdown": [
+          [
+            {
+              "key": "electrolytic cell (no explanation is required to receive full credit)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "e",
+        "stem": "Crude samples of alumina often contain impurities. Of the following impurities, circle all that you would expect to be reduced before aluminum. Their reduction potentials are given below for reference. No justification is required. $SiO_2$ / $Fe_2O_3$ / $H_2O$. $SiO_2$: -0.990V; $Fe_2O_3$: -0.037V; $H_2O$: -0.828 V",
+        "key_complete": "$SiO_2$, $Fe_2O_3$, and $H_2O$ (all of them). All of them have a less negative reduction potential than $Al_2O_3$, so all of these impurities would be reduced before $Al_2O_3$ is reduced. Note: no explanation is required to receive full credit",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling all three: $SiO_2$, $Fe_2O_3$, and $H_2O$ (no explanation is required to receive full credit)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "f",
+        "stem": "In general, which element type usually has the most unfavorable reduction potential (i.e. the one that is least likely to be reduced)? Circle your answer: Metals / Nonmetals",
+        "key_complete": "Metals",
+        "key_breakdown": [
+          [
+            {
+              "key": "Metals",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      }
+    ]
+  },
+  {
+    "part": "7",
+    "stem": "Chemical kinetics is the study of the rate and the mechanism of chemical reactions. It is an important subfield of chemistry that not only enriches our understanding of chemical reactions but also embarks on the development of many practical applications of chemical processes in various fields. Tracing through the historical development of chemical kinetics, there are several important theories and advancements that shape our modern understanding of chemical kinetics and its implications. Use the following reaction: $2A(aq) + 3B(aq) \\to C(aq) + D(aq)$",
+    "total_point": 9,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The law of mass action was first formulated by Cato Maximilian Guldberg and Peter Waage in 1864, and it states that the rate of a chemical reaction is directly proportional to the product of the concentrations of the reacting substances. When you increase the concentration of A by two-fold, the reaction rate doubles, and when you increase the concentration of B by three-fold, the reaction rate increases to 9 times of the original. Express the rate law for this reaction. Denote your rate constant as k.",
+        "key_complete": "$Rate = k\\cdot[A]^n\\cdot[B]^m$. Increasing the concentration of A by two-folds, the reaction rate doubles $\\Rightarrow n = 1$. Increasing the concentration of B by 3 times, the reaction rate increases to 9 times of the original $\\Rightarrow m = 2$. $Rate = k\\cdot[A]\\cdot[B]^2$",
+        "key_breakdown": [
+          [
+            {
+              "key": "work to support the determination of n and m",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final rate law $Rate = k\\cdot[A]\\cdot[B]^2$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Experimental data shows that, at 298 K, when the concentration of A is 0.2 M and the concentration of B is 0.1 M, the initial rate of the reaction is $2.0\\times10^{-3}\\,M/s$. Determine the value of the rate constant k, including its units.",
+        "key_complete": "$2.0\\times10^{-3}\\,M/s = k\\cdot0.2\\,M\\cdot(0.1\\,M)^2$; $k = \\frac{2.0\\times10^{-3}\\,M/s}{0.2\\,M\\cdot(0.1\\,M)^2} = 1\\,M^{-2}\\cdot s^{-1} = 1\\,\\frac{1}{M^2\\cdot s}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "substitution into the rate law",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct numerical value of k with the correct units",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "The understanding of temperature dependency in chemical kinetics has its roots in the Arrhenius equation which was formulated by Svante Arrhenius in 1889. Knowing that at 328 K, the rate constant of the reaction is 2.5 times as large as that at 298 K, calculate the activation energy for this reaction in kJ/mol.",
+        "key_complete": "$\\ln(2.5) = \\frac{-E_a}{R}\\left(\\frac{1}{328\\,K} - \\frac{1}{298\\,K}\\right)$; $E_a = 24822.1164\\,J\\cdot mol^{-1} = 24.82211634\\,kJ\\cdot mol^{-1}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct substitution into the equation",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct final answer in either J/mol or kJ/mol",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "d",
+        "stem": "The history of catalysis encompasses many critical observations and discoveries which leads to the advancement of many industrial processes. Suppose that a catalyst is able to increase the rate constant of the reaction above at 298 K by two-folds, and calculate the activation energy of the reaction after the catalyst is applied.",
+        "key_complete": "$k = Ae^{-\\frac{E_a}{RT}}$; $\\frac{k_{cat}}{k} = e^{\\frac{E_a - E_{a,cat}}{RT}}$; $E_{a,cat} = E_a - \\ln2\\cdot R\\cdot T = 24822.1164\\,J\\cdot mol^{-1} - \\ln2\\times8.31451\\,J\\cdot mol^{-1}\\cdot K^{-1}\\times298\\,K = 23104.68901\\,J\\cdot mol^{-1}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying the equation needed to solve for $E_{a,cat}$ (doesn't have to be rearranged)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "A student claims that since a catalyst is not consumed in a reaction, it does not participate in the reaction. Explain why his statement is incorrect, and explain how a catalyst can speed up a reaction in relation to reaction mechanism.",
+        "key_complete": "A catalyst influences a reaction mechanism by providing an alternative pathway with a lower activation energy. It usually participates in the reaction by forming intermediates or transition states, but it is later regenerated. Therefore, while the catalyst is not consumed, it does participate in the reaction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that a catalyst provides a lower activation energy pathway",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the catalyst is used, then regenerated (so not consumed)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  }
+]

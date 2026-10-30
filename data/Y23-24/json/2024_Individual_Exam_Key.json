@@ -1120,7 +1120,7 @@
       },
       {
         "part": "f",
-        "stem": "One way to combat the effects of acid rain is to utilize a \\\"buffer\\\" such as magnesium. What is the minimum amount of grams of magnesium needed to neutralize the raindrop described in Part E? Use the following chemical equation. $2HNO_3 + Mg \\to Mg(NO_3)_2 + H_2$",
+        "stem": "One way to combat the effects of acid rain is to utilize a \"buffer\" such as magnesium. What is the minimum amount of grams of magnesium needed to neutralize the raindrop described in Part E? Use the following chemical equation. $2HNO_3 + Mg \\to Mg(NO_3)_2 + H_2$",
         "key_complete": "The minimum amount of grams Mg will be the exact amount that will completely react with all the $HNO_3$. $0.05\\,mL\\times\\frac{0.005\\,mol\\,HNO_3}{1000\\,mL}\\times\\frac{1\\,mol\\,Mg}{2\\,mol\\,HNO_3} = 1.25\\times10^{-7}\\,mol\\,Mg$; $1.25\\times10^{-7}\\,mol\\,Mg\\times\\frac{24.31\\,g\\,Mg}{1\\,mol\\,Mg} = 3.04\\times10^{-6}\\,g\\,Mg$",
         "key_breakdown": [
           [

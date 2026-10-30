@@ -1,0 +1,1034 @@
+[
+  {
+    "part": "1",
+    "stem": "Tin is a post-transition metal on the periodic table. One of its unique properties is that Tin has two forms, α form ($\\alpha Sn$) and β form ($\\beta Sn$), which can interconvert. Both of these two forms have unique properties. α form is brittle and can serve as a semiconductor, while β form is more malleable (stretchable) and is a conductor. The phenomenon of β form converting into α form is known as \"tin pest.\"",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Using the data in the table below, explain why the conversion from the β form to the α form is exothermic. Hint: The formation of water by reacting $H_2$ and $O_2$ is a highly exothermic reaction because a stronger bond is formed. For this question, think about what characteristics a stronger bond has. <img alt='table of interatomic distance (Å): βSn 3.03, αSn 2.79'>",
+        "key_complete": "(1) Interatomic distance ($2.79\\,Å < 3.03\\,Å$) in the product is smaller than that in the starting material. (2) Shorter bond length corresponds to larger bond strength. (3) This conversion is exothermic due to the formation of stronger bonds.",
+        "key_breakdown": [
+          [
+            {
+              "key": "comparing the interatomic distance (2.79 Å in the product is smaller than 3.03 Å in the starting material)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating the fact that shorter bond length indicates a stronger bond",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct implication (i.e. the exothermic nature of the reaction) from closer interatomic distance",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Scientists theorized the change in concentration of $\\alpha Sn$ in this reaction over time can be expressed as $\\frac{d[\\alpha Sn]}{dt} = k[\\alpha Sn][\\beta Sn]$. Based on this expression, provide the unit of the rate constant $k$ below. For this question, use molarity (M) as the concentration unit and second (s) as the time unit.",
+        "key_complete": "$M^{-1}s^{-1}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct unit $M^{-1}s^{-1}$ (no explanation is required)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "By referring to the rate expression given in part b, explain why scientists would be surprised to discover that the half-life of $\\beta Sn$ is directly proportional to $[\\beta Sn]_0$ (the initial concentration of $\\beta Sn$).",
+        "key_complete": "According to the expression above, this reaction is supposed to follow second-order kinetics, which means the half-life of a species should be inversely proportional to its initial concentration, not directly. However, if this behavior was not observed, that means this interaction does not fit into a second-order kinetic interaction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying that the rate expression in part (b) implies second-order kinetics",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly relating the theoretical half-life with the order of the reaction identified (half-life inversely proportional to initial concentration); this point can be earned even if second order was not identified",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The kinetics of an autocatalytic reaction can change with time. Usually, autocatalytic reactions speed up as final products accumulate. Therefore, the production of the final product will usually start slow and then increase at an accelerating rate. The reaction between $\\alpha Sn$ and $\\beta Sn$ is an example of an autocatalytic reaction. Based on the previous statement, draw a qualitative diagram representing the concentration of $\\alpha Sn$ versus time on the axis provided below. <img alt='empty axes titled \"The Concentration of αSn versus Time\": y-axis [αSn] from 0 with a dashed horizontal line at [αSn]_final, x-axis Time from 0'>",
+        "key_complete": "<img alt='sigmoidal (S-shaped) curve of [αSn] vs. time: starts near zero with a small slope, rises steeply in the middle, then levels off asymptotically approaching a maximum value'> Notes: $[\\alpha Sn]$ can start from 0 or a small non-zero value (will show later that $[\\alpha Sn]$ cannot start at 0, but both answers are accepted here). The sketch is qualitative, so tick marks/numerical values are not required in actual drawing.",
+        "key_breakdown": [
+          [
+            {
+              "key": "rate is slow at the beginning; $[\\alpha Sn]$ can start from 0 or a small non-zero value",
+              "point": 1.5
+            }
+          ],
+          [
+            {
+              "key": "rate increases sharply in the middle (i.e. having a much greater slope than the initial phase)",
+              "point": 1.5
+            }
+          ],
+          [
+            {
+              "key": "showing that rate slows down and $[\\alpha Sn]$ asymptotically approaches a maximum value at the end",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "In order for tin pest conversion to occur, diffusion of tin atoms is required throughout the tin solid. It is believed that immobile impurities introduced to solid tin will slow the conversion rate between α and β form. Consider the following diagram. Does the data present here support this claim? Justify your reasoning. Note: Immobile impurities are atoms present in the structure that are neither reactants or products and are fixed in place. <img alt='scatter plot titled \"Rate of Tin Pest as a Function of % Added Impurity\": y-axis Rate (mm/hr) 0 to 1.8, x-axis % Added Impurity 0 to 6; points at low impurity (0-1%) spread up to 1.6 mm/hr, while points at higher impurity (2-5%) are near 0-0.2 mm/hr'>",
+        "key_complete": "As more impurities present in the sample, the rate of tin pest conversion is slowed down (decreased). The tin atoms need to diffuse to rearrange, converting $\\beta Sn$ to $\\alpha Sn$. Immobile impurities present can effectively block the diffusion routes and slow down this process. This will in turn decrease the rate of conversion.",
+        "key_breakdown": [
+          [
+            {
+              "key": "identifying the correct relationship between the impurities and the rate from the graph (more impurity, slower rate; do not need to go too specific to relate % of the impurities with the rate)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly explaining why dorment impurities will slow down the diffusion process (they block the diffusion routes)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct conclusion (the rate of conversion decreases; the data supports the claim)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Read the following statement and expression for $[\\alpha Sn]$. \"Since the conversion to $\\alpha Sn$ requires expansion, the tin pest will usually nucleate at an edge, corner, or surface. The nucleation can take a very long time, but once it starts, the conversion can be rapid, causing structural failure within a short period.\" $[\\alpha Sn] = \\frac{[\\alpha Sn]_0 + [\\beta Sn]_0}{1 + \\frac{[\\beta Sn]_0}{[\\alpha Sn]_0}e^{-k([\\alpha Sn]_0 + [\\beta Sn]_0)t}}$ Include the following points in your justification:",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "1",
+            "stem": "(For the statement) How does the statement address the autocatalytic nature of this conversion?",
+            "key_complete": "The statement states the initial conversion from $\\beta Sn$ to $\\alpha Sn$ is slow. But once the gray tin is formed, it will keep catalyzing the formation of itself, making the conversion very fast once a certain amount of $\\alpha Sn$ is accumulated. This is the effect of speeding up the rate autocatalytically.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating the formation of gray tin will catalyze the reaction which produces itself",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating the reaction will be very fast once a certain amount of $\\alpha Sn$ is accumulated because of the consistent catalytic effect gray tin brings to its own formation reaction",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "2",
+            "stem": "(For the equation above) Why is it important for the conversion to start with an initial concentration of $[\\alpha Sn]_0$ rather than 0? Hint: Do not overcomplicate the equation, think about basic math!",
+            "key_complete": "It is important for the conversion to start with a non-zero $[\\alpha Sn]_0$, otherwise the $\\frac{[\\beta Sn]_0}{[\\alpha Sn]_0}$ term in the expression of $[\\alpha Sn]_0$ will be undefined. This expression tells us that we need to have some $\\alpha Sn$ to start the conversion.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "expressing that the equation above will be undefined if $[\\alpha Sn]_0$ is 0",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "On a planet billions of lightyears away in an uncharted galaxy, space-exploring scouts have discovered what they believe to be a new element. They decided to name it intergalactium, chemical symbol $Ig$. They characterize this new element as a metal. Dive deeper into the properties of this new element in the following questions below.",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In the spaceship's laboratory, a scout grinds some of the $Ig$ down into a solid powder.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "This powder was then mixed in a beaker with some ammonia and potassium chloride. Using spectroscopy, the scout identified the following complex in solution: $[Ig(NH_3)_4]Cl_2$. Determine the charge of the $Ig$ ion and circle your answer.",
+            "key_complete": "$[Ig(NH_3)_4]Cl_2 \\to [Ig(NH_3)_4]^{2+} \\to$ ammonia is a neutral compound $\\to Ig^{2+}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct charge $Ig^{2+}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Some more of the powder was mixed with water and zinc sulfide. The scout identified the follow complex in solution: $[Ig(OH_2)_6]S_2$. Determine the charge of the $Ig$ ion and circle your answer.",
+            "key_complete": "$[Ig(OH_2)_6]S_2 \\to$ sulfur ions have a 2- charge $\\to [Ig(OH_2)_6]^{4+} \\to$ water is a neutral compound $\\to Ig^{4+}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct charge $Ig^{4+}$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Based on your answers to the previous parts a(i) and a(ii), what specific family on the periodic table must $Ig$ be in? (e.g. alkali metal, alkaline earth metal, transition metal, etc.) Justify your answer in 1 sentence.",
+            "key_complete": "$Ig$ must be a transition metal, as it can stably exist in multiple oxidation states.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying Ig as a transition metal",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "justifying that it can stably exist in multiple oxidation states",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Answer the following with respect to the coordination complex discussed in part a(i). $[Ig(NH_3)_4]Cl_2$",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Draw the Lewis Structure of the cation of this coordination complex. Include all lone pairs around the ligands. Assume there are no lone pairs around the central atom. Label the overall charge of the species.",
+            "key_complete": "<img alt='Lewis structure of [Ig(NH3)4]2+: central Ig bonded to four NH3 ligands with no lone pairs drawn on the ligands, enclosed in square brackets labeled 2+'> Note: students do not necessarily have to put the structure in brackets this way for full credit. Note: students do not need to draw the ligands in any specific arrangement.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "attaching 4 identical ligands ($NH_3$) around the central metal and having no lone pairs on any of the ligands",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "labeling the Lewis structure with the correct charge (2+)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Using VSEPR Theory, what is the name of the molecular geometry that best describes the $Ig$ ion?",
+            "key_complete": "Tetrahedral",
+            "key_breakdown": [
+              [
+                {
+                  "key": "tetrahedral",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Answer the following with respect to the coordination complex discussed in part a(ii). $[Ig(OH_2)_6]S_2$",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Draw the Lewis Structure of the cation of this coordination complex. Include all lone pairs around the ligands. Assume there are no lone pairs around the central atom. Label the overall charge of the species.",
+            "key_complete": "<img alt='Lewis structure of [Ig(OH2)6]4+: central Ig bonded through O to six OH2 ligands, each O with one lone pair, enclosed in square brackets labeled 4+'> Note: students do not necessarily have to put the structure in brackets this way for full credit. Note: students do not need to draw the ligands in any specific arrangement (i.e. octahedral).",
+            "key_breakdown": [
+              [
+                {
+                  "key": "attaching 6 identical ligands ($OH_2$) around the central metal and having one lone pair on each ligand",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "labeling the Lewis structure with the correct charge (4+)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Using VSEPR Theory, what is the name of the molecular geometry that best describes the $Ig$ ion in the $[Ig(OH_2)_6]S_2$ complex?",
+            "key_complete": "Octahedral",
+            "key_breakdown": [
+              [
+                {
+                  "key": "octahedral",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Answer the following questions regarding periodic trends:",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Assuming both elements are present in the same period of the periodic table, fill in the blank by circling your answer: $Ig$ has a/the (larger / smaller / same) atomic radius than/as $Rn$.",
+            "key_complete": "larger",
+            "key_breakdown": [
+              [
+                {
+                  "key": "larger",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Assuming both elements are present in the same period of the periodic table, fill in the blank by circling your answer: $Ig$ has a/the (larger / smaller / same) electronegativity than/as $K$",
+            "key_complete": "larger",
+            "key_breakdown": [
+              [
+                {
+                  "key": "larger",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "Balance the following chemical equation involving intergalactium: Unbalanced Equation: $Ig(s) + H_2SO_4(aq) + NH_4Cl(aq) + KNO_3(aq) \\to IgCl(aq) + NH_3(g) + NO_2(g) + K_2SO_4(aq) + H_2O(l)$. Fill in the blanks below with all coefficients for balancing. Include any 1's as coefficients as well. You may use the blank space below this page to work, but only answers in the lines will be graded.",
+        "key_complete": "$2Ig(s) + 1H_2SO_4(aq) + 2NH_4Cl(aq) + 2KNO_3(aq) \\to 2IgCl(aq) + 2NH_3(g) + 2NO_2(g) + 1K_2SO_4(aq) + 2H_2O(l)$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly balancing the reactant side (2, 1, 2, 2)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly balancing the product side (2, 2, 2, 1, 2)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "In the lab, a scout combines the following substances to make a solution: 947 g $Ig$; 7.25 L of 5.42 M $H_2SO_4$; 6.50 L of 1.74 M $KNO_3$; Excess $NH_4Cl$. The reaction results in 1.74 mol of $K_2SO_4(aq)$ being formed. Using your balanced chemical equation from part e, determine the limiting reactant and report your answer on the line provided below. Show all work to support your answer.",
+        "key_complete": "Limiting Reactant: $Ig$. Moles of $H_2SO_4$: $mol = ML = (5.42\\,M)(7.25\\,L) = 39.295\\,mol\\,H_2SO_4$. Moles of $KNO_3$: $mol = ML = (1.74\\,M)(6.50\\,L) = 11.31\\,mol\\,KNO_3$. Determining the limiting reactant using $2Ig(s) + H_2SO_4(aq) + 2NH_4Cl(aq) + 2KNO_3(aq) \\to 2IgCl(aq) + 2NH_3(g) + 2NO_2(g) + K_2SO_4(aq) + 2H_2O(l)$: $39.295\\,mol\\,H_2SO_4\\times\\frac{1\\,mol\\,K_2SO_4}{1\\,mol\\,H_2SO_4} = 39.295\\,mol\\,K_2SO_4$; $11.31\\,mol\\,KNO_3\\times\\frac{1\\,mol\\,K_2SO_4}{2\\,mol\\,KNO_3} = 5.655\\,mol\\,K_2SO_4$. Because both $H_2SO_4$ and $KNO_3$ yield an amount of $K_2SO_4$ greater than that described in the problem, neither of these compounds can be the limiting reactant. The $NH_4Cl$ is present in excess, so it cannot be the limiting reactant either. Therefore, $Ig$ must be the limiting reactant by process of elimination. Note (not necessary for full points): this implies that the molar mass for $Ig$ is 272.13 g/mol.",
+        "key_breakdown": [
+          [
+            {
+              "key": "obtaining the moles of $H_2SO_4$ (39.295 mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obtaining the moles of $KNO_3$ (11.31 mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the moles of $K_2SO_4$ that $H_2SO_4$ will produce (39.295 mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the moles of $K_2SO_4$ that $KNO_3$ will produce (5.655 mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "an analysis that gives the correct conclusion ($Ig$ is the limiting reactant)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "Mercury ($Hg$) is the only metal that exists as a liquid at room temperature. This unusual property arises from its electronic structure and bonding characteristics which are influenced by relativistic effects. In this problem, you will explore how these factors contribute to mercury's unique behavior.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write the electron configuration of a mercury ($Hg$) atom in noble gas notation.",
+        "key_complete": "$[Xe]6s^24f^{14}5d^{10}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct electron configuration $[Xe]6s^24f^{14}5d^{10}$; order of orbitals $6s$, $4f$, and $5d$ is flexible",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "b",
+        "stem": "Metal atoms are typically bonded by metallic bonds where valence electrons are shared to form a \"sea of electrons.\" From the electron configuration you obtain above, provide an explanation for why mercury is liquid at room temperature.",
+        "key_complete": "Mercury has filled $6s$, $4f$, and $5d$ orbitals. The stability of these filled orbitals makes it energetically unfavorable for mercury to delocalize its valence electrons to form the \"electron sea\" required for strong metallic bonding. As a result, metallic bonding in mercury is weaker, which contributes to its low melting point and liquid state at room temperature.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning the filled $6s$, $4f$, and $5d$ orbitals",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "explaining how the filled orbitals contribute to the weaker metallic bonding in mercury (unfavorable to delocalize valence electrons)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning weaker metallic bonding leads to low m.p. and liquid state",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "It turns out that mercury is a classic example of a heavy element influenced by relativistic effects, which arises because the electrons in heavy atoms move at speeds approaching the speed of light, increasing their effective mass. These effects are particularly significant for fast-moving electrons, such as those in mercury's $1s$ orbital.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "The average radial velocity for a $1s$ electron in an atom heavier than hydrogen can be approximated using this formula: $\\frac{Z}{137}\\times c$, where $Z$ is the atomic number, and $c$ is the speed of light. Calculate the mass of $1s$ electron of mercury using the following formula of special relativity: $m_{moving} = \\frac{m_{rest}}{\\sqrt{1-(v/c)^2}}$.",
+            "key_complete": "$v = \\frac{80}{137}\\times c \\approx 58.39\\%\\,c$; $m_{moving} \\approx 1.23\\,m_{rest} = 1.23\\times9.109390\\times10^{-31}\\,kg \\approx 1.12\\times10^{-30}\\,kg$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly calculating the average radial velocity for $Hg$ ($v \\approx 58.39\\%\\,c$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the mass of $1s$ electron of $Hg$ ($\\approx 1.12\\times10^{-30}\\,kg$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Using the Bohr radius formula: $a_0 = \\frac{\\epsilon_0 h^2}{m_e e^2\\pi}$, explain qualitatively why an increase in the electron mass will reduce the radius of $1s$ orbital in mercury.",
+            "key_complete": "Since the Bohr radius is inversely proportional to the mass of the electron. An increase in the mass of the electron, due to relativistic effects, will cause the radius of the $1s$ orbital to decrease.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "mentioning how the radius is related to the electron mass from the formula (inversely proportional)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that as mass increases, radius decreases",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "How does the contraction of $1s$ orbital in mercury influence the repulsion between $1s$ and $6s$ valence electrons? How does this effect impact the stability of $6s$ electrons and the strength of metallic bonding in mercury? Please justify your answer in 3-4 sentences.",
+        "key_complete": "The relativistic contraction of the $1s$ orbital reduces $1s$ electrons' core electron repulsion to $6s$ valence electrons, which allows the $6s$ electrons to be held more tightly to the nucleus, thereby increasing the stability of $6s$ electrons. As a result, the $6s$ electrons become less delocalized, weakening metallic bonding in mercury. This effect contributes to mercury's unusually low melting point and liquid state at room temperature.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning decreased repulsion",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that $6s$ electrons are held more tightly due to the decreased repulsion, justifying the increased stability",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "answering increased stability",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "answering weaker metallic bonding",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "The conduction band is a range of energy levels in a material where electrons are free to move throughout the structure, allowing the material to conduct electricity. In metals, some electrons like those in the outermost orbital can easily move between atoms, forming the conduction band. Explain why mercury has a much weaker electrical conductivity compared to gold, its neighbor on the Periodic Table.",
+        "key_complete": "Due to the relativistic contraction of $1s$ orbital, mercury's $6s$ electrons are tightly localized near the nucleus and do not contribute effectively to the conduction band. In gold, however, the $6s$ electrons are more delocalized and can participate in the conduction band, resulting in higher electrical conductivity for gold.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning mercury's $6s$ electrons are more localized due to relativistic effects",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning mercury's $6s$ electrons do not contribute effectively to the conduction band",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning that more localized electrons don't contribute well to conduction bands (in gold the $6s$ electrons are more delocalized and participate in the conduction band)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Thallium ($Tl$) and Indium ($In$) exhibit interesting ionization behaviors. For instance, the energy needed to ionize $Tl^+$ to $Tl^{3+}$ is higher than that for $In^+$ to $In^{3+}$, even though $Tl^+$ has a larger radius. Compare the electron configuration of $Tl^+$ and $In^+$ with that of mercury and explain this phenomenon using what you know about the relativistic effects of mercury's $6s$ electrons.",
+        "key_complete": "$Tl^+$ is isoelectronic with mercury, so its $6s$ electrons experience similar relativistic effects. These effects stabilize the $6s$ electrons, making them hard to ionize. Thus, the energy required to ionize $Tl^+$ to $Tl^{3+}$ is higher than that for $In^+$ to $In^{3+}$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "saying that $Tl^+$ is isoelectronic with mercury",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "saying that $Tl^+$ experience similar relativistic effects",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning that $6s$ electrons are stabilized and therefore hard to ionize",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Radioactivity is a topic that is widely explored in college physics and chemistry lab courses. Here we explore a simple, inexpensive implementation of a radioactive isotope generator, which cleverly exploits the different properties between barium ($Ba$) and cesium ($Cs$).",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The radioactive isotope used in this question is $^{137}Cs$, which spontaneously decays to $^{137}Ba$. Which of the following correctly characterizes this decay process? Circle your final answer. A. This includes a $\\beta^-$ decay, where a proton is converted to a neutron and an electron is released by $^{137}Cs$. B. This includes a $\\beta^-$ decay, where a neutron is converted to a proton and an electron is released by $^{137}Cs$. C. This includes a $\\beta^+$ decay, where a neutron is converted to a proton and a positron is released by $^{137}Cs$. D. This includes a $\\beta^+$ decay, where a proton is converted to a neutron and a positron is released by $^{137}Cs$.",
+        "key_complete": "B. This includes a $\\beta^-$ decay, where a neutron is converted to a proton and an electron is released by $^{137}Cs$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "B",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Using the tabulated data for atomic mass and abundance below, Calculate the relative atomic mass of $Ba$. <img alt='table of Ba isotopes (Atomic Mass Number | Atomic Mass (Dalton) | Abundance): 130 | 129.9063260 | 0.11%; 132 | 131.9050612 | 0.1%; 134 | 133.90450825 | 2.45%; 135 | 134.90568845 | 6.59%; 136 | 135.90457580 | 7.85%; 137 | 136.90582721 | 11.2%; 138 | 137.90524706 | 71.7%'>",
+        "key_complete": "$\\sum(Atomic\\ mass\\times Abundance) = 137.3258$ Dalton",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct equation $\\sum(Atomic\\ mass\\times Abundance)$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obtaining the correct relative atomic mass of barium (137.3258 Dalton, within 0.01 margin)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The radioactive $^{137}Cs$ can be separated from fission waste waters using calix[4]pyrroles (left below). Calix[4]pyrroles are similar to Heme groups (right below), which are essential coenzymes of hemoglobin. Unlike Heme, which must be deprotonated in order to coordinate iron, calix[4]pyrroles directly bind $^{137}Cs$ with the electron-rich pyrrole rings. <img alt='left: structure of calix[4]pyrrole, a macrocycle of four pyrrole (NH) rings linked by sp3 carbons each bearing two methyl groups; right: structure of the heme (porphyrin) group, four pyrrole rings linked by =CH- bridges forming a fully conjugated planar macrocycle, with atoms numbered 1-24'>",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "What is the most important property of the pyrrole ring electrons that make the interaction between the calix[4]pyrroles and the $^{137}Cs$ strong, where $^{137}Cs$ exists as $Cs(I)$ cation?",
+            "key_complete": "High density OR High polarizability. (This is cation-pi interaction)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating either high density or high polarizability",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "<img alt='scheme of heme binding O2: planar porphyrin with Fe coordinated to a histidine (imidazole) below; reversible arrows (+O2 / -O2) to the form with O2 bound to Fe above the plane'> As the coenzyme of hemoglobin, heme binds oxygen molecules. Shown above is a scheme for this process. Yet, calix[4]pyrroles use its ring structure to bind metal ions. What is the key structural difference between the two compounds, and how does this difference help them serve their respective purposes? Note: For this question, refer to the oxygen-binding scheme above, and please compare the structures given under the main prompt of question 4 part c.",
+            "key_complete": "The double bonds connecting the pyrroles in Heme are substituted by single bonds in calix[4]pyrroles (alternatively: Heme has all $sp^2$ carbons, while calix[4]pyrroles has $sp^3$ carbons), which disrupts the rigid conjugation that forces the rings coplanar. Heme needs to be planar so that oxygen/other residues have space to bind. Calix[4]pyrrole needs to be flexible to aim the pyrrole rings toward cesium. <img alt='illustrative 3D models of calix[4]pyrroles with 4 pyrrole rings wrapped around metal cations (purple spheres)'> (The figure ONLY serves an illustrating purpose in the key. It WILL NOT appear on the actual exam!)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating the double bonds connecting pyrroles are substituted by single bond in calix[4]pyrroles OR stating the hybridization of carbons change ($sp^2$ in heme vs. $sp^3$ in calix[4]pyrroles)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating the change in bond structure (or hybridization) will disrupt the conjugation in the rings (which forces the rings coplanar)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that it is required for heme group to be planar (so that oxygen/other residues have space to bind)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating calix[4]pyrroles to be able to direct their pyrrole rings toward cesium (needs to be flexible)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "When doing a demo in an experiment course, the instructor extracted the radioactive $^{137m}Ba$ (Note: $^{137m}Ba$ is the radioactive isotope of non-radioactive $^{137}Ba$, and it forms $Ba^{2+}$ ion when dissolved in solution) from $^{137}Cs$ by column chromatography. The column is loaded with Bio-Rad ZP-1, which consists of 150 mesh zirconium phosphate ($ZrP$) beads, and equilibrated with 1 M $HCl$. The solution containing $^{137}Cs$ and $^{137m}Ba$ is charged onto the column, and the eluent is collected directly without the addition of other reagents. 99.9% of the $^{137}Cs$ is retained on the column.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "This column chromatography approach functions based on its selectivity for $Cs^+$ ions over $Ba^{2+}$ ions to absorb $Cs^+$ to its ion-exchanging sites. This selectivity cannot be explained on the basis of ion charge or size in this case. Explain why these properties cannot account for the selectivity.",
+            "key_complete": "If charge explains this selectivity, barium having 2 positive charges would be absorbed more strongly than cesium. If size explains this selectivity, barium being smaller than cesium should fit better into the cavities.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "comparing the number of charges on $Cs^+$ and $Ba^{2+}$ (barium with 2 positive charges would be absorbed more strongly)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "explaining the selectivity using the perspective from the atomic size of two atoms (smaller barium should fit better into the cavities)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Research has shown that to be incorporated into the crystal lattice, the incoming ions need to lose the highly-ordered solvent molecules (in this case, $H_2O$) that wrap tightly around them. This binding process can be written as: $M(H_2O)_n + ZrP \\to M\\bullet ZrP + nH_2O$. Recall: $ZrP$ is the bead for chromatography. $M$ represents metal ions. Which of the following does not explain the selectivity of $ZrP$, given that they are all true statements? Hint: the phosphate group, P, in ZrP is negatively charged. A. $Ba^{2+}$, due to its smaller size, has less water molecules surrounding it. B. $Ba^{2+}$, due to its positive charge, attracts the water molecule strongly and binds to them more tightly. C. $Ba^{2+}$, due to its smaller size, interacts poorer with the beads' binding sites. D. $Ba^{2+}$, due to its positive charge, repels stronger with the $Zr^{4+}$ on the bead.",
+            "key_complete": "D. Explanation: A: Removing solvent molecules gains entropy. Hence, getting rid of fewer water molecules gains less entropy, which is less favorable. B. A strong metal ion-water interaction means more heat needs to be absorbed to remove the water shell. Hence, $\\Delta H$ is more positive, which is less favorable. C. The cavities on the beads fit $Cs^+$ better. Ionic interactions decrease with the size of the ions, so the smaller $Ba^{2+}$ has a weaker interaction with the ion exchange loci. This means a smaller enthalpy compensation, which is less favorable. D. It does not explain selectivity since the overall interaction manifests as attraction. It is true that $Ba^{2+}$ repels with $Zr^{4+}$ stronger, but also attracts phosphate group ($PO_3^{4-}$) stronger.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "D",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "e",
+        "stem": "A Geiger counter is used to quantify radiation. In an experiment conducted in the intro physics lab here at WashU, the following data of radiation from the extracted sample of $^{137m}Ba$ was collected by the writer of this problem. Given that radiation count is proportional to the number of $^{137m}Ba$ present, answer the following questions. Note: exp(y) means $e^y$, and ignore the value of B when working on the calculation part of this problem. <img alt='data table of time (s) 30-600 vs. radiation (count/30s) decreasing from about 1213 to 95, with a plot titled \"Radioactive Decay of Barium Sample\" showing exponential decay; auto fit: radiation = A*exp(-C*t)+B, A: 1374 +/- 22.81, C: 0.004542 +/- 0.0002530, B: 25.73 +/- 23.72, Correlation: 0.9976, RMSE: 24.50 count/30s'>",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calculate the half life of this decay in minutes.",
+            "key_complete": "$A = A_0e^{-kt}$, $k = C = 0.004542\\,s^{-1}$; $t_{1/2} = \\frac{\\ln 2}{k} = 152.6\\,s = 2.54\\,min$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "solving the correct half life of the decay shown on the graph within a margin of error of 0.1 s (152.6 s)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct unit of the final answer (converting seconds to minutes: 2.54 min)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Identify the experimental meaning of coefficient B.",
+            "key_complete": "Background radiation.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "background radiation",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "The manufacturer of this radioactive isotope generator states that the sample is safe to throw away when it shows a decay rate 0.5% of its original rate. How long (minutes) should I wait until I can safely dispose of this sample?",
+            "key_complete": "$rate = kA$. When $r = 0.5\\%\\,r_0$, $kA = 0.5\\%\\,kA_0$, so the problem is actually asking for when $A = 0.5\\%\\,A_0$. $0.005A_0 = A_0e^{-kt}$; $0.005 = e^{-kt}$; $t = -\\frac{\\ln(0.005)}{k} = 1166.5\\,s = 19.44\\,min$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "using the correct concentration of $A$ ($A = 0.5\\%\\,A_0$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct $t$ in seconds (1166.5 s)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct unit of the final answer (converting seconds to minutes: 19.44 min)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Neodymium ($Nd$, atomic number 60) is well-known for its use in creating powerful permanent magnets, such as those in electric motors and headphones. The unique magnetic properties of neodymium arise from its unpaired $f$-electrons and its position in the lanthanide series. In this problem, you will explore the electronic structure and magnetism of neodymium.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The magnetic moment ($\\mu$) of an atom can be roughly calculated using the formula $\\mu = \\sqrt{n(n+2)}$, where $n$ is the number of unpaired electrons. How does the magnetic moment of neodymium atoms compare to gadolinium ions ($Gd$, atomic number 64), $Gd^{3+}$? Calculate the magnetic moments of both neodymium atoms and gadolinium ions, and justify your answer in 2-3 sentences. Note: The unit of magnetic moment is Bohr Magnetons ($\\mu B$).",
+        "key_complete": "$Gd^{3+}$ has an electron configuration of $[Xe]4f^7$, so there are 7 unpaired electrons. Nd has an electron configuration of $[Xe]4f^46s^2$, so there are 4 unpaired electrons. Since gadolinium ions have more unpaired electrons than neodymium atoms, their magnetic moment is greater. $\\mu(Nd) = \\sqrt{n(n+2)} = \\sqrt{4(4+2)} = \\sqrt{24} = 4.899\\,\\mu B$; $\\mu(Gd^{3+}) = \\sqrt{n(n+2)} = \\sqrt{7(7+2)} = \\sqrt{63} = 7.937\\,\\mu B$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly stating the number of unpaired electrons for $Nd$ (4)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating the number of unpaired electrons for $Gd^{3+}$ (7)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that $Gd^{3+}$ has a larger magnetic moment",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculated magnetic moment of a neodymium atom ($4.899\\,\\mu B$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculated magnetic moment of a gadolinium ion ($7.937\\,\\mu B$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      },
+      {
+        "part": "b",
+        "stem": "When neodymium is combined with iron and boron, it forms the alloy $Nd_2Fe_{14}B$, which is used to make some of the strongest permanent magnets. This alloy's strong magnetic properties arise from its high magnetic anisotropy, meaning that the structure of the material determines that there will be a preferred direction to magnetize the material. In crystals, the arrangement of atoms plays a major role in their properties. A crystal with high symmetry has atoms arranged in a repeating, uniform pattern, making it easier for magnetic properties to align evenly in different directions. A crystal with low symmetry, on the other hand, has a less uniform atomic arrangement, which can make the material more resistant to changes in magnetism along certain directions. From the information given, how might you characterize the symmetry of the atomic arrangement in this alloy crystal—high symmetry or low symmetry? Justify your answer in a few sentences.",
+        "key_complete": "The crystal structure (or the atomic arrangement in the alloy crystal of $Nd_2Fe_{14}B$ is likely to have low symmetry. In a less symmetric structure, the atoms may interact more strongly in certain directions, making the material more resistant to changes in properties like magnetism.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly choosing low symmetry",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct justification of how symmetry related to magnetic anisotropy (atoms interact more strongly in certain directions, making the material more resistant to changes in magnetism)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Lanthanide contraction refers to the decreasing atomic and ionic radii across the lanthanide series. How might lanthanide contraction influence the bonding and magnetic properties of the neodymium in the $Nd_2Fe_{14}B$ alloy? Note: In some cases, a smaller atomic size can allow atoms to pack more tightly, potentially enhancing bonding strength.",
+        "key_complete": "Lanthanide contraction reduces the size of neodymium atoms (smaller atomic and ionic radii), enhancing the bonding strength between neodymium and other elements like iron and boron due to the tighter packing. This stronger bonding contributes to the stability of the crystal structure, which contributes to the high magnetic anisotropy of the alloy.",
+        "key_breakdown": [
+          [
+            {
+              "key": "mentioning that Lanthanide contraction reduces the size of neodymium atoms",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "mentioning stronger bonding due to contraction and tighter packing",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "connecting stronger bonding to stability and magnetic properties of the alloy",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "The magnetic property of a $Nd_2Fe_{14}B$ magnet is influenced by temperature. At higher temperatures, the magnetism of the alloy decreases. This phenomenon is quantified by the Curie temperature ($T_C$), the temperature above which a material loses its permanent magnetic properties. $Nd_2Fe_{14}B$ has a Curie temperature of approximately 312°C. Suppose a sample of $Nd_2Fe_{14}B$ weighs 5.00 g. Calculate the amount of energy (in Joules) required to heat this sample from room temperature (25°C) to its Curie temperature, assuming the specific heat capacity of the alloy is 0.45 J/g·°C.",
+        "key_complete": "Energy required to heat the sample: $q = mc\\Delta T = 5.00\\,g\\times0.45\\,\\frac{J}{g\\cdot°C}\\times(312°C - 25°C) = 645.75\\,J$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct formula $q = mc\\Delta T$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly substituting all four values",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer (645.75 J)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Hydrogen has three naturally-occurring isotopes: protium ($^1H$), deuterium ($^2H$ or $D$), and tritium ($^3H$ or $T$). Even though these atoms have the same chemical properties, they have different masses and different physical properties.",
+    "total_point": 13,
+    "children": [
+      {
+        "part": "a",
+        "stem": "For the following sentence, circle the option that correctly completes the sentence. Isotopes have the same number of (protons / neutrons), and a different number of (protons / neutrons).",
+        "key_complete": "Isotopes have the same number of protons, and a different number of neutrons.",
+        "key_breakdown": [
+          [
+            {
+              "key": "same number of protons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "different number of neutrons",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Given the table below and the fact that hydrogen has an average atomic mass of 1.008 amu, calculate the experimentally-determined mass of $^1H$. Show all work and circle the final answer. <img alt='table (Isotope | Natural Abundance (%) | Experimentally-Determined Mass (amu)): 1H | 99.9885 | ?; 2H | 0.0115 | 2.0141; 3H | negligible | 3.0160'>",
+        "key_complete": "Average atomic mass of $^1H$ = (abundance of isotope)(isotope mass); $1.008 = (3.0160\\,amu)(0) + (2.0141\\,amu)(0.000115) + (x)(0.999885)$; $x \\approx 1.00788$ amu",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using the parameter in the table and correct setup",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculating the experimentally-determined mass of $^1H$ ($\\approx 1.00788$ amu)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Now, imagine you're conducting research on isotope separation and have collected the following data about a sample of water: the sample contains a mixture of $H_2O$ and $D_2O$ at 25°C; the vapor pressure of pure $H_2O$ at 25°C is 23.76 mmHg; the vapor pressure of pure $D_2O$ at 25°C is 22.82 mmHg, and the density of the liquid mixture is 1.052 g/cm³.",
+        "total_point": 9,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Briefly explain what makes the vapor pressure of $D_2O$ lower than $H_2O$ at the same temperature?",
+            "key_complete": "$D_2O$ molecules form stronger intermolecular forces because their heavier weight leads to less bond stretching, and these stronger interactions require more energy to overcome. This makes $D_2O$ molecules less likely to escape into the vapor phase at any given temperature. Hence, it will have a lower vapor pressure than $H_2O$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating the $D_2O$ forms strong intermolecular interaction than $H_2O$ (students do not need to mention less bond stretching)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that these strong interactions are harder to overcome",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "explaining how higher energy requirement contributes to the lower vapor pressure of $D_2O$ molecule",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "ii",
+            "stem": "Based on the density provided (1.052 g/cm³), estimate whether this sample is more enriched in deuterium compared to natural abundance. Explain your reasoning. Note: natural water has a deuterium concentration of about 0.0115 %.",
+            "key_complete": "Yes, this sample is significantly enriched compared to natural abundance. This is shown by the fact that the density (1.052 g/cm³) is much higher than regular water (1.000 g/cm³). This suggests substantial deuterium enrichment above the natural abundance of 0.0115%.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "comparing the density of the liquid mixture with that of pure $H_2O$ (1.052 g/cm³ is much higher than 1.000 g/cm³)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Given that the $\\Delta H^o_{vap}$ for $H_2O$ is 40.65 kJ mol⁻¹, and the $\\Delta H^o_{vap}$ for $D_2O$ is 41.61 kJ mol⁻¹. If the temperature is increased to 50°C, compare the absolute difference in vapor pressures between $H_2O$ and $D_2O$ with that in 25°C Note: $P_{H_2O\\,at\\,25°C} = 23.76\\,mmHg$, $P_{D_2O\\,at\\,25°C} = 22.82\\,mmHg$. Make sure you quantitatively calculate these two differences.",
+            "key_complete": "The difference in 25°C: $|P_{H_2O} - P_{D_2O}| = |23.76\\,mmHg - 22.82\\,mmHg| = 0.94\\,mmHg$. For the difference in 50°C: Using the Clausius-Clapeyron equation: $\\ln\\left(\\frac{P_2}{P_1}\\right) = \\frac{-\\Delta H^o_{vap}}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$, where $P_2$ and $T_2$ denote the final vapor pressure and temperature, and $P_1$ and $T_1$ denote values at 25°C. Use $e$ as the base to take the exponential of both sides: $\\frac{P_2}{P_1} = e^{\\frac{-\\Delta H^o_{vap}}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)}$. Hence, $P_2 = P_1 e^{\\frac{-\\Delta H^o_{vap}}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)}$. Plug in number for $H_2O$: $P_{H_2O\\,at\\,50°C} = P_{H_2O\\,at\\,25°C}\\times e^{\\left[\\frac{-40.65\\,kJ/mol}{8.314\\times10^{-3}\\,kJ/mol/K}\\left(\\frac{1}{(50+273.15)K} - \\frac{1}{(25+273.15)K}\\right)\\right]}$; $P_{H_2O\\,at\\,50°C} = 23.76\\,mmHg\\times3.556 = 84.49\\,mmHg$. Same for $D_2O$: $P_{D_2O\\,at\\,50°C} = P_{D_2O\\,at\\,25°C}\\times e^{\\left[\\frac{-41.61\\,kJ/mol}{8.314\\times10^{-3}\\,kJ/mol/K}\\left(\\frac{1}{(50+273.15)K} - \\frac{1}{(25+273.15)K}\\right)\\right]}$; $P_{D_2O\\,at\\,50°C} = 22.82\\,mmHg\\times3.664 = 83.62\\,mmHg$. So, the difference in 50°C: $|P_{H_2O} - P_{D_2O}| = |84.49\\,mmHg - 83.62\\,mmHg| = 0.87\\,mmHg$. $\\because 0.87\\,mmHg < 0.94\\,mmHg$, $\\therefore$ The absolute difference in vapor pressures between $H_2O$ and $D_2O$ is smaller in 50°C.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly calculating the difference between $P_{H_2O}$ and $P_{D_2O}$ in 25°C (0.94 mmHg)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly evoking and transforming the Clausius-Clapeyron equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the $P_{H_2O}$ value in 50°C (84.49 mmHg)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the $P_{D_2O}$ value in 50°C (83.62 mmHg)",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the difference between $P_{H_2O}$ and $P_{D_2O}$ in 50°C (0.87 mmHg)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "comparing the difference of vapor pressures in 25°C and 50°C (smaller at 50°C)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 5
+          }
+        ]
+      }
+    ]
+  }
+]

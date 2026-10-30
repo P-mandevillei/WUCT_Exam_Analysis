@@ -1,0 +1,1006 @@
+[
+  {
+    "part": "1",
+    "stem": "A $CO_2$ laser emits radiation at $\\lambda = 10.6$ μm and is commonly used for precise cutting and engraving of plastics, wood, and metals. The lasing medium is a mixture of $CO_2$, $N_2$, and $He$ gases, each playing a role in energy transfer.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Calculate the energy (in joules) of a single photon emitted at 10.6 μm. Show your work.",
+        "key_complete": "$E = h\\nu = \\frac{hc}{\\lambda} = \\frac{6.626\\times10^{-34}\\,J\\cdot s\\times2.998\\times10^{8}\\,m/s}{10.6\\times10^{-6}\\,m} = 1.874\\times10^{-20}\\,J$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct formula",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "getting the correct numerical answer $\\approx 1.9\\times10^{-20}$ J (small rounding is allowed)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Convert this energy into the unit of kJ/mol.",
+        "key_complete": "Energy per mole = Energy per photon $\\times N_A$ $= 1.874\\times10^{-20}\\,J/photon\\times6.022\\times10^{23}\\,photon/mol = 1.129\\times10^{4}$ J/mol $\\approx 11.29$ kJ/mol. Note to Graders: If the student gets the wrong value from question a, but follows the correct algorithm in this problem, still award full credit. No double jeopardy here.",
+        "key_breakdown": [
+          [
+            {
+              "key": "applying the correct conversion factor to J/mol",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly converting the J/mol value to kJ/mol",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Why is the $CO_2$ laser not classified as an electronic-transition laser? Hint: electronic-transition laser spectrum typically has a wavelength in the visible range.",
+        "key_complete": "The wavelength of $CO_2$ laser is 10.6 μm, which is greater than the wavelength of visible light (400-700 nm). According to the formula, $E = \\frac{hc}{\\lambda}$, a larger wavelength corresponds to a smaller energy transfer. Therefore, the energy transferred by $CO_2$ laser is smaller than that transferred by an electronic-transition laser, and it must operate via other transition modes between energy levels, not electronic-transfer.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct comparison between the wavelength of a $CO_2$ laser and an electronic transfer laser",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly addressing that the energy transferred by a $CO_2$ laser is smaller than that by an electronic transfer laser by connecting to the wavelength comparison, so a $CO_2$ laser must operate via another mode to transfer energy",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "$N_2$ is excited by an electrical discharge before transferring energy to $CO_2$. Given: both molecules transition through quantized vibrational modes. Explain how vibrational energy is transferred from $N_2$ to $CO_2$. Given that this energy transfer enables population inversion (a state of a system where more members are in higher, excited states than in a lower unexcited states) in $CO_2$, what must be true about the lower and higher vibrational states (both are excited states) involved in the $CO_2$ sample under these conditions, in terms of the rate of transference from each of these states to the ground state?",
+        "key_complete": "An electrical discharge excites $N_2$ molecules into a high vibrational state. Because the vibrational energy state of excited $N_2$ is nearly resonant with an upper vibrational state of $CO_2$, through collisions, $N_2$ transfers this vibrational energy to $CO_2$. This energy transfer selectively populates an excited vibrational state of $CO_2$. Since the $CO_2$ molecules populating the lower vibration state are relaxed more quickly to the ground state than the upper state molecules, the lower laser state constantly gets emptied. So, this selective pumping produces a population inversion between the excited and lower vibrational states of $CO_2$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly stating that $N_2$ is promoted to a higher vibrational state by electrical discharge",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that energy transfer takes place by $N_2$ molecules colliding with $CO_2$ molecule",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that the lower vibrational state gets emptied out much faster than the higher vibrational state, which enables population inversion",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Helium is a critical component of the $CO_2/N_2/He$ laser system. (1) How does the inclusion of helium to this system increase laser efficiency? (2) Given that gas expansion collapses population inversions, would you predict helium to have a relatively high or relatively low thermal conductivity?",
+        "key_complete": "Helium helps in two key ways: 1. $He$ atoms collide with $CO_2$ in the lower laser levels, helping them relax to the ground state more quickly and thus maintaining the population inversion. 2. $He$ has high thermal conductivity, so it removes excess heat from the gas mixture by transferring energy to the walls, preventing overheating and gas expansion. This effect can maintain the population inversion.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly stating helium helps empty lower laser levels or aids relaxation in the lower laser level",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that the high thermal conductivity of helium helps remove heat, which prevents gas expansion and population inversion from collapsing",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "During laser cutting, absorption of laser converts photon energy into heat, melting or vaporizing the material. A $CO_2$ laser delivers 200 W of optical power to a polymer that requires 350 J to melt and eject 1 cm of cut length. Assuming no energy losses, how long will it take to cut 2.0 cm? Show your calculation.",
+        "key_complete": "Given: Energy needed = 350 J/cm; Length = 2.0 cm. Total energy required: $E_{total} = 350\\,J/cm\\times2.0\\,cm = 700\\,J$. Laser power: $P = 200\\,W = 200\\,J/s$. Time: $t = \\frac{E_{total}}{P} = \\frac{700\\,J}{200\\,J/s} = 3.5\\,s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the total energy required",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct unit conversion for power",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "g",
+        "stem": "A laser pulse lasts only $5.0\\times10^{-6}$ s. If heat requires $2.0\\times10^{-4}$ s to diffuse 1 mm through the material, explain quantitatively why the laser only affects the surface and does not significantly heat deeper layers.",
+        "key_complete": "Time ratio $= \\frac{2.0\\times10^{-4}\\,s}{5.0\\times10^{-6}\\,s} = 40$. Hence, heat diffusion ($2.0\\times10^{-4}$ s) takes 40 times longer than the laser pulse ($5.0\\times10^{-6}$ s). Because the pulse is so short, the energy is deposited before heat can spread even 1 mm into the material. The result is: only the irradiated surface layer reaches a high temperature; the underlying material remains near its original temperature. Alternative answer: Depth of heat penetration: $\\frac{5.0\\times10^{-6}\\,s}{2.0\\times10^{-4}\\,s}\\times1\\,mm = 0.025\\,mm$. The depth that laser diffuses through is only 0.025 mm, a tiny fraction of 1 mm of the material. So, only the surface level is affected, and the underlying material remains near its original temperature.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the time ratio (40) between the duration which laser lasts and the time the laser takes to diffuse 1 mm through the material",
+              "point": 1
+            },
+            {
+              "key": "(alternative answer) correctly calculating the penetration depth (0.025 mm) using the laser pulse for $5.0\\times10^{-6}$ s",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly explaining, using this numerical evidence, why the laser will leave the interior of the material unaffected",
+              "point": 1
+            },
+            {
+              "key": "(alternative answer) correctly explaining, using this numerical evidence, why the laser will leave the interior of the material unaffected by comparing the penetration depth in this duration to 1 mm",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "Laser has been used to explore many physical and chemical phenomena due to its monochromaticity (emitting only one wavelength), and directionality (focusing on one direction or a small area without much spread.)",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "In the early quantum mechanics experiments, scientists had discovered that lasers carry energy. When an electron absorbs the laser's energy, it can enter its excited states from the ground state. Yet, scientists have found out that not all lasers can excite electrons, only those with a certain wavelength can promote an electron to its excited state. Explain, based on your knowledge with Bohr's model of atom and the description above, why that is the case.",
+        "key_complete": "From the description above, we know that lasers are monochromatic, meaning one laser will only carry one energy. The Bohr model of atoms has indicated that the energy of an atom is quantized, meaning an atom will only have discrete energy levels. As a result, each excited state has a fixed energy difference with the ground state. Therefore, only when the laser's energy exactly equals the energy gap between the ground state and the excited state will the electrons be promoted.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that one laser will only carry one energy by monochromaticity (or using $E = \\frac{hc}{\\lambda}$ is also fine)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating an atom will only have discrete energy levels by Bohr's model",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "connecting the previous two points and stating an atom will only be promoted when absorbing the correct laser (i.e. the energy of the laser = energy gap between energy levels)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "In this problem, we will explore the phenomenon of which lasers shine on metal plates or crystal structure. Both have wide applications in chemistry research. Assuming we have a UV laser with a wavelength of 258 nm shining on a piece of metal whose work function is given by 4.32 eV. Model this as a scenario of photoelectric effect. Will there be any photoelectrons ejected from the metal after the laser shines? If so, provide their maximum velocity. If not, explain your rationale below. (Note: 1 eV= $1.602\\times10^{-19}$ J)",
+        "key_complete": "The energy carried by the laser: $E = h\\nu = \\frac{hc}{\\lambda} = \\frac{6.626\\times10^{-34}\\,J\\cdot s\\times2.998\\times10^{8}\\,m/s}{(258\\,nm\\times10^{-9}\\,m/nm)} = 7.70\\times10^{-19}\\,J$. Work function in joules: $4.32\\,eV\\times1.602\\times10^{-19}\\,J/eV = 6.921\\times10^{-19}\\,J$. Hence the energy carried by the laser > the work function of the metal, electrons will escape. For an electron to escape, the energy it has must be greater than or equal to the workfunction of the metal. Any extra energy than the work function will be completely transferred to the kinetic energy of the photoelectron. $KE_{max} = E_{laser} - (Work\\ Function) = 7.70\\times10^{-19}\\,J - 6.921\\times10^{-19}\\,J = 7.79\\times10^{-20}\\,J$. The $KE_{max}$ can also be calculated with the classical mechanics formula: $KE_{max} = \\frac{1}{2}mv_{max}^2$. Therefore, $v_{max} = \\sqrt{\\frac{2KE_{max}}{m}} = \\sqrt{\\frac{2\\times7.79\\times10^{-20}\\,J}{9.11\\times10^{-31}\\,kg}} = 4.135\\times10^{5}\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the energy carried by the laser",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "comparing the energy of the laser and work function to get the correct conclusion that photoelectrons will escape",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly obtaining the maximum kinetic energy of the photoelectrons",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly obtaining the maximum velocity of the photoelectrons",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "Other than exciting hydrogen atoms and inducing photoelectric effects, lasers are a good tool to study crystal structure. One example of this application is X-Ray Diffraction (XRD). For this question, we will explore how XRD works via one of its fundamental principles. Imagine you have a single crystal with uniform distance $l$ between each layer, as shown below. <img alt='two parallel horizontal rows of atoms (crystal layers) separated by distance l; two parallel incident rays come in from the upper left at angle θ to the layer and reflect off atoms at angle θ toward the upper right; dashed lines from the lower-layer reflection point perpendicular to the incident and reflected rays mark segments labeled A (left) and C (right)'> Each incident beam of laser is forming an angle θ with the crystal's layer. This angle is equivalent to the angle that the reflective beams form with the crystal's layer. Given this information and $l$, find an expression of $A$ (the dashed line on the left labeled above) in terms of $l$. The dashed lines are perpendicular to the rays.",
+        "key_complete": "<img alt='the same diffraction diagram annotated in blue: angle φ between each dashed line and the layer, angles 1 and 2 between the dashed lines and the vertical spacing l, and l marked as the vertical distance between layers'> As shown in the diagram, since the dashed line is perpendicular to the beam, by the corresponding angle theorem, $\\theta + \\phi = 90°$. $l$ is perpendicular to the layer by nature, hence $\\phi + angle\\,1 = \\phi + angle\\,2 = 90°$. From here, we are able to know that $angle\\,1 = angle\\,2 = \\theta$. Using trigonometry, we know that $\\cos\\theta = \\frac{A}{l}$, so $A = l\\cos\\theta$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying the relationship $angle\\,1 = angle\\,2 = \\theta$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly expressing $A$ in terms of $l$ ($A = l\\cos\\theta$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "The diagram above is exemplary for explaining Bragg's law, which states the crystal structure detection is related how rays interfere with one another. Bragg's law is given by: $n\\lambda = 2l\\sin\\theta$ where $n$ is the order of diffraction, while $l$ is the spacing of the crystal. Note that $n$ belongs to positive integers, which will give us the constructive interference possibility. Using this information and your knowledge about interference, write the Bragg's Law formula in the destructive interference case in terms of $n$.",
+        "key_complete": "For a typical destructive interference to occur, the distance $d$ between two identical waves must be equal to half of the wavelength of the wave. To generalize to each diffraction order, that is: $d = (n - \\frac{1}{2})\\lambda$, where $n$ is a positive integer. The $d$ in the expression above is equivalent to the right hand side of the expression in our case, which characterizes the distance between two beams of rays in the crystal. If we plug in the expression of $(n + \\frac{1}{2})\\lambda$ to the left side, we will obtain the destructive interference expression: $(n + \\frac{1}{2})\\lambda = 2l\\sin\\theta$, where $n$ is a positive integer.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly giving the destructive interference condition",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly deriving the destructive condition for Bragg's law",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Given a beam of X-ray with a wavelength of 5 nm, and it was shined on the crystal with an angle of 30 degrees with respect to the surface. Assuming the diffraction order is 2, and constructively interfering. Calculate the spacing of this single crystal (report in meters).",
+        "key_complete": "Evoking the Bragg's law $n\\lambda = 2l\\sin\\theta$. Plugging in every parameter given: $2\\times5\\,nm\\times10^{-9}\\,\\frac{m}{nm} = 2\\times l\\times\\sin(30\\,degrees)$; $l = \\frac{2\\times5\\,nm\\times10^{-9}\\,\\frac{m}{nm}}{2\\times\\sin(30\\,degrees)} = \\frac{10\\times10^{-9}\\,m}{2\\times\\frac{1}{2}} = 10\\times10^{-9}\\,m$ or $1\\times10^{-8}\\,m$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using the Bragg's law formula",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct algebra and the correct spacing in the crystal derived",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Given there is a new beam of the X-ray with the different wavelength but shine on another crystal with an angle of 25°. The spacing of this crystal is given as $2\\times10^{-8}$ m. From the detector, we know that shining on the crystal with this angle gives second order constructive interference. Based on this information, find the wavelength of the ray and the new angle that will give first-order constructive interference on this crystal under the same wavelength.",
+        "key_complete": "For constructive interference, we can evoke the equation of Bragg's law: $n\\lambda = 2l\\sin\\theta$. We have a second order constructive interference when $\\theta = 25°$. So, $n = 2$. Plugging in the quantities: $2\\lambda = 2l\\sin\\theta$. Thus, $\\lambda = l\\sin\\theta = 2\\times10^{-8}\\,m\\times\\sin(25°) = 8.452\\times10^{-9}\\,m \\equiv 8.452\\,nm$. For an angle that will give the first-order constructive interference on this crystal: Using the same formula: $n\\lambda = 2l\\sin\\theta$, $n = 1$; $\\sin\\theta = \\frac{n\\lambda}{2l}$. Plugging in every quantities we have: $\\sin\\theta = \\frac{1\\times8.452\\times10^{-9}\\,m}{2\\times2\\times10^{-8}\\,m} = 0.2113$; $\\theta = \\sin^{-1}(0.2113) = 12.20°$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using Bragg's law and plugging in the correct numbers",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "finding the correct wavelength of the X-ray",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "using the Bragg's law again and plugging in the correct wavelengths",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "finding the correct angle that will give first-order constructive interference in this case",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "In the 1970s and 80s, physicists learned how to use lasers to cool atoms to temperatures just barely above absolute zero. This method, called laser cooling, works by using beams of photons. For this question, consider a beam of sodium atoms moving in the positive $x$ direction with an average speed ($v_x = 300$ m/s). These atoms are targeted by two counter-propogating laser beams, each turned near the sodium D2 transition, exciting an electronic transition with a natural linewidth of $T = 6.2\\times10^{7}\\,s^{-1}$. The mass of a sodium atom is $3.82\\times10^{-26}$ kg and the wavelength associated with the photon in this transition is 589.0 nm.",
+    "total_point": 14,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Calculate the momentum and recoil velocity of a singular photon absorbed by a sodium atom in this case. Hint: Recoil velocity represents the change in velocity in a single photon-atom interaction.",
+        "key_complete": "Momentum of the photon: $p = \\frac{h}{\\lambda} = \\frac{(6.626\\times10^{-34})\\,Js}{(589\\times10^{-9})\\,m} = (1.125\\times10^{-27})$ kg·m/s. Since recoil velocity comes from single photon-atom interactions, the momentum of the photon-$Na$ atom system will be conserved in the interaction. The change in the momentum of sodium atoms is the same as the momentum of the photons. Hence, Recoil velocity of the photon: $\\Delta p_{Na} = p_{photon} = mv_r$; $(1.125\\times10^{-27})\\,kg\\cdot m/s = (3.82\\times10^{-26})\\,kg\\times(v_r)$; $v_r = \\frac{(1.125\\times10^{-27})\\,kg\\,m/s}{(3.82\\times10^{-26})\\,kg} = 0.02945\\,m/s \\equiv (2.945\\times10^{-2})\\,m/s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the momentum of a single photon",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "recognizing the momentum of a single photon will be conserved in the calculation of the recoil velocity of the sodium atoms",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct final answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "When a sodium atom absorbs a photon from the beam moving in the opposite direction of its motion, it experiences a Doppler shift. The laser source frequency in this experiment is $f_L = f_0 + \\Delta f$ and $f_0 = c/\\lambda_0$. $f_0$ is defined as the rest frequency of the atom, and $\\Delta f$ is the laser detuning to account for the atom's speed. Derive an expression in terms of $\\Delta f$, $\\lambda_0$, and $v_x$ for the effective detuning (frequency mismatch that the atom experiences while in motion) of the laser frequency in the atom's rest frame. Hint: In your derivation, assume $\\Delta f$ is much smaller than $f_0$ in certain steps. Given: for general Doppler shift, $f' = f_L\\times(1 + \\frac{v}{c})$.",
+        "key_complete": "For general Doppler shift seen by the atom: $f' = f_L\\times(1 + \\frac{v}{c})$; $f' = (f_0 + \\Delta f)\\times(1 + \\frac{v}{c})$; $f' = (f_0 + \\Delta f) + (f_0 + \\Delta f)(\\frac{v}{c})$; $\\delta_{eff} = f' - f_0$ $= [(f_0 + \\Delta f) + (f_0 + \\Delta f)(\\frac{v}{c})] - f_0$ $= \\Delta f + (f_0 + \\Delta f)(\\frac{v}{c})$. Using the approximation: $\\Delta f$ is negligible compared to $f_0$: $= \\Delta f + (f_0)(\\frac{v}{c})$ $= \\Delta f + \\frac{v}{\\lambda_0}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly substituting the laser source frequency with the definition given in the prompt",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "applying the correct formula for calculating the effective detuning of the laser frequency",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "applying the approximation that $\\Delta v$ is negligible compared to $v_0$ in the right step",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "arriving at the final expression",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "c",
+        "stem": "If the laser is detuned below resonance ($\\Delta f < 0$), explain qualitatively how this leads to Doppler cooling.",
+        "key_complete": "When the laser is detuned below resonance, only the atoms that move toward with the laser experience a Doppler shift that brings the frequency of the photon up to the resonance frequency. (Key concept 1) In turn, this brings light into resonance for these atoms, making the atoms to preferentially absorb photons opposing their moving directions. This absorption will transfer momentum opposing the moving direction of the atoms to them, acting as atomic friction and slow down the atoms' motions. (Key concept 2) As this process repeats over and over again, the atoms continue to slow down more, gradually decreasing their kinetic energy until nears zero. (Key concept 3)",
+        "key_breakdown": [
+          [
+            {
+              "key": "Key concept 1: only the atoms moving toward the laser experience a Doppler shift that brings the frequency of the photon up to the resonance frequency",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key concept 2: this interaction with the laser will lead to a preferential absorption of a type of photon by atoms; this type of photon will transfer momentum opposing the moving direction of atoms to them",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "Key concept 3: this process of resonance and absorption will happen repeatedly until the kinetic energy of the atom reaches near-zero level",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Calculate the minimum achievable temperature for the atom in this setup using the formula: $T_D = \\frac{\\hbar T}{2k_B}$, where $T$ is the natural linewidth for the electronic transition. $k_B = (1.38\\times10^{-23})$ J/K and $\\hbar = \\frac{h}{2\\pi}$",
+        "key_complete": "$\\hbar = \\frac{h}{2\\pi} = \\frac{6.626\\times10^{-34}\\,J\\cdot s}{2\\pi} = 1.055\\times10^{-34}\\,J\\cdot s$; $T_D = \\frac{1.05454718\\times10^{-34}\\,J\\cdot s\\times6.2\\times10^{7}\\,s^{-1}}{2\\times1.380649\\times10^{-23}\\,J/K} = \\frac{6.53257\\times10^{-27}\\,J}{2.761298\\times10^{-23}\\,\\frac{J}{K}} = (2.367\\times10^{-4})\\,K \\equiv 237$ μK",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating $\\hbar$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculating $T_D$ using the given formula",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Estimate the number of photon scattering events required to slow a sodium atom from 300 m/s to 1 m/s (Assume that every photon-atom interaction slows the atom's velocity by one recoil velocity). If you did not get an answer from previous part, use 0.05 m/s as your recoil velocity, please note that this number is not the right answer for the previous question.",
+        "key_complete": "$\\Delta v = v_i - v_f = 300 - 1 = 299\\,\\frac{m}{s}$; $N = \\frac{\\Delta v}{v_r} = \\frac{299\\,m/s}{0.0294494624\\,m/s} = 10152$ scattering events $\\equiv (1.015\\times10^{4})$ scattering events. Alternative: $\\Delta v = v_i - v_f = 300 - 1 = 299\\,\\frac{m}{s}$; $N = \\frac{\\Delta v}{v_r} = \\frac{299\\,m/s}{0.05\\,m/s} = 5980$ scattering events $\\equiv (5.98\\times10^{3})$ scattering events. Note to graders: the 0.05 condition shall only be used when the student failed to solve part a (i.e. leave it blank). If they solved part a incorrectly and used the incorrect answer to calculate $N$, and did the computation right, award full credit here as well. However, if a math error occurs when calculating the number of scattering events, no point may be given here.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the $\\Delta v$ value (299 m/s)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculating the scattering events needed based on the previous answer (10152 with the recoil velocity from part a, or using the student's own part a answer)",
+              "point": 1
+            },
+            {
+              "key": "correctly calculating the scattering events needed based on the given condition (5980 with 0.05 m/s, only when part a was left blank)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Tunable Diode Laser Absorption Spectroscopy is an incredibly useful technique for analyzing molecular structures. The technique works by focusing a monochromatic laser in order to eject photons from the atom. Suppose a group of researchers wanted to determine the first ionization energy ($IE_1$) of a newly discovered element Washunium ($Z = 42$) using the method described above. Note: This atom is NOT isoelectronic with Molybdenum ($Mo$), but you can treat it as an element on the periodic table following the normal electron configuration trend.",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The researchers obtained a value of $IE_1 = 484.3$ kJ/mol for Washunium. Determine the atom's effective nuclear charge ($Z_{eff}$). Hint: A formula that may be useful is this: $IE_1 = R_H(\\frac{Z_{eff}^2}{n^2})$, where $R_H = 1312$ kJ/mol.",
+        "key_complete": "From this formula, we can rearrange to obtain: $Z_{eff} = \\sqrt{\\frac{IE_1}{R_H}\\times n^2}$. For this element, by treating it as an element on the periodic table, it will have an electron configuration with $5s^1$, this will also be the first electron that will be ionized. Hence, the principle quantum number for the valence shell is $n = 5$ for Washunium. Plugging in all numbers: $Z_{eff} = \\sqrt{\\frac{484.3\\,kJ/mol}{1312\\,kJ/mol}\\times5^2} = 3.038$",
+        "key_breakdown": [
+          [
+            {
+              "key": "explicitly obtaining the expression for $Z_{eff}$ by manipulating the equation for $IE_1$ provided in Hints",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating the principle quantum number for the valence shell of Washunium is $n = 5$ (the argument that element with $Z = 42$ is located at the fifth period of the table is also acceptable)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "obtaining the correct $Z_{eff}$ for Washunium",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Denote Washunium as $Wu$. Write out the electron configuration for $Wu^{3+}$.",
+        "key_complete": "$[Kr]4d^3$ OR $1s^22s^22p^63s^23p^63d^{10}4s^24p^64d^3$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct electron configuration ($[Kr]4d^3$ or $1s^22s^22p^63s^23p^63d^{10}4s^24p^64d^3$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 1
+      },
+      {
+        "part": "c",
+        "stem": "Draw the Lewis structure for Washunium Dioxide and write down the oxidation number for $Wu$ in this molecule.",
+        "key_complete": "<img alt='Lewis structure of WuO2: Wu as the central atom with no lone pairs, connected to two O atoms by double bonds, each O carrying two lone pairs (bent arrangement)'> Oxidation number of $Wu$: +4",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly placing $Wu$ as the center atom, and two oxygen atoms are the ones being connected to",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "connecting $Wu$ with oxygen atoms using two double bonds",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly putting correct number of lone pair electrons on $O$ atoms and having no lone pair on the $Wu$ atom",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly writing the oxidation number of $Wu$ (+4) in this molecule",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "d",
+        "stem": "Suppose the group wanted to test the catalytic properties of and proposed the following experiment: $WuO_2^- + Br_2 \\leftrightarrow WuBr_2^- + O_2$ (fast); $WuBr_2^- + Br_2 \\to WuBr_4^-$ (slow). Define: $k_1$ is the rate constant for the forward reaction of $WuO_2^- + Br_2 \\leftrightarrow WuBr_2^- + O_2$, and $k_{-1}$ is the rate constant for the backward reaction of this formula. $k_2$ is the rate constant for the rate-limiting reaction. Prove that the rate law for this reaction is $rate = k\\times\\frac{[WuO_2^-][Br_2]^2}{[O_2]}$. Explicitly write out what $k$ in this expression is equivalent to. Hint: Fast reaction is reversible, meaning it establishes an equilibrium in both forward and reverse reaction.",
+        "key_complete": "Based on the slow reaction, the rate law of this reaction will be: $rate = k_2[WuBr_2^-][Br_2]$. However, $WuBr_2^-$ is a reaction intermediate, which is being generated in the fast step. Therefore, we can use the fact that fast reaction is reversible (i.e. quasi-equilibrium) to replace it with the initial reactant. By quasi-equilibrium of the fast-reaction, we have: $k_1[WuO_2^-][Br_2] = k_{-1}[WuBr_2^-][O_2]$. So, $[WuBr_2^-] = \\frac{k_1}{k_{-1}}\\times\\frac{[WuO_2^-][Br_2]}{[O_2]}$. If we replace to the original rate law of this reaction, we will have: $rate = k_2\\times\\frac{k_1}{k_{-1}}\\times\\frac{[WuO_2^-][Br_2]}{[O_2]}\\times[Br_2]$. Which will just be, $rate = k_2\\times\\frac{k_1}{k_{-1}}\\times\\frac{[WuO_2^-][Br_2]^2}{[O_2]}$. This is consistent with the expression proposed, with $k \\equiv \\frac{k_2 k_1}{k_{-1}}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly getting the rate law of the reaction using the slow reaction",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly getting the expression of $[WuBr_2^-]$ using the reactant of the fast reaction by using the quasi-equilibrium approximation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "arriving at the proposed rate expression in the prompt",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly and explicitly stating what $k$ in the proposed expression is composed of ($k = \\frac{k_2 k_1}{k_{-1}}$)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Consider the following table: <img alt='table of initial rate data. Experiment 1: [WuO_2^-] = 0.10 M, [Br_2] = 0.10 M, [O_2] = 0.10 M, initial rate 2.0×10^-4 M/s; Experiment 2: 0.20, 0.10, 0.10, 4.0×10^-4; Experiment 3: 0.10, 0.20, 0.10, 8.0×10^-4; Experiment 4: 0.10, 0.10, 0.20, 1.0×10^-4'> Find out the order of $WuO_2^-$, $Br_2$, and $O_2$ in this reaction using the information from the table above.",
+        "key_complete": "For $WuO_2^-$, look at the first two experiments, if we divide the second experiment by the first experiment, we will find out that as $WuO_2^-$ doubles while other two species remain unchanged, the initial reaction rate also doubles. Therefore, the order of $WuO_2^-$ is one in this reaction. For $Br_2$, look at the first and the third experiment, if we divide the third experiment by the first experiment, we will find out that as $Br_2$ doubles while other two species remain unchanged, the initial reaction rate quadruples. Therefore, the order of $Br_2$ is two in this reaction. For $O_2$, look at the first and the fourth experiment, if we divide the fourth experiment by the first experiment, we will find out that as $O_2$ doubles while other two species remain unchanged, the initial reaction rate is halved. Therefore, the order of $O_2$ is -1 in this reaction. Note: quantitative calculation is not necessary.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct order of $WuO_2^-$ (one) with correct explanation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct order of $Br_2$ (two) with correct explanation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct order of $O_2$ (-1) with correct explanation",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "By observing the table, we see the reaction rate drops when the concentration of oxygen increases. Does this change conform to the reaction scheme proposed? Explain briefly.",
+        "key_complete": "Yes, this change conforms to the reaction scheme proposed. From the reaction scheme, $O_2$ is a reaction intermediate that is being generated from the fast reaction step. Because the fast reaction step is a reversible step, $O_2$ molecule generated will constantly collide with the $WuBr_2^-$ that is also being generated in the forward reaction, generating more starting material $WuO_2^-$ and $Br_2$. However, $WuBr_2^-$ is a key intermediate to start the slow reaction and generate the product desired. If more oxygen is present, this species will constantly get consumed and lead to a slow product formation step and slow down the entire reaction.",
+        "key_breakdown": [
+          [
+            {
+              "key": "explaining $O_2$ molecule will collide with the $WuBr_2^-$ molecule",
+              "point": 1
+            },
+            {
+              "key": "using Le Chatelier's principle saying that the equilibrium will shift to the left",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly explaining that $WuBr_2^-$ is an important intermediate that is present in the slow reaction, and consuming it represents slowing down the product formation",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Excimer lasers are a special type of ultraviolet laser used in delicate surgeries, such as LASIK eye surgery. The word excimer comes from excited dimer–a short-lived molecule formed when two atoms bond only in an excited electronic state. One of the most common excimer lasers uses argon and fluorine gas to form $ArF^*$, which emits ultraviolet light at 193 nm when it transitions from its excited bound state to a dissociative ground state. Given that the energy of a photon for light of 193 nm is 6.4 eV.",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Calculate the energy difference between n = 2 and n = 5 levels of hydrogen using Bohr model.",
+        "key_complete": "Using Bohr model: $\\Delta E = 13.6(\\frac{1}{n_i^2} - \\frac{1}{n_f^2})\\,eV$. Plug in $n_i = 2$ and $n_f = 5$: $\\Delta E = 13.6(\\frac{1}{2^2} - \\frac{1}{5^2})\\,eV \\approx 2.86\\,eV$",
+        "key_breakdown": [
+          [
+            {
+              "key": "plugging in the correct $n_i$ and $n_f$ and using the correct Bohr model formula",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly obtaining $\\Delta E$ (≈ 2.86 eV)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Determine if the $ArF^*$ molecule can excite a transition in hydrogen from $n = 2$ to $n = 5$.",
+        "key_complete": "No. Hydrogen transitions require a photon with energy matching the exact energy gap. (Key concept 1) Since 6.4 eV is not equal to 2.9 eV, $ArF^*$ cannot excite a transition from $n = 2$ to $n = 5$.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly stating that the transition between states can only happen if the photon's energy is matching",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating $ArF^*$ does not have an energy matching with $n = 2$ to $n = 5$ transition, so this transition will not occur",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Under thermal equilibrium, most atoms in a gas are in the ground state rather than an excited state. This can be quantified using the Boltzmann distribution: $\\frac{N_{excited}}{N_{ground}} = e^{\\frac{-E}{k_BT}}$ Where: $k_B = 8.617\\times10^{-5}$ eV/K; $E$ = the energy difference between the ground and excited states (in eV); $T$ = temperature in Kelvin (K)",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Using the formula above, calculate the ratio $\\frac{N_{excited}}{N_{ground}}$ for a gas with a 1 eV energy gap at 300 K.",
+            "key_complete": "$\\frac{N_{excited}}{N_{ground}} = e^{\\frac{-E}{k_BT}}$. For energy gap of 1 eV, $E = 1$ eV, and $T = 300$ K. $\\frac{N_{excited}}{N_{ground}} = e^{\\frac{-1\\,eV}{8.617\\times10^{-5}\\,eV/K\\times300\\,K}} = 1.59\\times10^{-17}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "plugging in the correct number",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the final ratio ($1.59\\times10^{-17}$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Based on your calculation, explain why population inversion cannot occur spontaneously in a normal gas at room temperature.",
+            "key_complete": "At around room temperature (300 K), only about a fraction of $10^{-17}$ of the total atoms are excited. This means the ground state population is much more than the excited-state population. Population inversion requires $N_{excited} > N_{ground}$, which is impossible under thermal equilibrium at room temperature.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "pointing out the small fraction of excited atoms compared to the total population",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating the necessary condition for population inversion ($N_{excited} > N_{ground}$), and why it is impossible under this temperature",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Now suppose you want to achieve population inversion for a system with the same 1 eV energy gap at 300 K. Calculate the minimum fraction of atoms that must be excited ($\\frac{N_{excited}}{N_{excited}+N_{ground}}$) to achieve inversion.",
+            "key_complete": "For the population inversion to be achieved, the atoms being excited must at least equal to the atom in the ground state. $N_{excited} = N_{ground}$. Thus the excited fraction is: $\\frac{N_{excited}}{N_{excited}+N_{ground}} = \\frac{1}{1+1} = \\frac{1}{2} \\equiv 0.5$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "recognizing the minimum requirement of the number of atoms for population inversion ($N_{excited} = N_{ground}$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final ratio (0.5)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Excimer lasers are used in LASIK surgery to precisely remove corneal tissue. The laser does not rely on heating; instead, it breaks molecular bonds directly through high-energy UV photons. Organic molecules in the cornea include proteins, lipids, and polysaccharides with $C-C$, $C-N$, and $C-O$ bonds. The cornea contains water (~75% by mass). Water can absorb UV light and undergo photodissociation, as shown by the following equation: $H_2O + photon \\to OH^- + H^+$ ($\\Delta H_{rxn} = 460\\,kJ/mol$). Given that the energy of one mole of 193 nm photon is ~620 kJ. Given that $C-C$ bonds in tissue have a bond dissociation energy of 350 kJ/mol, calculate the number of photons required for each dissociation to occur and discuss how the difference in photon requirements when breaking water demonstrates selectivity of tissue ablation in the presence of water.",
+        "key_complete": "$C-C$ bond energy = 350 kJ/mol; Photon energy = 620 kJ/mol. Energy ratio: $\\frac{350\\,kJ/mol}{620\\,kJ/mol} \\approx 0.56$. Water photodissociation enthalpy = 460 kJ/mol. Energy Ratio: $\\frac{460\\,kJ/mol}{620\\,kJ/mol} \\approx 0.74$. Comparing the energy ratio: $0.56 < 0.74$. Selectivity explanation: Both water and $C-C$ bonds can be broken by a single photon, but $C-C$ bonds typically absorb 193 nm light more strongly than water because the energy ratio between the photon energy and its dissociation energy is smaller than the ratio between photon energy and water dissociation enthalpy. Since absorbed photons break bonds directly, excimer lasers remove organic tissue very selectively and with minimal heating of surrounding water.",
+        "key_breakdown": [
+          [
+            {
+              "key": "calculating the energy ratio between the photon energy and that of the $C-C$ bond (≈ 0.56)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculating the energy ratio between the photon energy and the water dissociation enthalpy (≈ 0.74)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "comparing energy ratio $\\frac{photon\\ energy}{C-C\\ bond\\ dissociation\\ energy}$ and $\\frac{photon\\ energy}{water\\ dissociation\\ enthalpy}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly explaining the selectivity using the different energy requirements in breaking different bonds",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "Consider the fact that proteins contain both $C-C$ and $C-N$ bonds. If a corneal protein has a 2:1 ratio of $C-C$ to $C-N$ bonds, calculate the average number of photons needed to break one mole of protein bonds by assuming 100% absorption (Given: $C-N$ bonds typically have a bond dissociation energy of 305 kJ/mol).",
+        "key_complete": "Protein bond ratio: 2 $C-C$ bonds for every 1 $C-N$ bond. Given $C-N$ bond energy = 305 kJ/mol. Thus average bond energy $= \\frac{2\\times350\\,kJ/mol + 1\\times305\\,kJ/mol}{3} = 335\\,kJ/mol$. Energy ratio: $\\frac{335\\,kJ/mol}{620\\,kJ/mol} \\approx 0.54$. Photons needed: $0.54\\,mol\\times6.023\\times10^{23}\\,photons/mol = 3.254\\times10^{23}\\,photons$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct average energy (335 kJ/mol)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "calculating the correct photon needed to break protein bonds ($3.254\\times10^{23}$ photons)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Explain quantitatively why UV photons cleave bonds directly rather than causing bulk heating. Hint: Thermal energy at room temperature is equivalent to $k_BT$.",
+        "key_complete": "Thermal energy at room temperature: $E_{thermal} = k_BT = 8.617\\times10^{-5}\\,eV/K\\times298\\,K = 2.57\\times10^{-2}\\,eV$. 193 nm photon energy ≈ 620 kJ/mol = 6.4 eV. Typical $C-C$ and $C-N$ bond energies ≈ 350 kJ/mol ≈ 3.5 - 4 eV. $6.4\\,eV > 4\\,eV > 2.57\\times10^{-2}\\,eV$. Because a single UV photon carries more energy than the energy needed to break a bond—and massively exceeds thermal energy—absorption immediately causes bond breaking rather than random vibrational heating. Only the molecules that absorb photons break, so ablation is precise and localized rather than a bulk temperature rise.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the thermal energy at room temperature",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct numerical comparison and explanation of direct photochemical bond breaking rather than heating",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "In chemistry, one of the useful applications of lasers is to trigger chemical reactions. In this question, we will learn a series of laser-induced reactions, called photochemical reaction in chemistry",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "One of the most common types of the laser-induced reaction is the photobreakdown of ozone. This reaction is problematic to our environment because it is constantly compromising our ozone layer, which protects us from excessive UV radiation from the sun. Fill in the blank for the following reaction. $O_3 \\xrightarrow{(\\quad)} (\\quad) + O$",
+        "key_complete": "$O_3 \\xrightarrow{(h\\nu)} (O_2) + O$",
+        "key_breakdown": [
+          [
+            {
+              "key": "filling in UV radiation or $h\\nu$ on top of the arrow",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "filling in $O_2$ in the second blank",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "Draw the Lewis structure for ozone molecules. Please include any resonance structures and charges, if applicable.",
+        "key_complete": "<img alt='two resonance structures of ozone connected by a double-headed arrow: in each, the central O carries a formal + charge and one lone pair, with a double bond to one terminal O (two lone pairs) and a single bond to the other terminal O (three lone pairs, formal − charge); the two structures have the double and single bonds swapped'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "drawing the correct Lewis structure for one ozone molecule (with charges on the correct oxygen atoms)",
+              "point": 1
+            },
+            {
+              "key": "Lewis structure with charges placed on the wrong oxygen atom",
+              "point": 0
+            }
+          ],
+          [
+            {
+              "key": "including the resonance structure",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "Assume one-to-one correspondence, that is one photon of the laser will break one $O-O$ bond in ozone molecules. Data shows that the wavelength of the photon breaking one $O-O$ is 325 nm. What is the bonding energy of this $O-O$ bond (write it in terms of kJ/mol)?",
+        "key_complete": "Energy of one photon breaking the bond: $E = h\\nu = h\\frac{c}{\\lambda} = 6.626\\times10^{-34}\\,J\\cdot s\\times\\frac{2.998\\times10^{8}\\,m/s}{325\\times10^{-9}\\,m} = 6.11\\times10^{-19}\\,J$. There is $6.023\\times10^{23}$ molecules of ozone in one mole of ozone to be photodissociated. $E_{breaking\\ down\\ 1\\ mole} = 6.11\\times10^{-19}\\,J\\times6.023\\times10^{23}\\,molecules/mol = 3.681\\times10^{5}\\,J/mol$; $E_{breaking\\ down\\ 1\\ mole} = 3.681\\times10^{5}\\,J/mol = 368.1\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly calculating the energy of an individual photon",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly calculating the amount of energy needed to break the $O-O$ bond in 1 mol of ozone molecule",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct unit conversion to the desired unit",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Lasers can also induce transformation from a starting material to a product that has a completely different shape and chemical identity. By absorbing light that has a wavelength of 250 nm, trans-butadiene can be converted to cis-butadiene. This reaction is called phototransformation. Without doing any calculation, which isomer in this reaction is more stable? Why?",
+        "key_complete": "The trans-isomer will be more stable than the cis-isomer. Because shining light on the molecule is effectively providing energy for it to transform to another isomer. Therefore, the trans-isomer has a lower energy compared to the cis-butadiene. Therefore, the trans-isomer will be more energetically stable.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying the stable isomer (trans) with some kind of justification",
+              "point": 1
+            },
+            {
+              "key": "correctly identifying the stable isomer with no justification",
+              "point": 0
+            },
+            {
+              "key": "identifying the wrong answer",
+              "point": 0
+            }
+          ],
+          [
+            {
+              "key": "correctly connecting light to energy",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that the trans- isomer is in a lower energy state and associate this fact with stability",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "e",
+        "stem": "Researchers are monitoring this conversion from trans- to cis-butadiene using UV-Vis spectroscopy. They placed a sample of trans-butadiene into a cuvette and they shined a beam of UV light ($\\lambda = 250\\,nm$) onto the sample. Here is the data they obtained: <img alt='table of time since experiment begins (s) vs absorbance: 0 s, 1.20; 30 s, 0.95; 60 s, 0.76; 90 s, 0.57'> Based on this data, what can you comment on the absorbance of UV light for the cis-isomer compared to trans-?",
+        "key_complete": "The absorbance of UV light is lower for the cis-butadiene compared to trans-butadiene. As we shine 250 nm-UV light onto the sample, the trans-butadiene will start to isomerize into cis-butadiene. As a result, as time elapses, the concentration of cis-butadiene in the sample will increase. However, we spot a decrease in the absorbance of UV light in the sample. Thus, this set of data tells us that the cis-isomer has a lower absorbance to the UV light compared to the trans-isomer.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly identifying that the cis-isomer will have a lower absorbance to UV light with some kind of justification",
+              "point": 1
+            },
+            {
+              "key": "correctly identifying that the cis-isomer will have a lower absorbance to UV light but with no explanation",
+              "point": 0
+            },
+            {
+              "key": "identifying the wrong answer",
+              "point": 0
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that the concentration of cis-isomer in the sample will increase as time elapses",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly connecting the idea of increasing concentration in cis-isomer with the decrease in UV absorbance",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "f",
+        "stem": "Next, the scientist wants to determine the quantum yield for cis-butadiene. To do this, they need to first find what is the concentration of the cis-isomer in the sample tested. Assuming at $t = 120$ s, the absorbance of sample to UV light is 0.49, the cuvette that the scientists use is 1.00 cm in length.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Find the concentration of cis-butadiene at this moment. (Note: At $t = 120$ s, the photoisomerization reaction is considered to be completed.) A useful formula to use here will be Beer-Lambert Law: $A = \\varepsilon lc$ where $A$ is the absorbance, $\\varepsilon$ is the molar absorptivity ($\\varepsilon = 12000\\,\\frac{L}{mol\\cdot cm}$ for cis-butadiene), $l$ is the path length that the light travels.",
+            "key_complete": "For this question, we know the absorbance is 0.49 at $t = 120\\,s$, $l$ will be the length of cuvette, so when we plug in numbers into Beer-Lambert law, we obtained: $c = \\frac{A}{\\varepsilon l} = \\frac{0.49}{12000\\,\\frac{L}{mol\\cdot cm}\\times1\\,cm} = 4.083\\times10^{-5}\\,\\frac{mol}{L} = 4.083\\times10^{-5}\\,M$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "using Beer-Lambert law",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "obtaining the correct answer ($4.083\\times10^{-5}$ M)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Knowing the concentration of the cis-butadiene and that the capacity of cuvette is 10 mL, given that scientists use $5.89\\times10^{17}$ photons to perform this reaction. Calculate the quantum yield for this reaction using the formula below: Quantum yield Φ is defined as: $\\Phi = \\frac{number\\ of\\ molecules\\ that\\ go\\ through\\ the\\ reaction}{number\\ of\\ photons\\ absorbed}$. Since we assume the reaction has gone to completion after 120s, the number of molecules that is generated is equal to the number of molecules going through the reaction. If you have not get an answer from previous question, use $5\\times10^{-5}\\,M$ to proceed.",
+            "key_complete": "To calculate number of molecules, we calculate the number of moles first: $n = c\\times V = 5\\times10^{-5}\\,M\\times10\\,mL\\times10^{-3}\\,L/mL = 5\\times10^{-7}\\,mol$. We know $1\\,mol = 6.022\\times10^{23}\\,molecules$. # of molecule generated = # of molecules going through reaction $= n\\times N_A = 4.083\\times10^{-7}\\,mol\\times6.022\\times10^{23}\\,molecules/mol = 2.459\\times10^{17}\\,molecules$. Quantum Yield $\\Phi = \\frac{number\\ of\\ molecules\\ that\\ go\\ through\\ the\\ reaction}{number\\ of\\ photons\\ absorbed} = \\frac{2.459\\times10^{17}\\,molecules}{5.89\\times10^{17}\\,photons} = 0.417$. Alternative route for those who did not get an answer from (f) (i): To calculate number of molecules, we calculate the number of moles first: $n = c\\times V = 5\\times10^{-5}\\,M\\times10\\,mL\\times10^{-3}\\,L/mL = 5\\times10^{-7}\\,mol$. We know $1\\,mol = 6.022\\times10^{23}\\,molecules$. # of molecule generated = # of molecules going through reaction $= n\\times N_A = 5\\times10^{-7}\\,mol\\times6.022\\times10^{23}\\,molecules/mol = 3.011\\times10^{17}\\,molecules$. Quantum Yield $\\Phi = \\frac{3.011\\times10^{17}\\,molecules}{5.89\\times10^{17}\\,photons} = 0.511$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly calculating the number of moles of product within the cuvette ($4.083\\times10^{-7}$ mol, or $5\\times10^{-7}$ mol via the alternative route)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly calculating the number of molecules within the cuvette, and equating that to the molecules going through the reaction using completeness conditions in the prompt ($2.459\\times10^{17}$, or $3.011\\times10^{17}$ via the alternative route)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "using the quantum yield formula provided to obtain the correct quantum yield (0.417, or 0.511 via the alternative route)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  }
+]

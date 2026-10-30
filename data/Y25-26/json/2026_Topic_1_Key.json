@@ -1,0 +1,1078 @@
+[
+  {
+    "part": "1",
+    "stem": "An athlete wants to work on his arm strength, and goes to a weight machine. The weight machine plates are made of iron and lead, and are 80% steel by mass. The iron in the plates is produced by reducing iron(III) oxide with carbon. Lead metal is produced by reducing lead(II) oxide. Both reactions oxidize carbon to carbon monoxide.",
+    "total_point": 11,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Find the total mass of carbon needed to reduce both iron oxide and lead oxide fully to make a 54 kg plate.",
+        "key_complete": "$Fe_2O_3(s) + 3C(s) \\to 2Fe(s) + 3CO(g)$; $PbO(s) + C(s) \\to Pb(s) + CO(g)$. $m_{Fe} = 54\\,kg\\times0.8 = 43.2\\,kg$, $n_{Fe} = \\frac{43200\\,g}{56\\,g/mol} = 773.56\\,mol$. $m_{Pb} = 54\\,kg\\times0.2 = 10.8\\,kg$, $n_{Pb} = \\frac{10800\\,g}{207.2\\,g/mol} = 52.124\\,mol$. $n_{C,Fe} = \\frac{3}{2}\\times n_{Fe} = 1160.34\\,mol$, $n_{C,Pb} = n_{Pb} = 52.124\\,mol$; $n_C = 1160.34 + 52.124\\,mol = 1212.46\\,mol$; $m_C = 14.560\\,kg$. Note: Award full credit for correct final answer.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct equation for Fe (also award this point for correct ratio of C : Fe = 3 : 2)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct equation for Pb (also award this point for correct ratio of C : Pb = 1 : 1)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct moles of Fe within 772 - 775 mol",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct moles of Pb within 51 - 53.5 mol",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct moles of C within 1211 - 1214 mol",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct mass of C within 14 - 15 kg",
+              "point": 0.5
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "An alternative reaction to produce iron, which is more environmentally friendly, is by using hydrogen.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write an equation that shows the reduction of iron (III) oxide to elemental oxygen with hydrogen.",
+            "key_complete": "$Fe_2O_3 + 3H_2 \\to 2Fe + 3H_2O$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equation $Fe_2O_3 + 3H_2 \\to 2Fe + 3H_2O$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Find the volume (in $m^3$) of hydrogen gas at 1.5 atm and 350K required to reduce 100 mol of iron(III) oxide.",
+            "key_complete": "$PV = nRT$; $1.5\\,atm\\times V = 100\\,mol\\times0.08206\\,\\frac{L\\cdot atm}{mol\\cdot K}\\times350\\,K$; $V = 1914.7\\,L = 1.915\\,m^3$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly plugging in the ideal gas law",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer within 1.8 - 2.0 $m^3$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Aluminium is often used to make equipment that you would find in the gym. To obtain aluminium, it is often mined from bauxite, which has the formula $Al_2O_3\\cdot nH_2O$.",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Consider why aluminium is rarely found in its pure metal form in nature.",
+            "key_complete": "The reaction of aluminum with oxygen is very favorable OR aluminum is very electropositive OR aluminum has a low standard reduction potential.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that the reaction of aluminum with oxygen is very favorable, OR that aluminum is very electropositive, OR that aluminum has a low standard reduction potential",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "A major step to treat gibbsite to obtain aluminum is refinement, or removing impurities from the ore. The Bayer process is perhaps the most common method for refinement of aluminum ore. Bauxite is practically insoluble in water, but it can be dissolved in a strong base. The first step to the Bayer process is to grind up the bauxite, and then dissolve it in an aqueous sodium hydroxide solution at high temperature (170-180 degrees Celsius) and high pressure (up to 35 atm). The resulting slurry is passed through a filter to remove impurities. Explain why high temperature and high pressure is necessary for this step.",
+            "key_complete": "High temperature increases the reaction rate and maintains high solubility for bauxite. High pressure is required to keep the water present as liquid.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that high T increases reaction rate",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that high T maintains high solubility for bauxite",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that high P keeps water in its liquid phase",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "iii",
+            "stem": "When the resulting aluminium hydroxide is heated to 1100 degrees Celsius, it can decompose into aluminium oxide and water. Great! Now you have some high purity aluminium oxide. Propose one way to obtain pure aluminium from aluminium oxide.",
+            "key_complete": "You can try reducing the aluminium via electrolysis OR using a more active metal (ex. Mg). Award points for any answer that makes chemical sense.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "proposing reduction of the aluminium via electrolysis OR using a more active metal (ex. Mg); any answer that makes chemical sense",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "Kimi was working out in the gym when he suddenly felt dizzy and lost consciousness. When he woke up, he found himself in the ER.",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The doctors ran a free blood calcium test to check if his blood potential is stable. Kimi's free blood calcium was at 7.5 mg/dL – a life-threatening condition!",
+        "total_point": 5,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Calcium binds to a single site on albumin, a protein made by the liver, with an association constant of $K_a = 100$. There are 30 binding sites on every albumin in total, and assume they do not interact with each other. What is the equilibrium constant of the net reaction, $albumin + 30\\,Ca^{2+} \\leftrightarrow albumin\\cdot30Ca^{2+}$? Show your work.",
+            "key_complete": "$albumin + Ca^{2+} \\leftrightarrow albumin\\cdot Ca^{2+}$, $K_a = \\frac{[albumin\\cdot Ca^{2+}]}{[albumin][Ca^{2+}]} = 100$; $albumin\\cdot Ca^{2+} + Ca^{2+} \\leftrightarrow albumin\\cdot2Ca^{2+}$, $K_a = \\frac{[albumin\\cdot2Ca^{2+}]}{[albumin\\cdot Ca^{2+}][Ca^{2+}]} = 100$; … $albumin\\cdot29Ca^{2+} + Ca^{2+} \\leftrightarrow albumin\\cdot30Ca^{2+}$, $K_a = \\frac{[albumin\\cdot30Ca^{2+}]}{[albumin\\cdot29Ca^{2+}][Ca^{2+}]} = 100$. Sum the reactions -> multiply the equilibrium constants: $albumin + 30\\,Ca^{2+} \\leftrightarrow albumin\\cdot30Ca^{2+}$, $K_a = 100^{30} = 10^{60}$. (If no work is shown, +1 point for correct final answer)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "summing the reactions (multiplying the equilibrium constants)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer $K_a = 100^{30} = 10^{60}$ (if no work is shown, only this point is awarded)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Given total albumin concentration of $700\\,\\mu mol/L$, calculate Kimi's total blood calcium in mol/L, which is equal to the sum of concentrations of free and albumin-bound calcium. Use the following equilibrium constant: $albumin + 30\\,Ca^{2+} \\leftrightarrow albumin\\cdot30Ca^{2+}$, $K_a = 10^{100}$",
+            "key_complete": "$[Ca^{2+}] = 7.5\\times10^{-3}/10^{-1}\\,g/L = 7.5\\times10^{-2}\\,g/L = 1.875\\,mmol/L$. ICE table for $albumin + 30\\,Ca^{2+} \\leftrightarrow albumin\\cdot30Ca^{2+}$: I: $7\\times10^{-4}$, $a$, 0; C: $-x$, $-30x$, $x$; E: $7\\times10^{-4} - x$, $1.875\\times10^{-3}$, $x$. $K_a = 10^{100} = \\frac{[albumin\\cdot30Ca^{2+}]}{[albumin][Ca^{2+}]^{30}} = \\frac{x}{(7\\times10^{-4} - x)(1.875\\times10^{-3})^{30}}$. Note: students must explicitly use $K_a$ to reach the answer. Cannot assume that albumin are completely bound, since the $[Ca^{2+}]^{30}$ term is very small. $x = 7\\times10^{-4}$; $a = 1.875\\times10^{-3} + 30\\times7\\times10^{-4} = 0.022875$. Therefore, total blood calcium is 0.023 mol/L.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "converting to molar concentrations",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly substituting in the expression for the equilibrium constant (must explicitly use $K_a$; cannot assume albumin is completely bound)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer within 0.0227 - 0.0230 mol/L",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "When Kimi went to the restroom, he found in shock that his urine was bright red. Urinalysis showed high concentrations of myoglobin, a paralogue of hemoglobin that contains iron. Among the following 4 random spectra found online, which one most likely represents the color of Kimi's urine? The colors at different wavelengths and the wheel of complementary colors are provided. <img alt='visible spectrum bar from ultraviolet through violet (400-450 nm), blue (450-500 nm), green (500-570 nm), yellow (570-590 nm), orange (590-610 nm), red (610-760 nm) to infrared, with wavelength axis 400-750 nm; next to it a color wheel with arrows connecting complementary colors'> Circle the most likely spectrum below: <img alt='four spectra: (top left) absorbance vs wavelength 400-800 nm, a family of broad curves peaking near 520 nm decreasing from 0 min to 22 min; (top right) absorption (%) vs wavelength 400-700 nm with a sharp peak near 430 nm and another near 665 nm; (bottom left) absorbance vs wavelength 400-800 nm with a sharp peak at 624 nm and a small peak near 430 nm, curves for 0 to 90 min; (bottom right) absorbance vs wavelength 200-300 nm with maximum absorption at λmax = 217 nm'>",
+        "key_complete": "The top-left spectrum (broad absorbance peak around 500 - 550 nm). Explanation: To see red, the absorption spectrum should peak at its complement, which is green at around 500 - 550 nm.",
+        "key_breakdown": [
+          [
+            {
+              "key": "circling the top-left spectrum (absorption peak in the green, around 500 - 550 nm)",
+              "point": 2
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The accumulation of myoglobin increases blood osmotic pressure. What is the net increase in blood osmotic pressure (in Pascals) due to myoglobin if its concentration reaches 2000 ng/mL? A healthy adult has body temperature of 37°C and no myoglobin in blood. Use the approximate chemical formula of $C_{770}H_{1200}N_{200}O_{220}S_2Fe$ for myoglobin.",
+        "key_complete": "Molar mass of myoglobin: $770\\times12 + 1200 + 200\\times14 + 220\\times16 + 2\\times32 + 56 = 16880\\,g/mol$. Concentration: $2000\\,\\frac{10^{-9}\\,g}{10^{-3}\\,L}\\div16880\\,\\frac{g}{mol} = 1.2\\times10^{-7}\\,mol/L$. Osmotic pressure: $\\Pi = RTC = 8.314\\,\\frac{J}{mol\\cdot K}\\times310\\,K\\times1.2\\times10^{-7}\\,\\frac{mol}{10^{-3}\\,m^3} = 0.31\\,Pa$",
+        "key_breakdown": [
+          [
+            {
+              "key": "molar mass of myoglobin in range of 16875 - 16885 g/mol",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "concentration in range of $1.1\\times10^{-7}$ - $1.3\\times10^{-7}$ mol/L",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "osmotic pressure in range of 0.30 - 0.32 Pa",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Increased blood osmotic pressure overwhelms Kimi's kidneys. Small molecules diffuse through the glomeruli of the kidneys along with water to form urine, while large molecules like proteins are retained in the blood. In a simplified model of diffusion, the rate of diffusion of myoglobin follows first order kinetics with regard to its concentration gradient: $J = kA\\Delta C$, where $J = \\frac{dm_{molecule\\ in\\ blood}}{dt}$ is the mass of molecule passing through the membrane per unit time, $A$ is surface area of the membrane, $k$ is the diffusion constant, and $\\Delta C$ is the concentration gradient of the molecule across the membrane. Note that concentration here is expressed in units of mass per volume. Assume the surface area of Kimi's glomeruli is $500\\,cm^2$, $k = 4\\times10^{-4}\\,cm/s$, and myoglobin concentration in Kimi's urine is negligibly low (Kimi is producing large amounts of urine, a condition known as polyuria).",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "How much time (in hours) is needed for Kimi to clear 95% of myoglobin out of his blood? Assume Kimi has 6 L total of blood. Hint: match the formula of diffusion kinetics to first-order reaction kinetics. You don't need calculus for this question!",
+            "key_complete": "In the following, all quantities in the form of $X_y$ are shorthands for $X_{myoglobin\\ in\\ y}$. For example, $m_{blood}$ means the mass of myoglobin in blood, not the mass of blood. $\\frac{dm_{blood}}{dt} = J = kA\\Delta C = kA(C_{urine} - C_{blood}) = -kAC_{blood}$. Divide by total blood volume for both sides, which is a constant: $\\frac{dm_{blood}}{V_{blood}dt} = -\\frac{kA}{V_{blood}}C_{blood}$. Note that $\\frac{dm_{blood}}{V_{blood}} = dC_{blood}$, so $\\frac{dC_{blood}}{dt} = -\\frac{kA}{V}C_{blood} = -k'C_{blood}$. This is the standard form of first-order reaction kinetics! $C_{blood} = C_{blood,0}e^{-k't}$, where $k' = \\frac{kA}{V} = \\frac{500\\,cm^2\\times4\\times10^{-4}\\,cm/s}{6\\times10^3\\,cm^3} = 3.33\\times10^{-5}\\,\\frac{1}{s}$. Method 1: Solve for t: $C' = (1 - 0.95C_0) = 0.05C_0 = C_0e^{-k't}$, $t = -\\frac{1}{k'}\\ln0.05 = 89872\\,s = 24.96\\,h$. Alternatively: $t_{1/2} = \\frac{\\ln2}{k'} = \\frac{\\ln2}{3.33\\times10^{-5}\\,s^{-1}} = 20815.23\\,s = 5.78\\,h$; $t = t_{1/2}\\times\\log_{1/2}0.05 = 24.98\\,h$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "expanding the equation correctly with correct signs",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "any attempt to introduce $dC_{blood}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct form of the first-order equation and correct $k'$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer in hours ± 0.1 (by either solving for t directly or using the half-life)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "ii",
+            "stem": "Which one of the following plots correctly represents the forward proceeding of the reaction $A \\to B$, which is first order with respect to $A$? Briefly explain. The initial concentration of $A$ is 5.0 M. Circle the correct plot from below: <img alt='four plots of [A] (M) vs t (s) from 0 to 10 s, all starting at 5.0 M: Choice A decays exponentially to about 0.1 M; Choice B drops very steeply at first and then levels off near 0.5 M; Choice C decreases almost linearly to about 0.2 M; Choice D decreases along a parabola reaching 0 at t = 10 s'> Explanation:",
+            "key_complete": "Choice A. Only first-order reactions have a fixed half-life. Choice A: half-life is around 1.7 s. Choice B, C and D do not have fixed half lives. A: $[A] = 5e^{-0.4t}$ (first order); B: $\\frac{1}{[A]} = \\frac{1}{5} + 0.2t$ (second order); C: $[A] = -5\\times\\ln(0.06t + \\frac{1}{e})$; D: $[A] = \\frac{1}{20}(t - 10)^2$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "circling the correct answer (Choice A)",
+                  "point": 2
+                }
+              ],
+              [
+                {
+                  "key": "stating that only choice A has a fixed half-life",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "There are three types of skeletal muscles in your body. Your posture muscles belong to type I, which are slow-twitching and highly resistant to fatigue. Type I muscle fibers use fatty acid as their fuels.",
+    "total_point": 17,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Fatty acid undergoes beta oxidation in the mitochondria to produce acetyl-CoA. The steps of beta oxidation to produce one unit of acetyl-CoA is shown below, where $R$ is the fatty acid carbon chain and $CH_3CO - SCoA$ is acetyl-CoA. $R - CH_2CH_2CO - SCoA + FAD \\to R - CHCHCO - SCoA + FADH_2$; $R - CHCHCO - SCoA + H_2O \\to R - CH(OH)CH_2CO - SCoA$; $R - CH(OH)CH_2CO - SCoA + NAD^+ \\to R - COCH_2CO - SCoA + NADH + H^+$; $R - COCH_2CO - SCoA + HSCoA \\to R - CO - SCoA + CH_3CO - SCoA$",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Write a balanced equation for the beta oxidation of $R - CH_2CH_2CO - SCoA$ to produce one unit of acetyl-CoA.",
+            "key_complete": "Adding all four reactions: $R - CH_2CH_2CO - SCoA + FAD + H_2O + NAD^+ + HSCoA \\to FADH_2 + NADH + H^+ + CH_3CO - SCoA + R - CO - SCoA$ (award full credit for correct balanced equation)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct balanced equation (full credit)",
+                  "point": 2
+                },
+                {
+                  "key": "attempt to add the 4 reactions",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Write a balanced equation for the complete beta oxidation of palmitoyl-CoA ($CH_3(CH_2)_{14}CO - SCoA$).",
+            "key_complete": "Fully correct: $CH_3(CH_2)_{14}CO - SCoA + 7FAD + 7H_2O + 7NAD^+ + 7HSCoA \\to 7FADH_2 + 7NADH + 7H^+ + 8CH_3CO - SCoA$. Partially correct: $CH_3(CH_2)_{14}CO - SCoA + 8FAD + 8H_2O + 8NAD^+ + 8HSCoA \\to 8FADH_2 + 8NADH + 8H^+ + 8CH_3CO - SCoA$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "fully correct: $CH_3(CH_2)_{14}CO - SCoA + 7FAD + 7H_2O + 7NAD^+ + 7HSCoA \\to 7FADH_2 + 7NADH + 7H^+ + 8CH_3CO - SCoA$",
+                  "point": 2
+                },
+                {
+                  "key": "partially correct: $CH_3(CH_2)_{14}CO - SCoA + 8FAD + 8H_2O + 8NAD^+ + 8HSCoA \\to 8FADH_2 + 8NADH + 8H^+ + 8CH_3CO - SCoA$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Type II muscles use glucose oxidation for energy. Type II b muscles, in particular, produce energy solely from glucose fermentation under anaerobic conditions. The following reaction is the first step in the harvesting phase of glycolysis, the oxidation of $C_3H_7O_6P$ to $C_3H_8O_{10}P_2$. What is the change in the average oxidation number of its carbons? Assume phosphorus has the same oxidation number in all species involved. $C_3H_7O_6P + C_{21}H_{27}N_7O_{14}P_2^+ + H_3PO_4 \\to C_3H_8O_{10}P_2 + C_{21}H_{28}N_7O_{14}P_2 + H^+$. From ___ to ___ (oxidation numbers)",
+        "key_complete": "From 0 to 2/3. P: +5 from $H_3PO_4$; $C_3H_7O_6P$: -1/3 * (+5 - 2*6 + 7) = 0; $C_3H_8O_{10}P_2$: -1/3 * (2*5 - 2*10 + 8) = 2/3",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct average oxidation number of carbon in $C_3H_7O_6P$ (0)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct average oxidation number of carbon in $C_3H_8O_{10}P_2$ (2/3)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "c",
+        "stem": "The first step in glycolysis is the phosphorylation of glucose into G6P: $C_6H_{12}O_6 + C_{10}H_{16}N_5O_{13}P_3 \\to C_6H_{13}O_9P(G6P) + C_{10}H_{15}N_5O_{10}P_2$, $\\Delta G_1^\\circ = -16.7\\,\\frac{kJ}{mol}$. At this point, the phosphorylated glucose has two pathways to go: either continue in the glycolysis pathway or enter the pentose phosphate pathway (PPP). The second step in glycolysis is the isomerization of G6P into F6P: $C_6H_{13}O_9P(G6P) \\leftrightarrow C_6H_{13}O_9P(F6P)$, $\\Delta G_2^\\circ = 1.7\\,\\frac{kJ}{mol}$. The first step in PPP is the oxidation of G6P: $C_6H_{13}O_9P(G6P) + C_{21}H_{29}N_7O_{17}P_3^+ \\to NADPH + C_6H_{11}O_9P + H^+$, $\\Delta G_3^\\circ = 20\\,\\frac{kJ}{mol}$.",
+        "total_point": 11,
+        "children": [
+          {
+            "part": "i",
+            "stem": "What is the chemical formula for NADPH?",
+            "key_complete": "$C_{21}H_{30}N_7O_{17}P_3$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct formula $C_{21}H_{30}N_7O_{17}P_3$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "In physiological conditions, $pH$ is 7.3 - 7.4. Therefore, any calculation in standard conditions is no longer relevant. The physiological standard Gibbs free energy change, $\\Delta G^{\\circ\\prime}$, is calculated at $pH = 7$ with standard conditions otherwise. Note the prime (') that specifies neutral pH, which will be the convention used in the following questions. What is the $pH$ at the standard condition?",
+            "key_complete": "$-\\log1 = 0$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "pH = 0 ($-\\log1 = 0$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Calculate the physiological standard free energy changes, $\\Delta G_1^{\\circ\\prime}$, $\\Delta G_2^{\\circ\\prime}$, and $\\Delta G_3^{\\circ\\prime}$, for each of the three reactions listed, assuming a temperature of 25°C.",
+            "key_complete": "$\\Delta G_1^{\\circ\\prime} = -16.7\\,\\frac{kJ}{mol}$, and $\\Delta G_2^{\\circ\\prime} = 1.7\\,\\frac{kJ}{mol}$ since no $H^+$ is involved. $\\Delta G_3^{\\circ\\prime} = \\Delta G_3^\\circ + RT\\ln Q = 20\\,\\frac{kJ}{mol} + 8.314\\,\\frac{J}{mol\\cdot K}\\times298\\,K\\times\\ln\\frac{[H^+]}{1} = 20\\,\\frac{kJ}{mol} + 8.314\\,\\frac{J}{mol\\cdot K}\\times298\\,K\\times\\ln10^{-7} = -19.93\\,\\frac{kJ}{mol}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$\\Delta G_1^{\\circ\\prime} = -16.7\\,kJ/mol$ and $\\Delta G_2^{\\circ\\prime} = 1.7\\,kJ/mol$ since no $H^+$ is involved",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "$\\Delta G_3^{\\circ\\prime} = -19.93\\,kJ/mol$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iv",
+            "stem": "G6P is used by both glycolysis, which is an energy producing (catabolic) pathway, and the PPP, an energy consuming (anabolic) pathway. Fill in the following graph to show the change of $\\Delta G_1'$ and $\\Delta G_3'$ under various {G6P}, where {G6P} means the activity of G6P. Note the log x-scale. The example of $\\Delta G_2'$ is given. Assume ideal solution, pH 7, changing concentrations of G6P, and 1 mM concentration for all other species. Assume temperature of 25°C, and use $\\Delta G_1^{\\circ\\prime} = -10\\,\\frac{kJ}{mol}$, $\\Delta G_2^{\\circ\\prime} = 3\\,\\frac{kJ}{mol}$, $\\Delta G_3^{\\circ\\prime} = -22\\,\\frac{kJ}{mol}$ (DO NOT USE THE NUMBERS FROM THE LAST QUESTION).",
+            "key_complete": "1. Fully correct answer (max 3 points): <img alt='plot titled Physiological Gibbs Free Energy Change At 25°C At Various {G6P}: ΔG′ (kJ/mol) vs ln{G6P} from -20 to 10; ΔG1′ (red solid) rises linearly from about -42 at ln{G6P} = -20 to about 32 at 10; ΔG2′ (orange dash-dot) falls from about 35 to about -39; ΔG3′ (red dashed) falls from about 10 to about -64'> $\\Delta G_1' = \\Delta G_1^{\\circ\\prime} + RT\\ln\\frac{10^{-3}\\times[G6P]}{10^{-3}\\times10^{-3}} = [-10 + 2.478\\ln(10^3[G6P])]\\,\\frac{kJ}{mol} = (7.12 + 2.478\\ln[G6P])\\,\\frac{kJ}{mol}$; $\\Delta G_2' = \\Delta G_2^{\\circ\\prime} + RT\\ln\\frac{10^{-3}}{[G6P]} = [3 + 2.478\\ln(10^{-3}[G6P]^{-1})]\\,\\frac{kJ}{mol} = (-14.12 - 2.478\\ln[G6P])\\,\\frac{kJ}{mol}$; $\\Delta G_3' = \\Delta G_3^{\\circ\\prime} + RT\\ln\\frac{1\\times10^{-3}\\times10^{-3}}{[G6P]\\times10^{-3}} = [-22 + 2.478\\ln\\frac{10^{-3}}{[G6P]}]\\,\\frac{kJ}{mol} = (-39.12 - 2.478\\ln[G6P])\\,\\frac{kJ}{mol}$. 2. Partially correct answer (max 2 points): <img alt='same plot but with ΔG3′ (red dashed) shifted down, starting near -30 at ln{G6P} = -20 and falling below -60 by about -6'> $\\Delta G_1' = (7.12 + 2.478\\ln[G6P])\\,\\frac{kJ}{mol}$; double correcting for $[H^+]$ in $\\Delta G_3'$: $\\Delta G_3' = \\Delta G_3^{\\circ\\prime} + RT\\ln\\frac{10^{-7}\\times10^{-3}\\times10^{-3}}{[G6P]\\times10^{-3}} = [-22 + 2.478\\ln\\frac{10^{-10}}{[G6P]}]\\,\\frac{kJ}{mol} = (-79.06 - 2.478\\ln[G6P])\\,\\frac{kJ}{mol}$. Recall that we usually substitute in concentration for activity because the reference concentration is 1 M. When we start from the physiological free energy, the reference concentration of $H^+$ is already $10^{-7}$, therefore its activity is 1.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct $\\Delta G_1'$ line (slope and intercept), no partial credit",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct $\\Delta G_3'$ line (slope and intercept), no partial credit",
+                  "point": 2
+                },
+                {
+                  "key": "$\\Delta G_3'$ line that double corrected for $[H^+]$ but otherwise exact (slope and intercept), no partial credit",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "v",
+            "stem": "Consider the following hypothetical curves for the change in $\\Delta G'$ under different $\\{G6P\\}$. Which of the following $G6P$ concentrations would be the best for an actively twitching type II muscle that needs lots of energy, considering only the three reactions mentioned? <img alt='plot titled Physiological Gibbs Free Energy Change At 25°C At Various {G6P}: ΔG′ (kJ/mol) vs ln{G6P} from -30 to 10; ΔG1′ (blue solid) rises linearly from about -65 near ln{G6P} = -24 to about 20 at 10, crossing 0 near -3; ΔG2′ (orange dash-dot) falls from about 32 at -30 to about -65 at 10, crossing 0 near -17; ΔG3′ (green dashed) falls from about 40 at -20 to about -35 at 10, crossing 0 near -4'> A. $1.4\\times10^{-2}\\,nM$; B. $4.54\\times10^{1}\\,\\mu M$; C. $1\\,M$; D. $2.20\\times10^{1}\\,kM$",
+            "key_complete": "B. $4.54\\times10^{1}\\,\\mu M$. We want both reaction 1 and reaction 2 to be spontaneous, but reaction 3 should be non spontaneous. A: $\\ln\\{G6P\\} = -25$, reaction 2 is non spontaneous. C: $\\ln\\{G6P\\} = 0$, D: $\\ln\\{G6P\\} = 10$, reaction 3 is spontaneous",
+            "key_breakdown": [
+              [
+                {
+                  "key": "choosing B ($4.54\\times10^{1}\\,\\mu M$)",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "vi",
+            "stem": "In reality, however, such a thermodynamic optimum does not exist. Instead, cells exert kinetic control on the metabolic pathways via enzymes, which act as biological catalysts. Which of the following statements is most likely correct based on the given information? A. When a muscle is actively twitching, enzymes for reaction 1 tend to be activated, making reaction 1 more favorable. B. When a muscle is actively twitching, enzymes for reaction 1 tend to be deactivated, making reaction 1 slower. C. When a muscle is resting, enzymes for reaction 3 tend to be activated, making reaction 3 more favorable. D. When a muscle is resting, enzymes for reaction 1 tend to be deactivated, making reaction 1 slower.",
+            "key_complete": "D. When a muscle is resting, enzymes for reaction 1 tend to be deactivated, making reaction 1 slower.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "choosing D",
+                  "point": 2
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "The hydrolysis of ATP is extremely important for providing the energy needed to exercise: muscle movement, breath, etc. The hydrolysis of ATP involves water breaking the bond between phosphate groups. This reaction is extremely favorable, and even more so under physiological conditions. Given below is the reaction of ATP hydrolysis (water is excluded): <img alt='reaction scheme: ATP (triphosphate with negatively charged oxygens attached to ribose and adenine) in equilibrium with phosphate (HO-PO3^{2-}) plus ADP (diphosphate attached to ribose and adenine)'>",
+    "total_point": 13,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Considering only the process shown above, provide both an enthalpy and entropy explanation for what makes ATP hydrolysis so exergonic (Your answer for enthalpy should discuss the stability of the products and reactants).",
+        "key_complete": "Enthalpy: The products are more resonance stabilized which decreases their energy/makes them more stable (lower H is more favorable). There is less repulsion between negatively charged oxygens of phosphates in the products also leading to a decrease in energy (lower H is more favorable). Entropy: The reaction releases one of the phosphates (one reactant forms two products which increases disorder/possible states), increasing the entropy which is favorable (larger S is more favorable).",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating negative $\\Delta H$ due to resonance stabilization, weaker base product or less repulsion between oxygens",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating positive $\\Delta S$ due to increased number of molecules",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "b",
+        "stem": "The pKa of the phosphate -OH groups in ATP vary greatly. Using the pKa values given below (subscripts correspond to the numbered oxygens on the structure), draw the structure of ATP at pH = 2. Using your structure, explain why ATP hydrolysis is more favorable at physiological pH. <img alt='structure of ATP (triphosphate chain, ribose, adenine) with the four phosphate -O⁻ oxygens numbered: 1 on the terminal phosphate, 2 below the terminal (γ) phosphate, 3 below the middle (β) phosphate, 4 below the α phosphate; a Mg^{2+} ion sits below the phosphate chain'> $pKa_1 = 7.7$, $pKa_2 = 1$, $pKa_3 = 2.3$, $pKa_4 = 0.9$. Your structure: (2 points) Your explanation: (1 point)",
+        "key_complete": "<img alt='ATP at pH = 2: oxygen 1 protonated (HO- on the terminal phosphate), oxygen 2 deprotonated (O⁻), oxygen 3 protonated (OH), oxygen 4 deprotonated (O⁻)'> At physiological pH, there is more negative charge repulsion because all of the -OH groups are deprotonated. Therefore, hydrolysis is a more favorable reaction at physiological pH due to the charge repulsion relief it provides.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct protonation state at oxygen 1 (protonated, pKa 7.7)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct protonation state at oxygen 2 (deprotonated, pKa 1)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct protonation state at oxygen 3 (protonated, pKa 2.3)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "correct protonation state at oxygen 4 (deprotonated, pKa 0.9)",
+              "point": 0.5
+            }
+          ],
+          [
+            {
+              "key": "stating that hydrolysis at physiological pH provides better repulsion relief",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "In ATP hydrolysis, $Mg^{2+}$ acts as a catalyst in the reaction. On the diagram below, draw at least one stabilizing interaction between $Mg^{2+}$ and ATP. Give an explanation of one way $Mg^{2+}$ catalyzes the reaction (include transition state stability in your answer). <img alt='structure of ATP (triphosphate chain, ribose, adenine) with the four phosphate -O⁻ oxygens numbered: 1 on the terminal phosphate, 2 below the terminal (γ) phosphate, 3 below the middle (β) phosphate, 4 below the α phosphate; a Mg^{2+} ion sits below the phosphate chain'>",
+        "key_complete": "<img alt='the ATP diagram with dotted lines drawn from Mg^{2+} to the negatively charged oxygens 2 and 4'> $Mg^{2+}$ catalyzes the reaction by increasing the electrophilicity of the phosphate group by balancing the negative charge and stabilizing the negative transition state.",
+        "key_breakdown": [
+          [
+            {
+              "key": "showing interactions between $Mg^{2+}$ and any negatively charged O",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating $Mg^{2+}$ increases the electrophilicity of the phosphate group, or that it stabilizes the negative transition state",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "During exercise, the blood pH (normal range of 7.35 - 7.45) decreases. Blood pH is normally buffered by the $CO_2/HCO_3^-$ buffer pair. In order to counteract the decrease in pH and stabilize the blood's pH, our body increases respiration. $CO_2(aq) + H_2O(l) \\leftrightarrows H^+(aq) + HCO_3^-(aq)$ $pKa_1 = 6.3$",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Why does blood pH decrease when we exercise heavily? Explain using the balanced chemical equation of ATP hydrolysis. Refer to the equation missing relevant water species provided at the beginning of problem #3. Use the names 'ATP' and 'ADP' directly in your equation instead of drawing their structures.",
+            "key_complete": "$ATP + H_2O \\to HPO_4^{2-} + H^+ + ADP$. Hydrolysis of ATP produces $H^+$, which lowers blood pH.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct balanced equation $ATP + H_2O \\to HPO_4^{2-} + H^+ + ADP$ (hydrolysis produces $H^+$, which lowers blood pH)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Why is increased breathing rate an effective response to decreasing blood pH? Explain with knowledge of equilibrium.",
+            "key_complete": "Increased breathing removes $CO_2$, which drives the equilibrium to the left. This lowers the concentration of $H^+$, thus increasing pH.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating it drives equilibrium to the left by removing $CO_2$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that this lowers $H^+$ concentration",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Consider a point during exercise where the blood pH is at equilibrium at pH = 6.9 and the bicarbonate concentration is 0.34 M. Respiration increases such that the concentration of carbon dioxide in the blood decreases to 19 mM . What will be the resultant blood pH at equilibrium?",
+            "key_complete": "$Ka_1 = 10^{-6.3} = 5.01\\times10^{-7}$. ICE table for $CO_2(aq) + H_2O(l) \\leftrightarrows H^+ + HCO_3^-$: I: 0.019 M, —, $6.31\\times10^{-7}$ M, 0.24 M; C: $+6.31\\times10^{-7}$, —, $-6.31\\times10^{-7}$ M, $-6.31\\times10^{-7}$ M; I: 0.019 M, —, 0, 0.24 M; C: $-x$, —, $+x$, $+x$; E: $0.019 - x$, —, $x$, $0.34 + x$. $\\frac{x(0.24 + x)}{(0.019 - x)} = 5.01\\times10^{-7}$; $x_1 = 3.97\\times10^{-8}$; $x_2 = 3.97\\times10^{-8}$; $pH = -\\log(3.97\\times10^{-8}) = 7.40$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct $Ka_1$ in range of $4.9\\times10^{-7}$ - $5.1\\times10^{-7}$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct proton concentration in range of $3.8\\times10^{-8}$ - $4.0\\times10^{-8}$ M",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer in range of 7.3 - 7.5",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Dopamine is an incredibly important neurotransmitter in your brain that makes you feel happy, and it is released when you exercise. <img alt='Lewis structure of dopamine: a benzene ring bearing two adjacent OH groups (each O with two lone pairs) and a CH2CH2NH2 side chain (N with one lone pair), all hydrogens shown'>",
+    "total_point": 22,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The most-preferred Lewis structure for dopamine ($C_8H_{11}NO_2$) is provided above. Use it to answer the following questions.",
+        "total_point": 8,
+        "children": [
+          {
+            "part": "i",
+            "stem": "A student drew the following four resonance structures for dopamine. One of them is an invalid resonance structure. Circle the invalid one, and rank the rest in order of most stable to least stable. <img alt='four resonance structures of dopamine labeled A-D: A has a positive charge on the ring carbon bearing one OH and a negative charge (with lone pair) on the adjacent ring carbon bearing the other OH; B has one OH converted to a C=O⁺-H oxonium with negative charges on two ring carbons; C has one OH converted to C=O⁺-H and the other oxygen drawn as C=O-H with an extra lone pair and negative charge (an O exceeding its octet); D has one ring carbon with a negative charge (lone pair) and the other OH converted to C=O⁺-H'> Stability: ___ > ___ > ___",
+            "key_complete": "C is the invalid resonance structure (circled). Stability: D > A > B",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly circling C",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "D > A (filled octets)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "A > B or D > B (fewer charges)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "completely correct order D > A > B",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          },
+          {
+            "part": "ii",
+            "stem": "Considering all resonance structures, how many π molecular orbitals exist in this molecule? List the contribution from each atom involved in forming these π molecular orbitals, including the type and number of atomic orbitals (for example, 'five s orbitals from nitrogen').",
+            "key_complete": "There are 8 π MOs. 6 p orbitals from carbon and 2 p orbitals from oxygen participate in delocalization of electrons. 8 p orbitals give rise to 8 π MOs.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating 8 π MOs",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that there are 6 p orbitals from carbon",
+                  "point": 0.5
+                }
+              ],
+              [
+                {
+                  "key": "stating that there are 2 p orbitals from oxygen",
+                  "point": 0.5
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Is it likely that any of these π molecular orbitals could be degenerate? Why?",
+            "key_complete": "No. Since the ring structure of dopamine is not symmetrical due to the substituents, degenerate π molecular orbitals are not likely to form.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating no",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that dopamine is not symmetrical",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Answer the following questions about the bonding and geometry of dopamine.",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Considering all resonance structures, what is the hybridization and the name of the VSEPR geometry exhibited by the nitrogen atom?",
+            "key_complete": "$sp^3$; Trigonal Pyramidal",
+            "key_breakdown": [
+              [
+                {
+                  "key": "hybridization $sp^3$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "trigonal pyramidal geometry",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Considering all resonance structures, what is the expected C-O-H bond angle, given that both C-O-H angles are the same? Briefly explain your answer.",
+            "key_complete": "<120 degrees. Oxygen is $sp^2$ hybridized, and the $sp^2$ lone pair takes up space that makes the bond angle less than 120 degrees.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "comparing to 120 degrees (could accept =120 or <120)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that O is $sp^2$ hybridized",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that the lone pair makes the bond angle smaller",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "iii",
+            "stem": "What would be the bond order of each of the bonds for the benzene ring, not considering the resonance structures involving the substituents? If there are multiple, give them all and state how many bonds exhibit each bond order. Briefly explain your answer by drawing structures.",
+            "key_complete": "All bonds have a bond order of 1.5 (or 3/2), due to resonance. <img alt='dopamine drawn with the alternate Kekulé arrangement of the ring double bonds (the other resonance structure of the benzene ring)'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating a bond order of 1.5 for all bonds",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "drawing the correct resonance structure (alternate Kekulé structure of the ring)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Dopamine is converted to epinephrine in the adrenal medulla under the induction of corticosteroids. Answer the following questions comparing the molecular properties of dopamine, norepinephrine and epinephrine. <img alt='structures of dopamine (catechol ring with CH2CH2NH2 side chain), norepinephrine (same as dopamine but with an OH on the benzylic carbon of the side chain), and epinephrine (same as norepinephrine but with an N-methyl secondary amine, H3C-NH-)'>",
+        "total_point": 7,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Compare the boiling points of dopamine and norepinephrine. Briefly explain your reasoning. Boiling point: dopamine ___ norepinephrine",
+            "key_complete": "Boiling point: dopamine < norepinephrine. Norepinephrine has an extra hydroxyl group that can participate in hydrogen bonding.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly ranking dopamine < norepinephrine",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that norepinephrine can form more hydrogen bonds",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Compare the basicity of the amine groups of norepinephrine and epinephrine. Briefly explain your reasoning. Basicity: norepinephrine amine ___ epinephrine amine",
+            "key_complete": "Basicity: norepinephrine amine < epinephrine amine. Epinephrine has a secondary amine, while norepinephrine has a primary amine. Since alkyl groups are electron donating, secondary amines are more basic than primary amines.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly ranking norepinephrine < epinephrine",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that alkyl groups are electron donating, or that epinephrine amine is more substituted",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "The two ortho hydroxyl groups in each of the three molecules can form both intermolecular and intramolecular hydrogen bonds. Choose one molecule and draw its intramolecular hydrogen bond. Do you expect this interaction to be stronger or weaker than an intermolecular hydrogen bond? Briefly explain. Your Structure With The Intramolecular Hydrogen Bond Indicated: Your Explanation:",
+            "key_complete": "<img alt='catechol ring (R substituent) with a dotted line from the H of one O-H to a lone pair on the adjacent ortho OH oxygen'> Weaker due to the rigid ring structure. The donor oxygen, donor hydrogen, acceptor lone pair and acceptor oxygen are not on the same line, which provides the optimal interaction strength. The distance is also not optimal for a hydrogen bond.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly drawing the interaction on any of the molecules",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly stating weaker",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating either angle strain or suboptimal distance",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Muscle contraction relies on intracellular calcium ions binding to troponin to facilitate actin-myosin cross-bridging. Although calcium is not consumed, only redistributed, profuse sweating during exercise can lead to mild hypocalcemia. This electrolyte imbalance alters neuronal electric potential, increasing the risk of muscle cramps. To restore homeostasis, the body releases Parathyroid Hormone (PTH), which stimulates osteoclasts to resorb bone matrix and release calcium back into the bloodstream. The primary inorganic component of the bone is hydroxyapatite, $Ca_{10}(PO_4)_6(OH)_2$.",
+    "total_point": 20,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write down the balanced ionic equation for the dissociation of hydroxyapatite in water. If PTH is released and osteoclast starts to pump protons near the bones, what would happen to the solubility of hydroxyapatite in the extracellular matrix? Explain your answer. Balanced Equation of Dissociation: Explanation:",
+        "key_complete": "$Ca_{10}(PO_4)_6(OH)_2 \\to 10Ca^{2+} + 6PO_4^{3-} + 2OH^-$. Higher, because any $PO_4^{3-}$ and $OH^-$ ions from dissolved hydroxyapatites will be quickly reacted with $H^+$, shifting the equilibrium to the right by Le Chatelier's Principle.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct balanced equation $Ca_{10}(PO_4)_6(OH)_2 \\to 10Ca^{2+} + 6PO_4^{3-} + 2OH^-$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that both $PO_4^{3-}$ and $OH^-$ will react with $H^+$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "invoking Le Chatelier's Principle",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Hydroxyapatite also constitutes a major part in teeth. Why can fluorinated water (water with extra $F^-$ ions) help prevent cavity formations? Answer the following questions.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "$F^-$ ions tend to substitute $OH^-$ in the lattice of hydroxyapatite. Why is $F^-$ substitution significantly favored over $Cl^-$?",
+            "key_complete": "Fluorine is in the same period as oxygen, and $F^-$ has a similar ionic size as $OH^-$, so it fits well in the lattice cavity. $Cl^-$ is much larger than $OH^-$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that fluoride and hydroxide have similar sizes",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that $Cl^-$ is too large",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Explain why fluorapatite (fluorine-substituted hydroxyapatite) is more resistant to cavity formation compared to hydroxyapatite, which is caused by the dissolution of tooth material in acidic environments.",
+            "key_complete": "In the hydroxyapatite case, the $OH^-$ ions released react very favorably with $H^+$ to form water. However, for fluorapatite, $HF$ is a stronger acid than water. Therefore, the reaction of $H^+$ and $F^-$ is not as favorable. So its solubility will not increase as drastically as hydroxyapatite.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating that the reaction of $OH^-$ with $H^+$ is very favorable, or that water is very stable",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating that the reaction of $F^-$ with $H^+$ is less favorable, or that HF is a stronger acid than water",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "Upon activation by PTH, osteoclasts release their $H^+$ reservoir into the space between its cell membrane and the bone surface. Assume this space has a volume of $1\\,\\mu L$, total amount of released $H^+$ is 0.1 mmol, and the starting pH in the space is 7.4. Assume a temperature of 37 °C throughout this question. Given: For $H_3PO_4$ at 37 °C, $pKa_1 = 2.1$, $pKa_2 = 6.8$, and $pKa_3 = 11.6$. Hydroxyapatite has a solubility constant of $K_{sp} = 10^{-120}$. Dissociation constant of water is $K_w = 2.4\\times10^{-14}$ at 37 °C.",
+        "total_point": 13,
+        "children": [
+          {
+            "part": "i",
+            "stem": "What will be the pH after the proton dump is completed, but before any dissolution occurs?",
+            "key_complete": "$\\Delta[H^+] = \\frac{0.1\\,mmol}{1\\,\\mu L} = \\frac{0.1\\times10^{-3}\\,mol}{1\\times10^{-6}\\,L} = 100\\,M$; $[H^+] = [H^+]_0 + \\Delta[H^+] = 10^{-7.4} + 100 = 100\\,M$; $pH = -\\log(100) = -2$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct exact proton concentration (100 M)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct exact final answer (pH = -2)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Suppose that after equilibrium is achieved, the pH in the osteoclastic microenvironment is measured at 4. Write down the balanced ionic reaction equation for the complete dissolution of hydroxyapatite in this case. For phosphate species, provide only its most dominant protonation state.",
+            "key_complete": "$Ca_{10}(PO_4)_6(OH)_2 + 14H^+ \\to 10Ca^{2+} + 6H_2PO_4^- + 2H_2O$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying the products: $Ca^{2+}$, $H_2O$ and $H_2PO_4^-$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct balanced formula",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Write down the expression for the equilibrium constant for this release of calcium using your equation in c(ii), and calculate its value.",
+            "key_complete": "Award points depending on their answer to part c(ii). There could be 4 equations that could earn points in this question, each corresponding to a different protonation state of phosphate. Component reactions: A: $Ca_{10}(PO_4)_6(OH)_2 \\to 10Ca^{2+} + 6PO_4^{3-} + 2OH^-$, $K_{sp} = 10^{-120}$; B: $H^+ + OH^- \\to H_2O$, $\\frac{1}{K_w} = \\frac{1}{2.4\\times10^{-14}}$; C: $H^+ + PO_4^{3-} \\to HPO_4^{2-}$, $\\frac{1}{Ka_3} = \\frac{1}{10^{-11.6}}$; D: $H^+ + HPO_4^{2-} \\to H_2PO_4^-$, $\\frac{1}{Ka_2} = \\frac{1}{10^{-6.8}}$; E: $H^+ + H_2PO_4^- \\to H_3PO_4$, $\\frac{1}{Ka_1} = \\frac{1}{10^{-2.1}}$. 1. $Ca_{10}(PO_4)_6(OH)_2 + 14H^+ \\to 10Ca^{2+} + 6H_2PO_4^- + 2H_2O$: $K = \\frac{[Ca^{2+}]^{10}[H_2PO_4^-]^6}{[H^+]^{14}}$; reactions A + 2×B + 6×C + 6×D; $K = K_{sp}\\times(\\frac{1}{K_w})^2\\times(\\frac{1}{Ka_3})^6\\times(\\frac{1}{Ka_2})^6 = 4.36\\times10^{17}$. 2. $Ca_{10}(PO_4)_6(OH)_2 + 2H^+ \\to 10Ca^{2+} + 6PO_4^{3-} + 2H_2O$: $K = \\frac{[Ca^{2+}]^{10}[PO_4^{3-}]^6}{[H^+]^2}$; A + 2×B; $K = K_{sp}\\times(\\frac{1}{K_w})^2 = 1.736\\times10^{-93}$. 3. $Ca_{10}(PO_4)_6(OH)_2 + 8H^+ \\to 10Ca^{2+} + 6HPO_4^{2-} + 2H_2O$: $K = \\frac{[Ca^{2+}]^{10}[HPO_4^{2-}]^6}{[H^+]^8}$; A + 2×B + 6×C; $K = K_{sp}\\times(\\frac{1}{K_w})^2\\times(\\frac{1}{Ka_3})^6 = 6.912\\times10^{-24}$. 4. $Ca_{10}(PO_4)_6(OH)_2 + 20H^+ \\to 10Ca^{2+} + 6H_3PO_4 + 2H_2O$: $K = \\frac{[Ca^{2+}]^{10}[H_3PO_4]^6}{[H^+]^{20}}$; A + 2×B + 6×C + 6×D + 6×E; $K = K_{sp}\\times(\\frac{1}{K_w})^2\\times(\\frac{1}{Ka_3})^6\\times(\\frac{1}{Ka_2})^6\\times(\\frac{1}{Ka_1})^6 = 1.736\\times10^{30}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct equilibrium constant expression for the equation from c(ii) (e.g. $K = \\frac{[Ca^{2+}]^{10}[H_2PO_4^-]^6}{[H^+]^{14}}$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "listing the correct component reactions for that equation (e.g. the correct 4 reactions A, B, C, D for the $H_2PO_4^-$ case)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct final answer for that equation ($H_2PO_4^-$: within $4.2\\times10^{17}$ - $4.45\\times10^{17}$; $PO_4^{3-}$: within $1.6\\times10^{-93}$ - $1.8\\times10^{-93}$; $HPO_4^{2-}$: within $6.8\\times10^{-24}$ - $7.0\\times10^{-24}$; $H_3PO_4$: within $1.6\\times10^{30}$ - $1.8\\times10^{30}$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 3
+          },
+          {
+            "part": "iv",
+            "stem": "Is the following reaction the one taking place under the conditions described in the stem of question c? If it is, calculate the total amount of calcium released (in moles). If it is not, justify with rigorous reasoning and calculations. Pay attention to the dominant protonation state of phosphate. Disregard the values provided in c(ii) and c(iii). $Ca_{10}(PO_4)_6(OH)_2 + 8H^+ \\to 10Ca^{2+} + 6HPO_4^{2-} + 2H_2O$, $K = 2.88\\times10^{-19}$. Circle your answer: this reaction is / is not the one taking place under the conditions described in the question stem.",
+            "key_complete": "is not. Note: If students choose 'is', they can still earn the following points. Note: The following key is a guidance. Award full credit as long as the justification is logical. Since hydrogen phosphate is the dominant species, pH must be greater than 6.8. Proof by contradiction: assuming it is, try to calculate the final pH. ICE table (I / C / E): $Ca_{10}(PO_4)_6(OH)_2$: — / -s / —; $8H^+$: 100 / -8s / 100-8s; $10Ca^{2+}$: 0 / +10s / 10s; $6HPO_4^{2-}$: 0 / +6s / 6s; $2H_2O$: — / — / —. $K = \\frac{(10s)^{10}(6s)^6}{(100 - 8s)^8} = 2.88\\times10^{-19}$. Since K is very small, the equilibrium favors reactants. Therefore, s is negligible. Attempt MOSA: $\\frac{(10s)^{10}\\times(6s)^6}{(100)^8} = 2.88\\times10^{-19}$; $s = 0.084$. This result conflicts with our assumption, where $100 - 8s < 10^{-6.8} \\equiv s > 12.5$ or $100 - 8s < 10^{-7.8} \\equiv s > 12.5$. Alternatively, $pH = -\\log(100 - 8s) = -\\log(99.328) = -1.997 < 6.8$. Therefore, pH cannot be greater than 6.8. This means that this reaction is not the one taking place under the conditions described in the question stem.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly choosing \"is not\" with some justification",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "identifying pH > 6.8 or pH > 7.8 with correct reasoning",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly substituting in the expression for K",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "attempting MOSA by ignoring s on the numerator",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct s within the range of 0.07 - 0.09",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating the conflict precisely",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 6
+          }
+        ]
+      }
+    ]
+  }
+]

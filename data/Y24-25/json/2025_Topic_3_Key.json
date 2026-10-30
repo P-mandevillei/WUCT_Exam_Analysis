@@ -1,0 +1,1097 @@
+[
+  {
+    "part": "1",
+    "stem": "Ammonium perchlorate ($NH_4ClO_4$) is a powerful oxidizer widely used in fireworks as it can rapidly decompose and release a significant amount of energy, causing the bright white flash observed when fireworks are set off. The molar mass of $NH_4ClO_4$ is given as 117.49 g/mol.",
+    "total_point": 15,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The following unbalanced chemical equation produces the bright flash seen in fireworks: $NH_4ClO_4(s) \\to N_2(g) + H_2O(g) + HCl(g) + O_2(g)$",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Balance the chemical equation.",
+            "key_complete": "$4NH_4ClO_4(s) \\to 2N_2(g) + 6H_2O(g) + 4HCl(g) + 5O_2(g)$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "at least two blanks are filled in correctly",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "all five blanks are filled in correctly",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "2.0 mol of the $N_2$ gas that was produced then underwent an isothermal expansion. Initially, the gas was at a fixed pressure of 1.0 atm and a volume of 3.0 L, and after the expansion, it was at a final volume of 20.0 L. Assuming the $N_2$ gas behaves ideally, calculate the $\\Delta S$ in J/K.",
+            "key_complete": "At constant temperature, $\\Delta S = nR\\ln\\left(\\frac{V_2}{V_1}\\right)$; $\\Delta S = (2.0\\,mol)\\left(8.314\\,\\frac{J}{mol\\cdot K}\\right)\\left(\\ln\\left(\\frac{20.0\\,L}{3.0\\,L}\\right)\\right)$; $\\Delta S = 31.55\\,J/K$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correctly using/substituting the $\\Delta S$ equation",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "The reaction with the ammonium perchlorate is performed in a bomb calorimeter. If the temperature of the calorimeter rises from 35.4 °C to 558.89 °C, and the heat capacity of the calorimeter is 6780 $\\frac{J}{°C}$, determine the heat of decomposition of 704.94 g $NH_4ClO_4$ in kJ/mol.",
+        "key_complete": "$q_{calorimeter} = C_{cal}\\Delta T = \\left(6780\\,\\frac{J}{°C}\\right)\\left(\\frac{1\\,kJ}{1000\\,J}\\right)(558.89\\,°C - 35.4\\,°C) = 3549.26\\,kJ$; $q_{rxn} = -q_{calorimeter} = -3549.26\\,kJ$; $704.94\\,g\\,NH_4ClO_4\\times\\frac{1\\,mol\\,NH_4ClO_4}{117.49\\,g\\,NH_4ClO_4} = 6\\,mol\\,NH_4ClO_4$; $-\\frac{3549.26\\,kJ}{6\\,mol\\,NH_4ClO_4} = -591.54\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly solving for $q_{rxn}$ (negative value)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly solving for mol $NH_4ClO_4$ reacted",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Now consider the chemical reaction under standard temperature and pressure conditions. Using -590 kJ/mol as the heat of decomposition, calculate $\\Delta H^\\circ_f$ for $NH_4ClO_4$ in kJ/mol using the heats of formation provided. <img alt='table of standard heats of formation: HCl(g) -92.3 kJ/mol; H2O(g) -241.8 kJ/mol'>",
+        "key_complete": "$\\Delta H^\\circ_f$ is calculated for 1 mol of $NH_4ClO_4$, therefore the decomposition reaction for $NH_4ClO_4$ is: $NH_4ClO_4(s) \\to \\frac{1}{2}N_2(g) + \\frac{3}{2}H_2O(g) + HCl(g) + \\frac{5}{4}O_2(g)$. $\\Delta H^\\circ_{rxn} = \\sum n_{product}\\Delta H^\\circ_f(products) - \\sum n_{reactant}\\Delta H^\\circ_f(reactants)$; $\\sum n_{product}\\Delta H^\\circ_f(products) = \\frac{3}{2}(-241.8\\,kJ/mol) + (-92.3\\,kJ/mol) = -455\\,kJ/mol$; $\\Delta H^\\circ_{rxn} = -455\\,kJ/mol - \\Delta H^\\circ_f(NH_4ClO_4)$; $-590\\,kJ/mol = -455\\,kJ/mol - \\Delta H^\\circ_f(NH_4ClO_4)$; $\\Delta H^\\circ_f(NH_4ClO_4) = 135\\,kJ/mol$. Alternate (using originally balanced equation): $\\sum n_{product}\\Delta H^\\circ_f(products) = 6(-241.8\\,kJ/mol) + 4(-92.3\\,kJ/mol) = -1820\\,kJ/mol$; $4(\\Delta H^\\circ_{rxn}) = -1820\\,kJ - 4(\\Delta H^\\circ_f(NH_4ClO_4))$; $-2360\\,kJ/mol = -1820\\,kJ/mol - 4(\\Delta H^\\circ_f(NH_4ClO_4))$; $\\Delta H^\\circ_f(NH_4ClO_4) = 135\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly solving for $\\Delta H^\\circ_f(products)$ (-455 kJ/mol per mol $NH_4ClO_4$, or -1820 kJ/mol using the originally balanced equation)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly using/substituting into $\\Delta H^\\circ_{rxn}$ equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer (135 kJ/mol)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "Using the following bond enthalpies, estimate the value of energy released when the bonds of the product molecules are formed in kJ/mol. <img alt='table of bond enthalpies (kJ/mol): N—N 163; N=N 418; N≡N 945; O—H 463; O—O 146; O=O 498; H—Cl 432'>",
+        "key_complete": "Products Formed: $2N_2 + 6H_2O + 4HCl + 5O_2$. Energy Released to Form: $2(945\\,kJ/mol) + 12(463\\,kJ/mol) + 4(432\\,kJ/mol) + 5(498\\,kJ/mol) = 11664\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using/substituting into energy released equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "There are two methods to calculate $\\Delta H^\\circ_f\\,NH_4ClO_4(s)$: (1) using the heats of formation for the constituent elements or (2) using the bond enthalpies to calculate $\\Delta H^\\circ_f\\,NH_4ClO_4(g)$ and then using $\\Delta H$ for the phase change to the solid state. Focusing on the heats of formation and bond enthalpies (and not the $\\Delta H$ phase change), explain what each is and provide an explanation as to why calculations using the two methods would provide slightly different values.",
+        "key_complete": "Heat of formation is the energy absorbed or released in order to form a molecule at constant pressure, while bond enthalpy represents the energy required to break a chemical bond in the gaseous phase. Bond enthalpy values are calculated as an average across all molecules containing the particular bond leading to the different values for computations using each method.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly defining heat of formation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly defining bond enthalpy",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that bond enthalpies are average values (less accurate)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "2",
+    "stem": "When plant material is placed in an ozone chamber, a chemiluminescence reaction occurs where nitric oxide, $NO(g)$, from the plant reacts with ozone, $O_3(g)$. This generates excited-state nitrogen dioxide gas, $NO_2(g)$, that emits light to return to its ground state, causing the plant material to become a \"green lamp.\" The reaction steps that occur are as follows: Step 1: $NO(g) + O_3(g) \\underset{k_{-1}}{\\overset{k_1}{\\leftrightarrow}} NO_2^*(g) + O_2(g)$; Step 2: $NO_2^*(g) \\xrightarrow[h\\nu]{k_2} NO_2(g)$. Note: * means the molecule is excited",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Briefly explain what would happen to the formation of $NO_2(g)$ if you increase the pressure of your experiment.",
+        "key_complete": "There is an equal number of moles of product and reactant gas in Step 1. Therefore, increasing the pressure would not shift the reaction in Step 1, so the formation of $NO_2^*$ would remain unaffected. From the reaction in Step 2, we see that if the formation of $NO_2^*$ is unaffected, then the formation of $NO_2$ is also unaffected.",
+        "key_breakdown": [
+          [
+            {
+              "key": "stating that there are equal number of moles of product/reactant gas in Step 1",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that reaction in Step 1 would not shift/formation of $NO_2^*$ is unaffected",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that formation of $NO_2$ is unaffected",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "The second step is the rate-determining step. Given the rate constant $k = 0.15\\,\\frac{1}{s}$, calculate the time it takes for the reaction to go halfway to completion.",
+        "key_complete": "For a first-order reaction, $\\ln[A] = -kt + \\ln[A]_0$, let $[A] = \\frac{[A]_0}{2}$; $\\ln\\left(\\frac{[A]_0}{[A]}\\right) = kt$; $\\ln(2) = 0.15\\,\\frac{1}{s}\\,t$; $t = \\frac{\\ln(2)}{0.15\\,\\frac{1}{s}}$; $t = 4.62\\,s$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using $[A] = \\frac{[A]_0}{2}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly using/substituting into the first-order equation",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "Using a steady-state approximation, find the rate of formation of $NO_2(g)$. Use partial pressures when writing the rate laws.",
+        "key_complete": "$Rate = k_2P_{NO_2^*}$. For a steady-state approximation, the production and consumption rates of the intermediate $NO_2^*$ are equal: $k_1P_{NO}P_{O_3} = k_{-1}P_{NO_2^*}P_{O_2} + k_2P_{NO_2^*}$; $P_{NO_2^*} = \\frac{k_1P_{NO}P_{O_3}}{k_{-1}P_{O_2} + k_2}$; $Rate = \\frac{k_1k_2P_{NO}P_{O_3}}{k_{-1}P_{O_2} + k_2}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "using the correct rate law expression $Rate = k_2P_{NO_2^*}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly equating the production and consumption rates of $NO_2^*$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "d",
+        "stem": "When running the overall chemiluminescence reaction, at 298 K, you record a rate constant of $0.12\\,\\frac{1}{s}$, and at 318 K, you record a rate constant of $0.45\\,\\frac{1}{s}$. Calculate your experimental activation energy $E_a$ in $\\frac{kJ}{mol}$ for the reaction.",
+        "key_complete": "$\\ln\\left(\\frac{k_2}{k_1}\\right) = \\frac{-E_a}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)$; $\\ln\\left(\\frac{0.45\\,\\frac{1}{s}}{0.12\\,\\frac{1}{s}}\\right) = \\frac{-E_a}{0.008314\\,\\frac{kJ}{mol\\cdot K}}\\left(\\frac{1}{318\\,K} - \\frac{1}{298\\,K}\\right)$; $1.322 = \\left(-0.0254\\,\\frac{mol}{kJ}\\right)(-E_a)$; $E_a = 52.1\\,kJ/mol$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using/substituting into the equation to find $E_a$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "Draw the reaction coordinate diagram for the reaction in Step 2 on the axes provided below. Label the reactants, products, activation energy, and $\\Delta G$. <img alt='empty axes with Energy on the vertical axis and Reaction Coordinate on the horizontal axis'>",
+        "key_complete": "<img alt='reaction coordinate diagram: energy starts at a plateau labeled NO2* (reactants), rises to a peak (activation energy marked by an arrow from the reactant level to the peak), then drops to a much lower plateau labeled NO2 (products); a vertical arrow between the reactant and product levels is labeled Delta G; the products are lower than the reactants (exothermic)'>",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct shape of graph (exothermic since emits light)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly labeling reactants ($NO_2^*$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly labeling products ($NO_2$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly labeling activation energy",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly labeling $\\Delta G$",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 5
+      }
+    ]
+  },
+  {
+    "part": "3",
+    "stem": "One way to identify what metal ions are present in a mixture is through a flame test, where a metal sample is lit on fire, causing it to give off a characteristic color. This occurs as the heat excites the atoms, promoting their electrons to higher energy orbitals, and when they return to their ground state, the atoms emit light within the visible region. Since the gaps between energy levels are unique to each element, we can use the specific color given off to determine the metal ion species present. Investigate this phenomenon and use the following table throughout. <img alt='flame test procedure: (1) a nichrome wire with a wooden handle is dipped in a beaker of hydrochloric acid, (2) the wire picks up a small sample to test from a dish, (3) the wire is placed in a hot bunsen flame and the color is observed'> <img alt='table of color vs wavelength range (nm): Red 625 - 740; Orange 590 - 625; Yellow 565 - 590; Green 520 - 565; Blue 465 - 520; Violet 380 - 465'>",
+    "total_point": 19,
+    "children": [
+      {
+        "part": "a",
+        "stem": "Write out the ground state electron configuration for each of the following elements. Do not use a noble gas abbreviation.",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Barium (Ba)",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^2$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct electron configuration $1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^2$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Sodium (Na)",
+            "key_complete": "$1s^22s^22p^63s^1$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct electron configuration $1s^22s^22p^63s^1$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "Cesium (Cs)",
+            "key_complete": "$1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^1$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct electron configuration $1s^22s^22p^63s^23p^64s^23d^{10}4p^65s^24d^{10}5p^66s^1$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "The color that appears in the flame test is related to the most probable electronic transition for the metal atom. This is typically the transition from the highest energy occupied atomic orbital to the next unoccupied atomic orbital that an additional electron would occupy. State these atomic orbitals for each of the following elements.",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Barium (Ba) Highest Occupied: ____ Next Unoccupied: ____",
+            "key_complete": "Highest Occupied: 6s; Next Unoccupied: 4f",
+            "key_breakdown": [
+              [
+                {
+                  "key": "highest occupied: 6s",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "next unoccupied: 4f",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Sodium (Na) Highest Occupied: ____ Next Unoccupied: ____",
+            "key_complete": "Highest Occupied: 3s; Next Unoccupied: 3p",
+            "key_breakdown": [
+              [
+                {
+                  "key": "highest occupied: 3s",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "next unoccupied: 3p",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "iii",
+            "stem": "Cesium (Cs) Highest Occupied: ____ Next Unoccupied: ____",
+            "key_complete": "Highest Occupied: 6s; Next Unoccupied: 4f",
+            "key_breakdown": [
+              [
+                {
+                  "key": "highest occupied: 6s",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "next unoccupied: 4f",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "When sodium undergoes a flame test, it emits yellow light. Assume that the magnitude of the energy of the outermost electron in its final state is $5.2480\\times10^{-19}\\,J$. Use the table given at the start of this question to determine the range of allowable energy magnitudes for the electron's initial state. Write your answer on the line below.",
+        "key_complete": "Energy Range for the Initial State: $1.7321\\times10^{-19}\\,J$ to $1.8811\\times10^{-19}\\,J$. From the table: yellow light has a wavelength ranging from 590 nm to 565 nm. Upper Bound: 565 nm: $\\Delta E = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{565\\times10^{-9}\\,m} = 3.5159\\times10^{-19}\\,J$; $\\Delta E = E_f - E_i$; $E_i = 5.2480\\times10^{-19}\\,J - 3.5159\\times10^{-19} = 1.7321\\times10^{-19}\\,J$. Lower Bound: 590 nm: $\\Delta E = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{590\\times10^{-9}\\,m} = 3.3669\\times10^{-19}\\,J$; $\\Delta E = E_f - E_i$; $E_i = 5.2480\\times10^{-19}\\,J - 3.3669\\times10^{-19} = 1.8811\\times10^{-19}\\,J$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly solving for $\\Delta E$ for upper bound (565 nm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly solving for $E_i$ for upper bound (565 nm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly solving for $\\Delta E$ for lower bound (590 nm)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly solving for $E_i$ for lower bound (590 nm)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "d",
+        "stem": "When cesium undergoes a flame test, the outermost electron experiences an energy change of 2.684 eV. What wavelength of light does this correspond to (in nm)? According to the table, what color is this?",
+        "key_complete": "Wavelength: 462 nm; Color: Violet. $2.684\\,eV\\times\\frac{1.602\\times10^{-19}\\,J}{1\\,eV} = 4.2998\\times10^{-19}\\,J$; $\\Delta E = \\frac{hc}{\\lambda}$; $\\lambda = \\frac{hc}{\\Delta E} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{4.2998\\times10^{-19}\\,J} = 4.6200\\times10^{-7}\\,m = 462\\,nm$. Using the table given, 462 nm corresponds to a violet color.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly solving for $\\lambda$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating violet as the color",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "e",
+        "stem": "When barium undergoes a flame test, it emits a green light. Based on your answer in part d, do you expect the magnitude of the energy change of the barium atom to be greater or less than that of a cesium atom?",
+        "key_complete": "From part d, we can see that cesium emits a violet light, corresponding to a lower wavelength and therefore a greater magnitude of energy change compared to the green light emitted by barium. Therefore, the magnitude of energy change of the barium atom should be less than that of a cesium atom. *answers may vary depending on how student answered part d",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly comparing wavelength and magnitude of energy change between the two metal atoms",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the barium atom should have a lower magnitude of energy change (answers may vary depending on how student answered part d)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "f",
+        "stem": "Using the two energy level diagrams below, depict two different electron configurations for neutral Si, one which (i) violates the Pauli Exclusion Principle, and the other which (ii) violates Hund's Rule. Note: you should still follow the ground configuration rule for both parts.",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Pauli Exclusion Principle Violation: <img alt='blank orbital box diagram with vertical Energy axis and boxes for 1s, 2s, 2p (three boxes), 3s, and 3p (three boxes)'>",
+            "key_complete": "<img alt='orbital box diagram for Si: 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑↓ ↑↓, 3s ↑↑ (two parallel up spins in the same orbital, the second highlighted in blue), 3p ↑ ↑ and one empty box'> Other variations are possible, but they should be similar to what is shown in the key.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "a correct Si configuration that violates the Pauli Exclusion Principle (e.g., two electrons with the same spin in the 3s orbital); other variations are possible but should be similar to the key",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Hund's Rule Violation: <img alt='blank orbital box diagram with vertical Energy axis and boxes for 1s, 2s, 2p (three boxes), 3s, and 3p (three boxes)'>",
+            "key_complete": "<img alt='orbital box diagram for Si: 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑↓ ↑↓, 3s ↑↑ (as drawn in the key), 3p ↑ in the first box and ↓ (highlighted in blue) in the second box, third box empty — the two unpaired 3p electrons have opposite spins'> Other variations are possible, but they should be similar to what is shown in the key.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "a correct Si configuration that violates Hund's Rule (e.g., the two unpaired 3p electrons in separate orbitals with opposite spins); other variations are possible but should be similar to the key",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "4",
+    "stem": "Semiconductors are a class of metalloid elements defined by having a conductivity between a metal and an insulator. Like metals, semiconductors can absorb light when electrons are excited to higher energy states and release light when the electrons relax to lower energy states. We can think of the continuous range of energy levels that an electron can occupy within metal and metalloid solids as energy \"bands\". In a semiconductor crystalline structure, electrons must be excited from the valence band (the highest energy band the electrons normally occupy) to the conduction band (which normally contains no electrons) to allow the electrons to move freely between atoms and therefore conduct electricity. The energy difference between these two bands is called the \"band gap.\" When these electrons are excited, they leave behind a positive \"hole\" in the valence band. As electrons move through metal and metalloid atoms, they can fall from the conduction band to fill a hole in the valence band, thus emitting light. <img alt='band diagram: a valence band at the bottom filled with electrons (e⁻) and one hole (empty circle), a conduction band at the top with one electron that was excited upward from the hole (arrow), and a double-headed arrow between the bands labeled Band gap'>",
+    "total_point": 18,
+    "children": [
+      {
+        "part": "a",
+        "stem": "One use of semiconductors is in photodiodes - an electronic component that converts light into a current proportional to the light's intensity. Consider an automatic street light that uses a photodiode to sense when the sunlight's power is below 25 W. The radiation emitted by the sun when the power falls below the threshold is 500 nm. What is the photon rate ($\\frac{photons}{second}$) of the sunlight when the street light first turns on? Note: Power is equal to the energy of a photon times the photon rate and 1 W = 1 J/s.",
+        "key_complete": "$E_{ph} = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{(500\\times10^{-9}\\,m)} = 3.973\\times10^{-19}\\,J$; $Power = E_{ph}\\times Photon\\ Rate = (3.973\\times10^{-19}\\,J)(Photon\\ Rate) = 25\\,W$; $Photon\\ Rate = 6.293\\times10^{19}\\,\\frac{photons}{second}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using/substituting into equation for $E_{ph}$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly using/substituting into equation for power",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "b",
+        "stem": "Given that germanium has a band gap of 0.77 eV, explain whether or not light from the visible spectrum (380 to 700 nm) can activate the street light. Show your calculations and then write your explanation below.",
+        "key_complete": "$0.77\\,eV\\times\\frac{1.602\\times10^{-19}\\,J}{1\\,eV} = 1.2235\\times10^{-19}\\,J$; $E_{ph} = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{\\lambda} = 1.2235\\times10^{-19}\\,J$; $\\lambda = 1610\\,nm$. Therefore a wavelength of 1610 nm is needed to provide enough energy to activate the street light. Since all light from the visible range has a shorter wavelength than this, all of the visible light spectrum will provide enough energy to activate the street light. Alternate: We only need to check if the energy from the longest wavelength of light (which corresponds to the lowest energy) will activate the light. Band Gap is $0.77\\,eV\\times\\frac{1.602\\times10^{-19}\\,J}{1\\,eV} = 1.2235\\times10^{-19}\\,J$; $E_{ph} = \\frac{hc}{\\lambda} = \\frac{(6.626\\times10^{-34}\\,Js)(2.998\\times10^{8}\\,m/s)}{700\\times10^{-9}\\,m}$; $E_{ph} = 2.838\\times10^{-19}\\,J$. The lowest energy that light can provide is greater than the band gap, therefore all of the visible light spectrum will provide enough energy to activate the street light.",
+        "key_breakdown": [
+          [
+            {
+              "key": "correct substitution into equation for energy of a photon depending on method (band gap energy for λ, or 700 nm for the photon energy)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly solving for $\\lambda$ (1610 nm) or $E_{ph}$ ($2.838\\times10^{-19}\\,J$) depending on method",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly stating that all light from the visible spectrum will activate the light",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      },
+      {
+        "part": "c",
+        "stem": "The work function of a metal is the minimum amount of energy required to remove an electron from its surface. Explain why Silicon's work function (4.85 eV) is slightly greater than Germanium's (4.80 eV) using effective nuclear charge and electron shielding to explain your answer.",
+        "key_complete": "The highest energy electron is in a 3p orbital for Silicon and a 4p orbital for Germanium. Therefore, Germanium's valence electrons are more shielded due to the greater number of core electrons. As a result, Germanium's effective nuclear charge is lower and it is easier to remove its outermost electron giving it a lower work function.",
+        "key_breakdown": [
+          [
+            {
+              "key": "relating highest energy orbital to shielding effect",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "relating effective nuclear charge to work function",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "Semiconductors such as diodes are also used in solar panels to convert light energy into a current. Consider a silicon solar panel with a work function of 4.85 eV. Below is a graph plotting the relationship $KE = h\\nu - \\phi$, with kinetic energy of an excited electron (eV) on the y-axis and the frequency of the incident radiation ($10^{15}$ Hz) on the x-axis. Calculate and interpret the values of the slope, x-intercept, and y-intercept of the graph. <img alt='graph of KE (y-axis) versus frequency (x-axis, ticks at 1, 2, 3): a straight line with positive slope starting at a negative y-intercept and crossing the x-axis between 1 and 2'> Interpretation of slope (1 point); Value of slope (1 point); Interpretation of y-intercept (1 point); Value of y-intercept (1 point); Interpretation of x-intercept (1 point); Value of x-intercept (1 point)",
+        "key_complete": "Interpretation of slope: Using the equation $KE = h\\nu - \\phi$, we see that the value of the slope is Planck's constant. Value of slope: $6.626\\times10^{-34}\\,Js\\times\\frac{1\\,eV}{1.602\\times10^{-19}\\,J} = 4.136\\times10^{-15}\\,eVs$ (unit of y axis is eV). Interpretation of y-intercept: Using the equation $KE = h\\nu - \\phi$, we see that the value of the y-intercept is the work function. Value of y-intercept: $4.85\\,eV$. Interpretation of x-intercept: The x-intercept represents the threshold frequency required for an electron to be ejected. Value of x-intercept: $\\nu = \\frac{(4.85\\,eV)(1.602\\times10^{-19}\\,J/eV)}{6.626\\times10^{-34}\\,Js} = 1.1726\\times10^{15}\\,Hz$ (occurs when $h\\nu = \\phi$). Alternate: $\\nu = \\frac{4.85\\,eV}{4.136\\times10^{-15}\\,eV\\,s} = 1.1726\\times10^{15}\\,Hz$ (uses value of slope). *will also accept 1.1726 if calculations shown are correct since graph is in units of $10^{15}$ Hz",
+        "key_breakdown": [
+          [
+            {
+              "key": "interpretation of slope: the slope is Planck's constant",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "value of slope: $4.136\\times10^{-15}\\,eVs$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "interpretation of y-intercept: the y-intercept is the work function",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "value of y-intercept: $4.85\\,eV$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "interpretation of x-intercept: the threshold frequency required for an electron to be ejected",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "value of x-intercept: $1.1726\\times10^{15}\\,Hz$ (also accept 1.1726 if calculations shown are correct since graph is in units of $10^{15}$ Hz)",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 6
+      },
+      {
+        "part": "e",
+        "stem": "LEDs (Light Emitting Diodes) function similarly to photodiodes, but convert electrical energy to light instead. These semiconductors can be \"doped\", meaning that different chemical materials can be added to change their electrical conductivity. Typically, the valence band is doped with a p-type material that provides excess holes, and the conduction band is doped with an n-type material that provides excess electrons to fill the valence band holes. When an electrical current is passed through the LED, electrons fall down from the conduction band to fill the excess holes and emit light.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Propose an explanation for why Group 3 elements such as boron, aluminum, and gallium make good p-type materials by providing excess holes in the valence band. Hint: focus on the number of valence electrons and covalent bonds formed for these elements.",
+            "key_complete": "Group 3 elements have 3 valence electrons, thus, they will only form 3 bonds with nearby atoms. Therefore there aren't enough valence electrons to fill their octet, thus creating a hole.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "relating number of valence electrons to number of bonds formed",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating lack of valence electrons/bonds to formation of hole",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Propose an explanation for why group 5 elements such as phosphorus make good n-type materials by providing excess electrons to fill in valence band holes. Hint: focus on the number of valence electrons and covalent bonds formed for these elements.",
+            "key_complete": "Group 5 elements have 5 valence electrons, thus, they will form 4 bonds with nearby atoms to fill their octet and then have a single remaining electron that can fill in excess holes in the valence band.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "relating number of valence electrons to number of bonds formed",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating extra available electron to filling of hole in valence band",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "part": "5",
+    "stem": "Many organisms in our world exhibit the fascinating phenomenon of bioluminescence. Fireflies, jellyfish, squids, fungi, worms, and various insects all have the ability to naturally produce light. But how do they do it? To answer this question, let's look at perhaps the most famous bioluminescent creature, the firefly, which uses a molecule known as luciferin in order to glow. The overall bioluminescence reaction is given as follows: $Luciferin + ATP + O_2 \\to PP_i + AMP + CO_2 + OxyL + Light$",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "The table below displays a list of experiments that were carried out involving this bioluminescence process. Use the given data to answer the following questions. <img alt='table of experiments with columns Experiment #, [Luciferin] (M), [ATP] (M), [O2] (M), [PPi] (M), Initial Reaction Rate (M/s): 1: 0.010, 0.020, 0.030, 0.010, 4.79×10^-6; 2: 0.020, 0.020, 0.030, 0.010, 9.58×10^-6; 3: 0.010, 0.040, 0.030, 0.010, 9.58×10^-6; 4: 0.010, 0.020, 0.060, 0.010, 9.58×10^-6; 5: 0.010, 0.020, 0.030, 0.020, 2.40×10^-6'>",
+        "total_point": 3,
+        "children": [
+          {
+            "part": "i",
+            "stem": "List the reaction order with respect to each molecule tested and with respect to the overall reaction.",
+            "key_complete": "Luciferin, ATP, and $O_2$ have an reaction order of 1, and $PP_i$ has a reaction order of -1. The overall reaction order is 2 $(1 + 1 + 1 - 1 = 2)$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct reaction orders: luciferin, ATP, and $O_2$ are order 1, and $PP_i$ is order -1",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct overall reaction order of 2",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Using the reactant orders determined in part (i), write the rate law for the reaction.",
+            "key_complete": "$Rate = k[luciferin][ATP][O_2][PP_i]^{-1}$ or $Rate = k\\frac{[luciferin][ATP][O_2]}{[PP_i]}$ *answer may vary depending on how student answered part (i)",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct rate law $Rate = k\\frac{[luciferin][ATP][O_2]}{[PP_i]}$ (answer may vary depending on how student answered part (i))",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Calculate the rate constant k for the following hypothetical scenarios with proper units. Assume that all four molecules in the given table are present in the rate law for the overall reaction and have whole number reaction orders. If not enough information is provided to make the calculation, write \"N/A\" and provide a brief justification for why it is not possible.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Experiment 4, where the overall reaction order is 8, luciferin and $PP_i$ each have a reaction order of 1, and the reaction order of ATP is twice that of $O_2$.",
+            "key_complete": "The values for the reaction orders that make the conditions true are that luciferin and $PP_i$ have a reaction order of 1, ATP has a reaction order of 4, and $O_2$ has a reaction order of 2. Therefore, the rate law expression is: $Rate = k[luciferin][ATP]^4[O_2]^2[PP_i]$. Plugging in the values from Experiment 4: $9.58\\times10^{-6}\\,M/s = k(0.01\\,M)[0.02\\,M]^4[0.06\\,M]^2[0.01\\,M]$; $k = 1.663\\times10^{8}\\,M^{-7}s^{-1}$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct reaction orders/rate law $Rate = k[luciferin][ATP]^4[O_2]^2[PP_i]$",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correct answer for k ($1.663\\times10^{8}\\,M^{-7}s^{-1}$)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Experiment 5, where the overall reaction order is 3, ATP has the highest reaction order of the reactants with a reaction order of 2, and $O_2$ and $PP_i$ have the same reaction order.",
+            "key_complete": "N/A, there are multiple possible negatives values for $O_2$ and $PP_i$ that would make the given conditions true.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct answer of N/A",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "valid explanation (there are multiple possible negative values for $O_2$ and $PP_i$ that would make the given conditions true)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "The reaction steps for the bioluminescence reaction are given below: Step 1 (Fast): $Luciferin + ATP + Luciferase \\underset{k_{-1}}{\\overset{k_1}{\\leftrightarrow}} L-AMP + PP_i$; Step 2 (Slow): $L-AMP + O_2 \\xrightarrow{k_2} OxyL^* + AMP + CO_2 + Luciferase$; Step 3 (Fast): $OxyL^* \\overset{k_3}{\\leftrightarrow} OxyL + Light$",
+        "total_point": 2,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Identify the intermediate(s) in the overall reaction. If there are none present, state \"none.\"",
+            "key_complete": "The intermediates are $L-AMP$ and $OxyL^*$.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying the intermediates $L-AMP$ and $OxyL^*$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "Identify the catalyst(s) in the overall reaction. If there are none present, state \"none.\"",
+            "key_complete": "The catalyst is luciferase.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "identifying luciferase as the catalyst",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "d",
+        "stem": "Using the reaction steps provided, write the overall rate law for the reaction. Show ALL work. If the rate law is provided without adequate work shown, NO credit will be given.",
+        "key_complete": "The overall rate law is based on the rate law for the rate-determining step: $Rate = k_2[L-AMP][O_2]$. Since $L-AMP$ is an intermediate, it cannot be in the overall rate law, and therefore must be replaced using the fast equilibrium step, where the forward and reverse reaction rates are equal. $k_1[luciferin][ATP] = k_{-1}[L-AMP][PP_i]$; $[L-AMP] = \\frac{k_1[luciferin][ATP]}{k_{-1}[PP_i]}$; $Overall\\ Rate = \\frac{k_1k_2[luciferin][ATP][O_2]}{k_{-1}[PP_i]}$",
+        "key_breakdown": [
+          [
+            {
+              "key": "correctly using rate-determining/slowest step for rate law ($Rate = k_2[L-AMP][O_2]$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correctly equating forward/reverse reaction rates to solve for concentration of intermediate ($L-AMP$)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating correct expression for $[L-AMP]$",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer if adequate work is shown",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 4
+      },
+      {
+        "part": "e",
+        "stem": "A firefly's ability to produce light is dependent on the environment. At higher elevations, less oxygen is available due to the lower atmospheric pressure. This means that if a firefly traveled from a low altitude to a sufficiently higher altitude, it would no longer have enough $O_2$ to carry out Step 2 in the bioluminescence process, and thus would no longer be able to produce light. Predict how a lack of oxygen availability would affect the reactions in Steps 1, 2, and 3.",
+        "key_complete": "If there was a lack of $O_2$, then the intermediate L-AMP would not be consumed as a reactant, and the reaction in Step 1 would reach a new equilibrium between its reactants and products. The reactions in Steps 2 and 3 would not proceed.",
+        "key_breakdown": [
+          [
+            {
+              "key": "relating lack of $O_2$ to lack of consumption of L-AMP",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the reaction in Step 1 would reach a new equilibrium",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "stating that the reactions in Steps 2 and 3 would not proceed",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 3
+      }
+    ]
+  },
+  {
+    "part": "6",
+    "stem": "Gemstones are known for their luster or high shine. In the following questions, you will investigate some of the phenomena behind this characteristic.",
+    "total_point": 16,
+    "children": [
+      {
+        "part": "a",
+        "stem": "We will start by examining diamonds. Diamonds are carbon allotropes and are considered to be covalent network solids, categorized by extensive covalent bonding and high melting points. A portion of the structure of diamond is provided below. <img alt='ball-and-stick fragment of the diamond lattice: carbon atoms each bonded tetrahedrally to four neighbors forming fused six-membered rings'>",
+        "total_point": 6,
+        "children": [
+          {
+            "part": "i",
+            "stem": "Diamonds are known to be extremely hard as well as quite brittle. Using your knowledge of covalent network solids and the bonding in diamonds, provide a brief explanation for this duality.",
+            "key_complete": "Diamonds are strong due to the continuous network of strong covalent bonds that form the molecule. However, because this network is so rigid, when force is applied, the bonds cannot shift to absorb all the energy and crack, thus making diamond brittle.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "relating hardness of diamond to strong continuous network of covalent bonds",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "relating rigidity of diamond to its brittleness (inability for bonds to shift to absorb all the energy)",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 2
+          },
+          {
+            "part": "ii",
+            "stem": "Provided below is the structure of graphene, another carbon allotrope. <img alt='structure of graphene: a flat hexagonal (honeycomb) lattice of carbon atoms with alternating single and double bonds'> Graphene is known to be a good electrical conductor, while diamonds are known to be poor electrical conductors. Based on the structural differences between these two carbon allotropes, provide a brief explanation for the difference seen in electrical conductivity.",
+            "key_complete": "The carbons in diamond are all $sp^3$ hybridized with no pi bond present, therefore there are no delocalized electrons that can carry charge throughout the structure. On the other hand, the carbons in graphene are all $sp^2$ hybridized, meaning that there is a large conjugated pi system that allows for the delocalization of electrons to carry charge throughout the structure.",
+            "key_breakdown": [
+              [
+                {
+                  "key": "stating correct hybridization of diamond ($sp^3$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "stating correct hybridization of graphene ($sp^2$)",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly relating the hybridization of diamond to its electrical conductivity/carrying of charge",
+                  "point": 1
+                }
+              ],
+              [
+                {
+                  "key": "correctly relating the hybridization of graphene to its electrical conductivity/carrying of charge",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 4
+          }
+        ]
+      },
+      {
+        "part": "b",
+        "stem": "Next, we will explore the color of emeralds and rubies. To do this, we will examine phenomena that occur within the d orbitals of elements in the third row of the periodic table and beyond. Empty d orbitals can be used to form hybrid atomic orbitals allowing for the bonding seen in expanded octets. Predict the hybridization of the following compounds. Note: Not all compounds hybridize their d orbitals!",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "$ClF_3$",
+            "key_complete": "$sp^3d$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$sp^3d$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "$PCl_4^+$",
+            "key_complete": "$sp^3$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$sp^3$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "$IF_4^-$",
+            "key_complete": "$sp^3d^2$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$sp^3d^2$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "$SF_4$",
+            "key_complete": "$sp^3d$",
+            "key_breakdown": [
+              [
+                {
+                  "key": "$sp^3d$",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      },
+      {
+        "part": "c",
+        "stem": "As transition metal complexes absorb light, the electrons in the lower energy d orbitals can then be excited to the higher energy d orbitals, allowing the complexes to display a variety of brilliant colors. The red color in rubies and the green color in emeralds are both caused by chromium ions. Using your knowledge of the electromagnetic spectrum, which gemstone must be absorbing light of a longer wavelength? Provide a brief explanation for your reasoning.",
+        "key_complete": "Rubies reflect red light, meaning they absorb green light, while emeralds reflect green light, meaning they absorb red light. Red light has a longer wavelength than green light, therefore, emeralds absorb light of a longer wavelength.",
+        "key_breakdown": [
+          [
+            {
+              "key": "reasonable justification of the light rubies and emeralds each absorb (rubies absorb green light, emeralds absorb red light)",
+              "point": 1
+            }
+          ],
+          [
+            {
+              "key": "correct answer that emeralds absorb light of a longer wavelength",
+              "point": 1
+            }
+          ]
+        ],
+        "total_point": 2
+      },
+      {
+        "part": "d",
+        "stem": "In coordinated complexes involving transition metals, the electrons in the ligands repel electrons in the metals' d orbitals, leading to a phenomenon called \"d-orbital splitting\", where two of the d orbitals experience more repulsion and therefore have a higher energy state. We can generalize what these d orbitals would look like below. <img alt='d-orbital splitting diagram: two higher-energy orbital lines above three lower-energy orbital lines'> We can place valence electrons of transition metals in these orbitals following Hund's Rule. For certain elements, there are multiple configurations - the one with more unpaired electrons is the \"high spin\" configuration, and the one with more paired electrons is the \"low spin\" configuration. The d orbital electron configurations for $Mn^{2+}$ are provided below. <img alt='Mn2+ d5 configurations: High Spin — one up arrow in each of the three lower orbitals and one up arrow in each of the two upper orbitals; Low Spin — lower orbitals ↑↓, ↑↓, ↑ and upper orbitals empty'> Note that \"low spin\" configurations prioritize filling the three degenerate (same energy level) lower energy d orbitals, while \"high spin\" configurations fill the five d orbitals as if they were all degenerate. For the following transition metal ions, fill in the provided d orbitals with their valence electrons. If multiple configurations are possible, the \"high spin\" or \"low spin\" configuration is specified.",
+        "total_point": 4,
+        "children": [
+          {
+            "part": "i",
+            "stem": "$V^{3+}$ <img alt='blank d-orbital splitting diagram: two upper lines, three lower lines'>",
+            "key_complete": "<img alt='V3+ (d2): lower orbitals ↑, ↑, empty; upper orbitals empty'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct configuration: two unpaired electrons in the lower orbitals (↑, ↑, empty), upper orbitals empty",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "ii",
+            "stem": "$Co^{2+}$ (high spin) <img alt='blank d-orbital splitting diagram: two upper lines, three lower lines'>",
+            "key_complete": "<img alt='Co2+ high spin (d7): lower orbitals ↑↓, ↑↓, ↑; upper orbitals ↑, ↑'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct configuration: lower orbitals ↑↓, ↑↓, ↑ and upper orbitals ↑, ↑",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iii",
+            "stem": "$Co^{3+}$ (low spin) <img alt='blank d-orbital splitting diagram: two upper lines, three lower lines'>",
+            "key_complete": "<img alt='Co3+ low spin (d6): lower orbitals ↑↓, ↑↓, ↑↓; upper orbitals empty'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct configuration: lower orbitals ↑↓, ↑↓, ↑↓ and upper orbitals empty",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          },
+          {
+            "part": "iv",
+            "stem": "$Cu^{2+}$ <img alt='blank d-orbital splitting diagram: two upper lines, three lower lines'>",
+            "key_complete": "<img alt='Cu2+ (d9): lower orbitals ↑↓, ↑↓, ↑↓; upper orbitals ↑↓, ↑'>",
+            "key_breakdown": [
+              [
+                {
+                  "key": "correct configuration: lower orbitals ↑↓, ↑↓, ↑↓ and upper orbitals ↑↓, ↑",
+                  "point": 1
+                }
+              ]
+            ],
+            "total_point": 1
+          }
+        ]
+      }
+    ]
+  }
+]
