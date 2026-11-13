@@ -10,4 +10,5 @@ dependencies = [
     "numpy>=2.4.6",
     "pandas>=3.1.0",
     "pyarrow>=26.0.0",
+    "roman>=5.2",
 ]
