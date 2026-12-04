@@ -1,0 +1,26 @@
+selectionCount:
+Extract the following features from high-school chemistry tournament exams ("features/exams_df_simplified.csv"):
+1. `selectionCount`: Number of explicit answer choices students could select from. 0 if the question does not contain a multiple choice component; >=2 if the question does contain a multiple choice component, including a question asking true/false.
+2. `requiresConstruction`: `True` if the student must independently supply the scored response, such as a number, text, equation or drawing, without supplied answer alternatives; `False` if the question is a pure multiple choice question. This could involve questions with multiple requirements as long as one of those requires formulating a response; a multiple choice component does not exclude a question from this category. `selectionCount > 0` is a necessary but not sufficient condition for `requiresConstruction = False`; `selectionCount = 0` implies `requiresConstruction = True`.
+
+The exam keys are encoded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "selectionCount.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: str
+- selectionCount: int
+- requiresConstruction: bool
