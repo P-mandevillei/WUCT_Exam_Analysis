@@ -347,3 +347,53 @@ Example:
 Respond with a csv file "phenomenonUse.csv" placed in the "features/features_save" folder. The csv should include the following columns:
 - qid: str
 - phenomenonUse: bool
+
+# relevantQuestions
+Extract the following feature from high-school chemistry tournament exams ("features/exams_df_ordered.csv").
+`relevantQuestions`: Question uid in a list for all previous stems or questions directly supplying a required condition, background knowledge, datum or prior result for the current question. This relevant information must be required by the current question; if full credit for the current question is achievable without a piece of information, that information is not relevant. The relevant questions must occur in the same exam (identified by the exam type and year) as and prior to the current question. Empty list if there is no such item. Stems that are not scored questions should have an empty list.
+
+The exam keys are encoded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "relevantQuestions.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: string
+- relevantQuestions: string[]
+
+# interconnectedness
+Extract the following feature from high-school chemistry tournament exams ("features/exams_df_ordered.csv") using the relevant questions list ("features/features_save/relevantQuestions.csv").
+`interconnectedness`: Incoming dependence of the current scored subpart within its question tree: 0 = no earlier or shared statement is needed; 1 = required conditions or data come from a shared stem or earlier part, but no earlier answer is needed; 2 = an earlier part answer must be used as an input. A supplied restatement of that result is level 1. Use the highest applicable level. A question with an empty relevantQuestions list will have an interconnectedness of 0; those with a non-empty relevantQuestions list should be inspected to determine an interconnectedness of either 1 or 2.
+
+The exam keys are encoded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "interconnectedness.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: string
+- interconnectedness: 0 | 1 | 2
