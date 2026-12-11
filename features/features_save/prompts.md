@@ -56,6 +56,31 @@ Respond with a csv file "alternatives.csv" placed in the "features/features_save
 - suppliedAlternatives: json string
 - numericAlternatives: json string
 
+# standaloneStem
+Extract the following features from high-school chemistry tournament exams ("features/exams_df_simplified.csv") for questions with `selectionCount>0` ("features/exams_df_selection_ct.csv"):
+`standaloneStem`: For a selected- or mixed-response component (selectionCount>0), True if the stem specifies the problem and the requested response without needing to read alternatives; False for a stem such as "Which statement is correct?" whose actual task depends on its alternatives. NA for a wholly constructed response.
+
+The exam keys are coded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "standaloneStem.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: str
+- standaloneStem: bool
+
 # allNoneAbove
 Extract the following features from high-school chemistry tournament exams ("features/exams_df_alternatives_only.csv"):
 1. `allNoneAbove`: True if any supplied alternative means all of the above or none of the above; False if alternatives are supplied but neither appears. NA when no alternatives are supplied.
@@ -397,3 +422,59 @@ Example:
 Respond with a csv file "interconnectedness.csv" placed in the "features/features_save" folder. The csv should include the following columns:
 - qid: string
 - interconnectedness: 0 | 1 | 2
+
+# Solution operations
+Extract the following feature from high-school chemistry tournament exams ("features/exams_df_simplified.csv").
+`calculation`: True if a correct solution must perform at least one numerical arithmetic operation, numerical substitution or numerical equation solution, including a numerical intermediate in an otherwise qualitative response. False for recall, direct counting, purely symbolic rearrangement or equation setup without numerical evaluation.
+`unitConversion`: True if a correct solution must convert units or convert mass and amount using molar mass, such as mL to L or grams to moles. False if values already have usable units and no conversion is needed. A stoichiometric coefficient ratio alone is coded by moleRatio, not by this feature.
+`moleRatio`: True if a correct solution must apply the ratio of coefficients in a balanced reaction to relate amounts of different species, including a necessary 1:1 ratio. False for using molar mass alone or merely displaying or balancing a reaction.
+`extraneousData`: True if the question or stem supplies at least one numerical datum that is unnecessary in every accepted full-credit reference solution. Also true if a numeric datum is given for purposes of confusion, where it appears in a partial-credit solution but is absent from the full-credit solution. False if all supplied numerical data are needed for the full-credit solution or there are no numerical data. Ignore decorative item numbers, labels and chemical subscripts.
+
+The exam keys are encoded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "solutionOperations.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: string
+- calculation: bool
+- unitConversion: bool
+- moleRatio: bool
+- extraneousData: bool
+
+# numEquations
+Extract the following feature from high-school chemistry tournament exams ("features/exams_df_simplified.csv").
+`numEquations`: Number of distinct chemical relations that must be set up or applied in the accepted full-credit reference solution, including a balanced reaction used for stoichiometry. Count rearrangements, pure arithmetic operations, and repeated uses of one relation once. When a series of mathematic calculations originate from a single chemical relation, count it once only: for example, count an ICE table and its final solution under an equilibrium as one relation (the equilibrium itself should also be counted if it is not directly given in the stem). However, different chemical relations should be counted separately even if they are derived from one system: for example, mass balance and proton balance under the same equilibrium should be counted twice (the equilibrium itself should also be counted if it is not directly given in the stem). Exclude unused displayed relations and a reaction merely copied as a representation.
+
+The exam keys are encoded using the following rules: "
+type key_detail_type = {key: string, point: number}
+type key_type = key_detail_type[][]
+Example:
+"key_complete": "Due to the significant electronegativity difference between oxygen and carbon, the $C-O$ bonds in the ring are highly polarized, ...",
+"key_breakdown": [
+  [{"key": "mentioning electronegativity difference or bond polarity", "point": 1},
+    {"key": "only mentioning the lone pairs on oxygen", "point": 0.5}],
+  [{"key": "mentioning attraction between positive cations and partially negative-charged oxygens", "point": 1}]
+]
+`key_complete` is the full solution. `key_breakdown` is scored as follows:
+- **Groups in the outer list are additive; items within an inner list are mutually exclusive — only one can be earned.** For each leaf, the sum of each group's maximum must equal `total_point`.
+- `key` states the scoring condition itself, e.g. "mentioning external voltage".
+- Partial credit becomes mutually exclusive options in the same group, e.g. `[full statement 1, only mentions lone pairs 0.5]`.
+- Alternative solutions (OR / Alternate) are merged into one scoring point or placed in the same exclusive group.
+"
+
+Respond with a csv file "numEquations.csv" placed in the "features/features_save" folder. The csv should include the following columns:
+- qid: string
+- numEquations: int
