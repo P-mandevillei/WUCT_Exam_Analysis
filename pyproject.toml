@@ -14,5 +14,10 @@ dependencies = [
     "pyarrow>=26.0.0",
     "rapidfuzz>=3.14.7",
     "roman>=5.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
     "spacy>=3.8.18",
+    "torch>=2.15.0",
+    "torchaudio>=2.11.1",
+    "torchvision>=0.29.2",
 ]
