@@ -1,0 +1,133 @@
+predictor,proposed_group,permutation_bundle,imputation_mean,scaler_mean,scaler_scale,suite_lasso_coefficient,intersection,stability_count,stable
+optionLengthCv,Item construction,optionLengthCv,0.20232087721250552,0.20232087721250558,0.09239485031986124,-0.0,False,10,False
+stemOptionOverlapMean,Item construction,stemOptionOverlapMean,0.7746352413019081,0.7746352413019082,0.16744395141284854,-0.0,False,0,False
+stemOptionOverlapCV,Item construction,stemOptionOverlapCV,0.12224497486839493,0.12224497486839492,0.19649099351502067,-0.0,False,4,False
+optionHomogeneity,Item construction,optionHomogeneity,0.22727975408620876,0.22727975408620874,0.1368166759128521,-0.0,False,45,False
+nQuestions,Exam structure,nQuestions,59.91546762589928,59.91546762589928,13.104932550586698,-0.0,False,0,False
+scoredNQuestions,Exam structure,scoredNQuestions,46.32374100719424,46.32374100719424,9.07698158188936,0.0,False,6,False
+itemPosition,Exam structure,itemPosition,0.5038165425529728,0.5038165425529728,0.2860460374248368,-0.0,False,0,False
+infoPosition,Exam structure,infoPosition,7435.940647482014,7435.940647482014,4758.031417078048,-0.0,False,9,False
+scoredItemPosition,Exam structure,scoredItemPosition,0.4984785654267248,0.4984785654267248,0.28695183663384016,-0.016501607553433287,True,99,True
+nWords,Text length,nWords,43.26258992805755,43.26258992805755,34.22202322873112,-0.02081510661484764,True,100,True
+nNonWords,Text length,nNonWords,0.1366906474820144,0.1366906474820144,0.40146205549075414,0.0,False,2,False
+equationCt,Text length,equationCt,20.843525179856115,20.843525179856115,46.870965278456325,-0.0038355222941202868,True,89,True
+optionCount,Item construction,optionCount,0.39748201438848924,0.39748201438848924,1.013538280874886,0.0,False,0,False
+absoluteTermCount,Item construction,absoluteTermCount,0.0539568345323741,0.0539568345323741,0.26273771341475033,0.0,False,2,False
+logicTwist,Item construction,logicTwist,0.04136690647482014,0.04136690647482014,0.19913735341096514,-0.00702015432253881,False,97,True
+infoLoadWords,Information load,infoLoadWords,45.01258992805755,45.01258992805755,53.97629562109395,-0.0009913289108495838,False,43,False
+infoLoadNonWords,Information load,infoLoadNonWords,0.14928057553956833,0.14928057553956833,0.4125061853257995,-0.013143987386277648,True,100,True
+infoLoadEquations,Information load,infoLoadEquations,37.12410071942446,37.12410071942446,75.99647896342815,-0.024446940790659007,True,100,True
+farthestRetentionDistance,Retention,farthestRetentionDistance,1.5359712230215827,1.5359712230215827,2.0777515238486384,-0.0,False,2,False
+farthestRetentionLoad,Retention,farthestRetentionLoad,377.61690647482015,377.61690647482015,496.703212851112,-0.009972770873880153,False,75,False
+farthestRetentionScore,Retention,farthestRetentionScore,2.08363309352518,2.08363309352518,3.434605173802662,-0.012379068529733708,True,100,True
+numEquations,Computation,numEquations,1.0359712230215827,1.0359712230215827,1.4427196138071916,-0.029597569425840076,True,100,True
+calculation,Computation,calculation,0.39568345323741005,0.39568345323741005,0.48899699188392604,-0.0,False,0,False
+unitConversion,Computation,unitConversion,0.1672661870503597,0.1672661870503597,0.373213356834926,-0.011820203441893305,True,100,True
+moleRatio,Computation,moleRatio,0.08093525179856115,0.08093525179856115,0.2727356537287794,-0.0,False,0,False
+extraneousData,Information load,extraneousData,0.4064748201438849,0.4064748201438849,0.49117516298453173,-0.015423215468452392,True,100,True
+representationSymbolic,Representation,representationSymbolic,0.8579136690647482,0.8579136690647482,0.34913866227705276,-0.0,False,1,False
+representationParticulate,Representation,representationParticulate,0.025179856115107913,0.025179856115107913,0.15667109165742857,0.0,False,12,False
+representationMacroscopic,Representation,representationMacroscopic,0.22482014388489208,0.22482014388489208,0.41746382692212813,0.0,False,44,False
+representationTable,Representation,representationTable,0.07553956834532374,0.07553956834532374,0.26425998932779426,0.006831642230036976,True,77,False
+representationGraph,Representation,representationGraph,0.039568345323741004,0.039568345323741004,0.19494278999768674,-0.004785391674300559,True,72,False
+representationOtherDiagram,Representation,representationOtherDiagram,0.09892086330935251,0.09892086330935251,0.2985557336771225,-0.0,False,3,False
+crossRepresentation,Representation,crossRepresentation,0.09172661870503597,0.09172661870503597,0.2886396475295397,-0.0,False,33,False
+ktAFactual,Knowledge type,ktAFactual,0.3579136690647482,0.3579136690647482,0.4793865606807914,0.0,False,4,False
+ktBConceptual,Knowledge type,ktBConceptual,0.9658273381294964,0.9658273381294964,0.1816724829223948,-0.0036727910324227966,True,81,True
+ktCProcedural,Knowledge type,ktCProcedural,0.6762589928057554,0.6762589928057554,0.46790251918011794,-0.0,False,3,False
+ktDMetacognitive,Knowledge type,ktDMetacognitive,0.0,0.0,1.0,0.0,False,0,False
+resDemandFactRecall,Response demands,resDemandFactRecall,0.007194244604316547,0.007194244604316547,0.08451323830554483,-0.0,False,3,False
+resDemandDefining,Response demands,resDemandDefining,0.023381294964028777,0.023381294964028777,0.151111250440971,0.0,False,6,False
+resDemandDescribing,Response demands,resDemandDescribing,0.02158273381294964,0.02158273381294964,0.1453166178181594,-0.0006217323792564642,False,55,False
+resDemandPredicting,Response demands,resDemandPredicting,0.08812949640287769,0.08812949640287769,0.2834831357711652,-0.0,False,13,False
+resDemandRanking,Response demands,resDemandRanking,0.050359712230215826,0.050359712230215826,0.21868610292907428,0.0,False,24,False
+resDemandClassifying,Response demands,resDemandClassifying,0.10611510791366907,0.10611510791366907,0.3079848888925225,0.008904157262890674,False,99,True
+resDemandJudgingClaim,Response demands,resDemandJudgingClaim,0.039568345323741004,0.039568345323741004,0.19494278999768674,-0.0,False,3,False
+resDemandCounting,Response demands,resDemandCounting,0.01618705035971223,0.01618705035971223,0.12619441255604139,-0.011867883962498675,True,96,True
+resDemandEquationSetupOnly,Response demands,resDemandEquationSetupOnly,0.18705035971223022,0.18705035971223022,0.3899519491472706,-0.010402639527411238,True,98,True
+resDemandNaming,Response demands,resDemandNaming,0.0017985611510791368,0.0017985611510791368,0.0423712913287401,0.0,False,27,False
+resDemandWritingReaction,Response demands,resDemandWritingReaction,0.09532374100719425,0.09532374100719425,0.2936615831319916,-0.0,False,5,False
+resDemandDrawingLabeling,Response demands,resDemandDrawingLabeling,0.11510791366906475,0.11510791366906475,0.31915212968084655,0.0,False,2,False
+resDemandInterpretingData,Response demands,resDemandInterpretingData,0.050359712230215826,0.050359712230215826,0.21868610292907428,0.0022787264723747582,False,67,False
+resDemandJustifying,Response demands,resDemandJustifying,0.25359712230215825,0.25359712230215825,0.4350696747214433,-0.0,False,31,False
+resDemandDesigningInvestigation,Response demands,resDemandDesigningInvestigation,0.0,0.0,1.0,0.0,False,0,False
+resDemandNonContent,Response demands,resDemandNonContent,0.0035971223021582736,0.0035971223021582736,0.05986804668019151,0.0021150169672759,False,73,False
+phenomenonUse,Phenomenon use,phenomenonUse,0.24100719424460432,0.24100719424460432,0.4276946651139664,-0.02568441051266673,True,100,True
+molesAndComposition,Chemistry content,molesAndComposition,0.05575539568345324,0.05575539568345324,0.22944875579447976,-0.0,False,3,False
+atomicStructureAndIsotopes,Chemistry content,atomicStructureAndIsotopes,0.06115107913669065,0.06115107913669065,0.23960722997670345,-0.0,False,21,False
+massSpectra,Chemistry content,massSpectra,0.007194244604316547,0.007194244604316547,0.08451323830554483,0.0020038251931666765,False,84,True
+atomicModelsAndExperiments,Chemistry content,atomicModelsAndExperiments,0.02158273381294964,0.02158273381294964,0.1453166178181594,0.0,False,6,False
+wavesAndLight,Chemistry content,wavesAndLight,0.06115107913669065,0.06115107913669065,0.23960722997670347,-0.0,False,0,False
+photoelectricEffectAndPES,Chemistry content,photoelectricEffectAndPES,0.014388489208633094,0.014388489208633094,0.11908593782191977,-0.0,False,2,False
+matterWavesAndUncertainty,Chemistry content,matterWavesAndUncertainty,0.012589928057553957,0.012589928057553957,0.11149628589804939,-0.009007204797352885,True,99,True
+schrodingerAndParticleInABox,Chemistry content,schrodingerAndParticleInABox,0.04136690647482014,0.04136690647482014,0.1991373534109651,-0.004887340136111137,False,79,False
+atomicOrbitals,Chemistry content,atomicOrbitals,0.03597122302158273,0.03597122302158273,0.18621840439632784,-0.0,False,29,False
+atomicSpectraAndBohrModel,Chemistry content,atomicSpectraAndBohrModel,0.02877697841726619,0.02877697841726619,0.16717913724636332,0.0,False,12,False
+electronConfiguration,Chemistry content,electronConfiguration,0.0683453237410072,0.0683453237410072,0.25233755262295804,-0.0,False,5,False
+periodicTrends,Chemistry content,periodicTrends,0.050359712230215826,0.050359712230215826,0.21868610292907428,-0.0,False,51,False
+bondingAndPotentialEnergy,Chemistry content,bondingAndPotentialEnergy,0.07553956834532374,0.07553956834532374,0.26425998932779426,-0.006818659883332527,True,91,True
+lewisStructures,Chemistry content,lewisStructures,0.048561151079136694,0.048561151079136694,0.2149487512990153,-0.0,False,20,False
+molecularGeometryAndPolarity,Chemistry content,molecularGeometryAndPolarity,0.01618705035971223,0.01618705035971223,0.12619441255604136,0.0,False,9,False
+hybridization,Chemistry content,hybridization,0.025179856115107913,0.025179856115107913,0.15667109165742857,-0.010863534399550777,True,96,True
+molecularOrbitalTheory,Chemistry content,molecularOrbitalTheory,0.023381294964028777,0.023381294964028777,0.151111250440971,-0.01090906160264885,True,98,True
+intermolecularForces,Chemistry content,intermolecularForces,0.03776978417266187,0.03776978417266187,0.19063899804660223,0.0,False,13,False
+gasBehavior,Chemistry content,gasBehavior,0.0341726618705036,0.0341726618705036,0.18167248292239477,-0.0,False,14,False
+solutionsAndMixtures,Chemistry content,solutionsAndMixtures,0.08453237410071943,0.08453237410071943,0.2781845643266633,-0.0075644062633739885,False,99,True
+colligativeProperties,Chemistry content,colligativeProperties,0.01079136690647482,0.01079136690647482,0.10331947206003647,-0.0,False,25,False
+absorbanceAndUVVis,Chemistry content,absorbanceAndUVVis,0.007194244604316547,0.007194244604316547,0.08451323830554482,0.0,False,5,False
+reactionTypesAndRepresentations,Chemistry content,reactionTypesAndRepresentations,0.07014388489208633,0.07014388489208633,0.25538935041291766,-0.0,False,5,False
+stoichiometry,Chemistry content,stoichiometry,0.048561151079136694,0.048561151079136694,0.21494875129901533,-0.0,False,0,False
+redoxReactions,Chemistry content,redoxReactions,0.0683453237410072,0.0683453237410072,0.25233755262295804,0.0011710985808592127,True,62,False
+chemicalEquilibrium,Chemistry content,chemicalEquilibrium,0.046762589928057555,0.046762589928057555,0.2111299365586933,-0.0,False,9,False
+leChateliersPrinciple,Chemistry content,leChateliersPrinciple,0.04316546762589928,0.04316546762589928,0.20322945168094292,0.0,False,6,False
+acidBaseEquilibria,Chemistry content,acidBaseEquilibria,0.08992805755395683,0.08992805755395683,0.28607866403933213,-0.0,False,9,False
+buffers,Chemistry content,buffers,0.019784172661870502,0.019784172661870502,0.13925788729531913,-0.0,False,1,False
+titrations,Chemistry content,titrations,0.012589928057553957,0.012589928057553957,0.11149628589804939,-0.0,False,22,False
+solubilityRulesAndEquilibria,Chemistry content,solubilityRulesAndEquilibria,0.048561151079136694,0.048561151079136694,0.2149487512990153,-0.009508625399558608,True,98,True
+phaseEquilibria,Chemistry content,phaseEquilibria,0.019784172661870502,0.019784172661870502,0.1392578872953191,-0.0,False,32,False
+heatAndWork,Chemistry content,heatAndWork,0.01079136690647482,0.01079136690647482,0.10331947206003649,-0.00754911328742382,True,78,False
+calorimetryAndPhaseChangeEnergy,Chemistry content,calorimetryAndPhaseChangeEnergy,0.017985611510791366,0.017985611510791366,0.13289894389864146,0.0,False,33,False
+reactionEnthalpyAndHessLaw,Chemistry content,reactionEnthalpyAndHessLaw,0.04136690647482014,0.04136690647482014,0.19913735341096514,-0.0,False,1,False
+entropyAndSecondLaw,Chemistry content,entropyAndSecondLaw,0.014388489208633094,0.014388489208633094,0.11908593782191977,-0.0,False,0,False
+gibbsFreeEnergy,Chemistry content,gibbsFreeEnergy,0.03237410071942446,0.03237410071942446,0.17699157698046825,0.0,False,0,False
+reactionRatesAndRateLaws,Chemistry content,reactionRatesAndRateLaws,0.06115107913669065,0.06115107913669065,0.23960722997670347,-0.0,False,9,False
+reactionMechanisms,Chemistry content,reactionMechanisms,0.039568345323741004,0.039568345323741004,0.19494278999768674,0.0,False,6,False
+activationEnergyAndCatalysis,Chemistry content,activationEnergyAndCatalysis,0.03597122302158273,0.03597122302158273,0.18621840439632784,0.0,False,7,False
+electrochemicalCells,Chemistry content,electrochemicalCells,0.052158273381294966,0.052158273381294966,0.22234609935678443,0.0,False,14,False
+electrolysisAndFaradaysLaws,Chemistry content,electrolysisAndFaradaysLaws,0.0017985611510791368,0.0017985611510791368,0.042371291328740096,0.0,False,0,False
+eqpPhysicalProperties,EQP,eqpPhysicalProperties,0.10971223021582734,0.10971223021582734,0.31253072930017084,0.008590561983469759,True,99,True
+eqpReactionProperties,EQP,eqpReactionProperties,0.05935251798561151,0.05935251798561151,0.23628329732416375,0.0,False,6,False
+eqpComposition,EQP,eqpComposition,0.08812949640287769,0.08812949640287769,0.2834831357711652,0.0,False,47,False
+eqpStructure,EQP,eqpStructure,0.15467625899280577,0.15467625899280577,0.36159578799648123,-0.0,False,13,False
+eqpParticle,EQP,eqpParticle,0.09712230215827339,0.09712230215827339,0.296124231669329,-0.0016676387244363917,False,44,False
+eqpInteraction,EQP,eqpInteraction,0.15827338129496402,0.15827338129496402,0.3649971480277934,-0.005837218873714465,True,79,False
+eqpThermodynamics,EQP,eqpThermodynamics,0.2697841726618705,0.2697841726618705,0.443847578390398,-0.0,False,25,False
+eqpKinetics,EQP,eqpKinetics,0.11870503597122302,0.11870503597122302,0.3234411080958845,-0.0,False,27,False
+negativeEmphasisTrue,Item construction,negativeEmphasis,0.0,0.0,1.0,0.0,False,0,False
+numericOrderTrue,Item construction,numericOrder,0.0017985611510791368,0.0017985611510791368,0.042371291328740096,0.000540164629148496,False,63,False
+standaloneStemTrue,Item construction,standaloneStem,0.1510791366906475,0.1510791366906475,0.35812599898283864,0.0040898406958737085,False,66,False
+typeKFormatTrue,Item construction,typeKFormat,0.039568345323741004,0.039568345323741004,0.19494278999768674,-0.0,False,0,False
+allNoneAboveTrue,Item construction,allNoneAbove,0.01618705035971223,0.01618705035971223,0.12619441255604136,-0.0,False,7,False
+negativeEmphasisFalse,Item construction,negativeEmphasis,0.05575539568345324,0.05575539568345324,0.22944875579447974,-0.0,False,7,False
+numericOrderFalse,Item construction,numericOrder,0.0,0.0,1.0,0.0,False,0,False
+standaloneStemFalse,Item construction,standaloneStem,0.02697841726618705,0.02697841726618705,0.162020314368287,-0.0,False,2,False
+typeKFormatFalse,Item construction,typeKFormat,0.13848920863309352,0.13848920863309352,0.34541272085039515,0.0,False,15,False
+allNoneAboveFalse,Item construction,allNoneAbove,0.1618705035971223,0.1618705035971223,0.3683319748030794,0.0044671259175884945,False,67,False
+optionLengthCvApplicable,Item construction,optionLengthCv,0.17805755395683454,0.17805755395683454,0.38256118652542825,0.0,False,0,False
+stemOptionOverlapMeanApplicable,Item construction,stemOptionOverlapMean,0.17805755395683454,0.17805755395683454,0.38256118652542825,0.0,False,0,False
+stemOptionOverlapCVApplicable,Item construction,stemOptionOverlapCV,0.17805755395683454,0.17805755395683454,0.38256118652542825,0.0,False,0,False
+optionHomogeneityApplicable,Item construction,optionHomogeneity,0.17805755395683454,0.17805755395683454,0.38256118652542825,0.0,False,0,False
+responseFormat_constructed,Response format,responseFormat,0.8219424460431655,0.8219424460431655,0.38256118652542825,-0.0,False,0,False
+responseFormat_mixed,Response format,responseFormat,0.06474820143884892,0.06474820143884892,0.24608102699981393,-0.0,False,0,False
+responseFormat_selected,Response format,responseFormat,0.11330935251798561,0.11330935251798561,0.316970571425709,0.0382406586607844,True,100,True
+interconnectedness_0,Information load,interconnectedness,0.41906474820143885,0.41906474820143885,0.4934060042361701,0.001960924440976197,False,58,False
+interconnectedness_1,Information load,interconnectedness,0.45863309352517984,0.45863309352517984,0.4982858407066204,-0.0,False,1,False
+interconnectedness_2,Information load,interconnectedness,0.1223021582733813,0.1223021582733813,0.3276344614887971,-0.0,False,20,False
+cognitiveProcessType_cp1Remember,Cognitive process,cognitiveProcessType,0.025179856115107913,0.025179856115107913,0.15667109165742854,3.1707988431894325e-06,False,48,False
+cognitiveProcessType_cp2Understand,Cognitive process,cognitiveProcessType,0.2446043165467626,0.2446043165467626,0.4298523524112131,0.0,False,10,False
+cognitiveProcessType_cp3Apply,Cognitive process,cognitiveProcessType,0.6312949640287769,0.6312949640287769,0.48245376195101036,-0.0,False,0,False
+cognitiveProcessType_cp4Analyze,Cognitive process,cognitiveProcessType,0.07553956834532374,0.07553956834532374,0.26425998932779426,-0.012328071258878897,True,99,True
+cognitiveProcessType_cp5Evaluate,Cognitive process,cognitiveProcessType,0.023381294964028777,0.023381294964028777,0.15111125044097104,-0.0,False,14,False
+exam_type_Individual_Exam,Exam structure,exam_type,0.21762589928057555,0.21762589928057555,0.4126316362603531,-0.002170701333163223,False,57,False
+exam_type_Team_Exam,Exam structure,exam_type,0.17625899280575538,0.17625899280575538,0.38104036565809674,-0.0,False,1,False
+exam_type_Topic_Exam,Exam structure,exam_type,0.6061151079136691,0.6061151079136691,0.4886098483171112,0.0,False,33,False
