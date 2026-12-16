@@ -1,5 +1,13 @@
 # 2026-12-15 · WUCT question difficulty
 
+**Score categories · 2026-12-16.** [Suite NN led on all five average measures](#three-score-categories) across both tests. Its mean accuracy was 56.69% on random suites and 55.23% on complete years.
+
+**Final models · 2026-12-16.** [Suite NN and RF10 NN](#final-neural-networks) are frozen as release 1. Use the 556-question fits for seed-42 analysis and the 672-question fits to score new questions.
+
+**Complete-year holdouts · 2026-12-16.** [Suite NN led in two of three years](#complete-year-holdouts) and had the highest mean annual R² (0.2531). RF10 NN ranked second (0.2396) using eight original fields.
+
+**Repeated suites · 2026-12-16.** [Across 999 paired draws](#further-evaluation-of-select-models), Suite NN had the highest mean R² (0.2683). GB10 XGB used seven fields and had the smallest R² spread.
+
 **XGBoost follow-up · 2026-12-16.** [Suite LASSO with XGBoost](#xgboost-across-feature-sets) reached test R² 0.2346, narrowly ahead of full gradient boosting (0.2292). The follow-up covers all 19 suite labels.
 
 **Earlier experiments.** [Construct and permutation selection](#construct-and-permutation-selection) compares the original Suite LASSO fits with Sparse Group LASSO, random forest and gradient boosting.
@@ -658,12 +666,213 @@ Suite denotes Suite LASSO. RF and GB label the original selectors, with the requ
 
 [Validation choices](results/xgboost/validation.csv) · [Fold errors](results/xgboost/folds.csv) · [Test metrics and differences from full GB](results/xgboost/metrics.csv) · [Predictions by qid](results/xgboost/predictions.csv) · [Errors by family](results/xgboost/families.csv)
 
-
 ## Further Evaluation of Select Models
 
-- Suite XGB
-- GB10 XGB
-- All GB
-- GB43 GB
-- RF10 NN
-- Suite NN
+### 999 paired suite draws · 2026-12-16
+
+**Suite NN led on average.** Across the same 999 test suites it had the highest mean R² (0.2683), the lowest mean RMSE (0.1739) and MAE (0.1400), and 461 first-place finishes. Suite XGB led on the original split and ranked second by mean R² (0.2565). The reversal illustrates why a single suite can give a different ranking.
+
+**The feature lists and tuning choices were frozen.** Only the preprocessing and model parameters were fitted anew. These comparisons measure sensitivity to family composition within this question bank. They can overstate performance on unseen exams because many test questions previously informed feature selection or tuning.
+
+**How to interpret the spread.** The intervals below are the 2.5th and 97.5th percentiles of the 999 test R² values. They describe how scores change when different families are held out. The same 95 families recur across draws, so these are not independent exams or confidence intervals for future performance.
+
+![Test R² distributions and pairwise win rates for all six models](results/repeated_suites/distributions.png)
+
+| Model | Mean R² | SD | Median | 2.5% | 97.5% | R² < 0 | First of six | Original R² |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Suite NN | 0.2683 | 0.1002 | 0.2727 | 0.0659 | 0.4510 | 5 | 461 | 0.1957 |
+| Suite XGB | 0.2565 | 0.0925 | 0.2640 | 0.0601 | 0.4175 | 6 | 206 | 0.2346 |
+| GB43 GB | 0.2470 | 0.0844 | 0.2535 | 0.0469 | 0.3913 | 10 | 108 | 0.2025 |
+| GB10 XGB | 0.2374 | 0.0797 | 0.2449 | 0.0541 | 0.3798 | 8 | 72 | 0.2081 |
+| RF10 NN | 0.2303 | 0.1072 | 0.2389 | 0.0013 | 0.4200 | 25 | 140 | 0.1995 |
+| All GB | 0.2222 | 0.0816 | 0.2261 | 0.0567 | 0.3693 | 13 | 12 | 0.2292 |
+
+The prefix names the input set. Suite uses Suite LASSO, GB10 and GB43 use gradient boosting rankings, and RF10 uses the random forest ranking. The suffix names the fitted model. Each draw contributes one score per model. Negative R² means greater squared error than predicting that test set’s mean. The original seed-42 result is shown separately and is excluded from the distributions.
+
+### Paired performance
+
+**Holding inputs fixed.** On the same 43 Suite LASSO columns, Suite NN beat Suite XGB on 590 of 999 suites (59.1%). The average R² advantage was 0.0117, with the middle 95% of differences spanning −0.1253 to +0.1428. Suite NN is the first candidate to validate for accuracy, but the two models frequently traded places.
+
+**Holding the model fixed.** With the same gradient boosting settings, GB43 GB outscored All GB in 800 draws (80.1%) and improved mean R² by 0.0247. All GB finished first in only 12 draws. The selected inputs had already been screened on the original training set, so the comparison does not isolate the benefit of running feature selection on new data.
+
+| Model | Columns | Fields | Mean RMSE | Mean MAE | Mean rank | First place |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Suite NN | 43 | 42 | 0.1739 | 0.1400 | 2.58 | 46.1% |
+| Suite XGB | 43 | 42 | 0.1754 | 0.1414 | 2.77 | 20.6% |
+| GB43 GB | 43 | 34 | 0.1766 | 0.1426 | 3.20 | 10.8% |
+| GB10 XGB | 9 | 7 | 0.1778 | 0.1434 | 3.83 | 7.2% |
+| RF10 NN | 10 | 8 | 0.1783 | 0.1443 | 3.95 | 14.0% |
+| All GB | 132 | 113 | 0.1796 | 0.1450 | 4.67 | 1.2% |
+
+RMSE and MAE use the normalized score scale. First place means highest R² on that draw. All six models use identical questions on every draw, so ranking by lowest RMSE gives the same order.
+
+**Lower coding burden.** GB10 XGB used seven original fields and had the smallest R² SD (0.0797). Its mean RMSE was 0.0039 above Suite NN, about 0.39 percentage points of normalized score, while requiring 35 fewer fields. GB10 XGB beat RF10 NN in 522 draws (52.3%). RF10 NN finished first more often (140 versus 72) but had the largest R² SD (0.1072) and more negative scores (25 versus 8). For a compact model, GB10 XGB offers the more consistent performance across these suites.
+
+<details>
+<summary>All 15 paired R² comparisons</summary>
+
+For each shared suite, ΔR² is A minus B. A win means a strictly higher R² for A.
+
+| Model A | Model B | Mean ΔR² | Median ΔR² | 2.5% | 97.5% | A wins | A win rate |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Suite NN | Suite XGB | +0.0117 | +0.0148 | -0.1253 | +0.1428 | 590 | 59.1% |
+| Suite NN | GB43 GB | +0.0213 | +0.0258 | -0.1367 | +0.1400 | 649 | 65.0% |
+| Suite NN | GB10 XGB | +0.0309 | +0.0379 | -0.1329 | +0.1560 | 690 | 69.1% |
+| Suite NN | RF10 NN | +0.0380 | +0.0403 | -0.1224 | +0.1850 | 710 | 71.1% |
+| Suite NN | All GB | +0.0460 | +0.0497 | -0.0907 | +0.1609 | 776 | 77.7% |
+| Suite XGB | GB43 GB | +0.0096 | +0.0125 | -0.0766 | +0.0813 | 613 | 61.4% |
+| Suite XGB | GB10 XGB | +0.0192 | +0.0208 | -0.0719 | +0.0939 | 677 | 67.8% |
+| Suite XGB | RF10 NN | +0.0263 | +0.0270 | -0.0996 | +0.1536 | 669 | 67.0% |
+| Suite XGB | All GB | +0.0343 | +0.0367 | -0.0301 | +0.0948 | 860 | 86.1% |
+| GB43 GB | GB10 XGB | +0.0096 | +0.0123 | -0.0580 | +0.0649 | 654 | 65.5% |
+| GB43 GB | RF10 NN | +0.0167 | +0.0155 | -0.1037 | +0.1326 | 606 | 60.7% |
+| GB43 GB | All GB | +0.0247 | +0.0229 | -0.0343 | +0.0894 | 800 | 80.1% |
+| GB10 XGB | RF10 NN | +0.0071 | +0.0035 | -0.0887 | +0.1216 | 522 | 52.3% |
+| GB10 XGB | All GB | +0.0151 | +0.0124 | -0.0514 | +0.0889 | 671 | 67.2% |
+| RF10 NN | All GB | +0.0080 | +0.0089 | -0.1115 | +0.1246 | 559 | 56.0% |
+
+</details>
+
+### Sampling and frozen settings
+
+**Sampling came first.** Reassembled all 672 scored questions in the saved row order. For each NumPy seed from 43 through 1041, drew one family uniformly from each of Individual, Team and Topics 1–3 in each year from 2024 through 2026. Wrote all 999 family assignments and expanded test IDs before fitting, then read them back and verified complete families, one per year and exam, and no training overlap. All draws were distinct. Each held out 15 families and trained on 80. Test sizes ranged from 85 to 130 questions (median 106), giving 105,634 held-out question appearances. The 95 individual families appeared in 120 to 192 test sets each.
+
+**Fixed choices.** Used the final feature lists in [membership.csv](results/membership.csv) and the previous [XGBoost](results/xgboost/validation.csv) and [NN](results/validation.csv) settings. The model seed stayed at 42. Each draw fitted a fresh mean imputer and standard scaler on the training complement, then fitted all six models from scratch. The repeated fits did not rerun feature selection, tune hyperparameters or use early stopping. All questions have equal weight within a draw. R² uses that draw’s test mean and total sum of squares.
+
+| Model | Frozen specification |
+| --- | --- |
+| Suite XGB | Suite LASSO inputs. Depth 3, L2 penalty 10, 287 rounds. |
+| GB10 XGB | GB ranking at limit 10. Depth 3, L2 penalty 10, 102 rounds. |
+| All GB | All inputs. 200 depth-2 trees with a minimum of 5 questions per leaf. |
+| GB43 GB | GB ranking at limit 43. Same settings as All GB. |
+| RF10 NN | RF ranking at limit 10. 32→16 tanh, dropout 0.1, sigmoid output, 18 epochs. |
+| Suite NN | Suite LASSO inputs in original absolute-slope order. Same NN design, 28 epochs. |
+
+All four boosted models used squared error and learning rate 0.03. XGBoost used CPU histogram splits, minimum child weight 5 and full row and column sampling. The networks used full-batch AdamW with learning rate 0.003 and weight decay 0.01. A separate refit on the original seed 42 reproduced all six saved prediction vectors within 3 × 10⁻⁸ per question.
+
+**Scope.** This evaluates fixed feature and model choices on the same question bank. On average, 82.95% of a draw’s test questions were in the original training data used for selection and tuning. That prior use can favor the selected models, even though no family crossed the train/test boundary during refitting. Estimating the full selection procedure’s performance on unseen data would require selection and tuning inside each training split or evaluation on a new exam.
+
+**Reproduction.** The [notebook](model.ipynb) reads the saved predictions by default. Set `REBUILD = True` in the repeated-suite section to regenerate the manifests and rerun the six models with [repeated_suites.py](repeated_suites.py).
+
+- [Family selections](results/repeated_suites/test_families.csv), [test question IDs by seed (gzip CSV)](results/repeated_suites/test_ids.csv.gz), [question-level predictions (Parquet)](results/repeated_suites/predictions.parquet)
+- [R² matrix](results/repeated_suites/r2.csv), [all 5,994 fit metrics](results/repeated_suites/metrics.csv), [distribution summaries](results/repeated_suites/summary.csv), [paired differences and wins](results/repeated_suites/paired.csv), [distribution chart](results/repeated_suites/distributions.png)
+
+## Complete-year holdouts
+
+**Suite NN had the highest mean annual R² (0.2531) and the lowest pooled RMSE (0.1762).** It led in 2024 and 2026, with annual R² ranging from 0.2445 to 0.2620. Suite XGB led in 2025 at 0.3070 but fell to 0.1587 in 2026. The two models used the same 43 Suite LASSO columns.
+
+### Held-out performance
+
+Each year column reports R² against that year’s own test mean. Mean R² gives each of the three years equal weight. Pooled R² compares all 672 held-out predictions with the overall mean, so it also reflects differences between years. Pooled RMSE and MAE weight each question equally. Bold marks the best value in each column.
+
+| Model | 2024 R² | 2025 R² | 2026 R² | Mean R² | Pooled R² | Pooled RMSE | Pooled MAE |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Suite NN | **0.2620** | 0.2445 | **0.2527** | **0.2531** | **0.2732** | **0.1762** | **0.1427** |
+| RF10 NN | 0.2256 | 0.2636 | 0.2297 | 0.2396 | 0.2563 | 0.1782 | 0.1436 |
+| GB43 GB | 0.2580 | 0.2714 | 0.1856 | 0.2383 | 0.2545 | 0.1784 | 0.1441 |
+| Suite XGB | 0.2026 | **0.3070** | 0.1587 | 0.2228 | 0.2334 | 0.1809 | 0.1460 |
+| GB10 XGB | 0.2601 | 0.2403 | 0.1536 | 0.2180 | 0.2362 | 0.1806 | 0.1452 |
+| All GB | 0.2162 | 0.2957 | 0.1221 | 0.2113 | 0.2226 | 0.1822 | 0.1471 |
+
+**The 2026 holdout is the closest to predicting a future competition.** Only this split trained exclusively on earlier years. The observed mean normalized score fell to 0.4031, and all six models overpredicted it. Suite NN had the highest R² (0.2527) and lowest RMSE (0.1949) that year. RF10 NN had the smallest average signed error (+0.0015), compared with +0.0220 for Suite NN and +0.0522 for All GB.
+
+**For a smaller coding workload, RF10 NN ranked second by mean annual R².** It needed 8 original fields versus 42 for Suite NN, with a pooled RMSE increase of 0.0020, about 0.20 percentage points of normalized score. GB10 XGB had a higher mean R² than RF10 NN in the [999 random suites](#further-evaluation-of-select-models). RF10 NN performed better on the 2025 and 2026 complete-year tests. The random suites retained training examples from every year and the year holdouts used fewer training questions, so the two designs answer different questions.
+
+### Year splits and interpretation
+
+| Held out | Training years | Train questions | Test questions | Test families | Test mean |
+|---|---|---:|---:|---:|---:|
+| 2024 | 2025 and 2026 | 415 | 257 | 34 | 0.4821 |
+| 2025 | 2024 and 2026 | 458 | 214 | 31 | 0.4618 |
+| 2026 | 2024 and 2025 | 471 | 201 | 30 | 0.4031 |
+
+For each split, held out all five exams and refit the imputer, scaler and six models on the other two years. Used the [same frozen feature lists, hyperparameters and model seed](#sampling-and-frozen-settings) as in the repeated suites. Each scored question received one test prediction per model. No family appeared in both the training and test data for a fit.
+
+**Limitation.** The original feature selection and tuning used questions from all three years, including 2026. These tests measure how the six fixed specifications transfer across years. An estimate for a genuinely unseen competition would require repeating selection and tuning within each training fold or evaluating on a new year. Three holdouts offer limited evidence about year-to-year stability.
+
+Run the complete-year holdouts section of [model.ipynb](model.ipynb) independently to reproduce the 18 fits. [Split counts](results/year_holdouts/folds.csv) · [Annual scores and signed errors](results/year_holdouts/metrics.csv) · [Model summaries](results/year_holdouts/summary.csv) · [Question-level predictions](results/year_holdouts/predictions.csv)
+
+## Three score categories
+
+**Suite NN led RF10 NN on all five averages in both experiments.** Its accuracy advantage was 3.63 percentage points across random suites and 2.20 points across years. Both models favored medium. On random suites, 51.0% of observed scores were medium on average, compared with 74.8% of Suite NN predictions and 77.2% of RF10 NN predictions.
+
+| Test sets | Model | Accuracy | Macro precision | Macro recall | Macro F1 | Ordinal ROC-AUC |
+|---|---|---:|---:|---:|---:|---:|
+| 999 random suites | Suite NN | **56.69%** | **0.5795** | **0.4738** | **0.4775** | **0.7647** |
+| 999 random suites | RF10 NN | 53.06% | 0.5402 | 0.4336 | 0.4310 | 0.7409 |
+| 3 complete years | Suite NN | **55.23%** | **0.5589** | **0.4743** | **0.4704** | **0.7563** |
+| 3 complete years | RF10 NN | 53.02% | 0.5112 | 0.4148 | 0.4012 | 0.7341 |
+
+**Labels.** The score is the average fraction of available points earned. Applied the same cutoffs to each observed `normalized_average_score` and each unrounded prediction. **Hard** = [0, 0.30], **medium** = (0.30, 0.60], **easy** = (0.60, 1].
+
+**Procedure.** Used the saved [random-suite predictions](results/repeated_suites/predictions.parquet) and [complete-year predictions](results/year_holdouts/predictions.csv) from the two networks fitted with [frozen settings](#sampling-and-frozen-settings). Both models shared every test set. Scored each of the 999 suites separately (seeds 43–1041, 105,634 question appearances) and each year separately (2024–2026, 672 questions). Averaged metrics with equal weight per suite or per year. Seed 42 was excluded as a test draw.
+
+- **Accuracy** is the fraction of questions assigned the correct category. Calculated precision, recall and F1 for each category, then averaged each metric equally over the three categories. RF10 NN predicted no easy questions on four suites. Easy precision and F1 counted as zero on those draws.
+- **Ordinal ROC-AUC** averages two equally weighted ROC-AUCs within each test set. Used the continuous predicted score to rank questions by whether the observed score exceeded 0.30 and whether it exceeded 0.60. This respects the order of the categories and gives half credit for tied predictions.
+
+<details>
+<summary>Results by held-out year</summary>
+
+| Year | Model | Accuracy | Macro precision | Macro recall | Macro F1 | Ordinal ROC-AUC |
+|---|---|---:|---:|---:|---:|---:|
+| 2024 | Suite NN | 54.86% | 0.5417 | 0.4759 | 0.4878 | 0.7561 |
+| 2024 | RF10 NN | 53.31% | 0.4978 | 0.4378 | 0.4389 | 0.7265 |
+| 2025 | Suite NN | 63.55% | 0.5850 | 0.5578 | 0.5691 | 0.7586 |
+| 2025 | RF10 NN | 57.01% | 0.4891 | 0.4189 | 0.4282 | 0.7293 |
+| 2026 | Suite NN | 47.26% | 0.5500 | 0.3891 | 0.3542 | 0.7543 |
+| 2026 | RF10 NN | 48.76% | 0.5466 | 0.3876 | 0.3363 | 0.7464 |
+
+RF10 NN led on accuracy in 2026. Suite NN had higher macro F1 in every year. In 2026, only 89 of 201 questions were medium, yet Suite NN assigned 172 questions to medium and RF10 NN assigned 174.
+
+</details>
+
+[Scoring code](score_categories.py) · [Averages and both cutoff AUCs](results/score_categories/summary.csv) · [Suite metrics](results/score_categories/suites_metrics.csv) · [Year metrics](results/score_categories/years_metrics.csv) · [Suite labels by question](results/score_categories/suites_labels.csv.gz) · [Year labels by question](results/score_categories/years_labels.csv)
+
+### Using Suite NN to review draft questions
+
+**Use the predicted scores to decide which drafts deserve a second look.** Across complete years, Suite NN averaged 55.23% accuracy. Calling every question medium would have achieved 50.99%. An average ROC-AUC of 0.7563 suggests the scores are more useful for comparing relative difficulty than for assigning an exact category.
+
+**A medium prediction leaves substantial uncertainty.** Across the [672 held-out questions](results/score_categories/years_labels.csv), Suite NN called 485 medium. Of those, 114 were hard, 268 were medium and 103 were easy. It correctly identified only 41 of 160 hard questions. Relying on the labels to balance an exam could leave students with more difficult questions than the committee intended.
+
+1. **Record the intended difficulty first.** Sort drafts by predicted fraction of points earned. Review the largest disagreements, especially intended warm-ups that score near the bottom. Treat scores of 0.29 and 0.31 as similar even though they fall on opposite sides of a cutoff.
+2. **Check what makes the question demanding.** Have another writer solve it. Look for [unneeded numbers, dense wording or information buried in earlier parts](shap_report.md). Keep the chemistry challenge the question is meant to test. A higher prediction after an edit does not establish that students will find it easier.
+3. **Check the final mix independently.** Ask reviewers or pilot solvers to assess a sample from across the score range, including questions labeled medium. Compare their judgments and the model’s predictions with actual scores after the next competition.
+
+## Final neural networks
+
+**Release 1 · 2026-12-16.** Suite NN is the 43-input model with the highest mean R² in the repeated suites and complete-year holdouts. RF10 NN is the compact model, requiring eight source fields. Both estimate the mean fraction of available points earned. The [manifest](final_models/manifest.json) records the exact feature order, architecture, training settings, training-ID hashes, library versions and SHA-256 checksum of each checkpoint.
+
+| Model | Source fields | Encoded inputs | Epochs | Analysis checkpoint | Deployment checkpoint |
+|---|---:|---:|---:|---|---|
+| Suite NN | 42 | 43 | 28 | [556 questions](final_models/analysis/suite_nn.pt) | [672 questions](final_models/deployment/suite_nn.pt) |
+| RF10 NN | 8 | 10 | 18 | [556 questions](final_models/analysis/rf10_nn.pt) | [672 questions](final_models/deployment/rf10_nn.pt) |
+
+The [refit script](freeze_nn.py) retained the original selected columns and durations, including Suite NN’s absolute LASSO coefficient order. Each fit learned its own mean imputation and standardization on its fitting rows. The two hidden layers have 32 and 16 tanh units with 0.1 dropout, followed by a sigmoid output. Training used seed 42, full-batch MSE and AdamW with learning rate 0.003 and weight decay 0.01. The checkpoints include fitted preprocessing statistics and network weights. The loader verifies each checksum, disables gradients and runs in evaluation mode.
+
+### Analysis and deployment scores
+
+The analysis fits used the original seed-42 draw of one whole question family per year and exam. All 116 held-out IDs matched the original suite. The 556 training questions and 116 test questions shared no family. Both analysis models reproduced their original test predictions within 10⁻⁷ per question.
+
+| Model | Analysis train R² | Analysis test R² | Test RMSE | Test MAE | Deployment in-sample R² |
+|---|---:|---:|---:|---:|---:|
+| Suite NN | 0.4536 | 0.1957 | 0.1836 | 0.1449 | 0.4180 |
+| RF10 NN | 0.2910 | 0.1995 | 0.1832 | 0.1523 | 0.2735 |
+
+The deployment models were trained independently from scratch on all 672 scored questions, including the 116 analysis test questions. Their in-sample scores describe fit to those rows. Use the analysis checkpoints for held-out error analysis. The previously excluded question without a pooled target remains outside both training datasets.
+
+[All fit metrics](results/final_nn/metrics.csv) · [Predictions and split labels by qid](results/final_nn/predictions.csv) · [Notebook loading and verification](model.ipynb)
+
+### Scoring new questions
+
+Run the [CSV scorer](final_models/predict.py) from the project root using Git Bash. The default role is `deployment`. Choose a new output filename for each run.
+
+```bash
+uv run --frozen python model/final_models/predict.py questions.csv suite_scores.csv --model suite_nn
+uv run --frozen python model/final_models/predict.py questions.csv rf10_scores.csv --model rf10_nn
+```
+
+Supply one row per question, using the [organized feature format](../features/features_organized/features.csv) or the corresponding unscaled encoded columns in [train.csv](data/train.csv). No target is required. Include `qid` to carry IDs into the output. For Suite NN, provide `exam_type` or a standard ID such as `2026-Topic_1-5a` when supplying organized fields. The scorer derives the required category indicators, orders columns, applies the saved preprocessing and returns `predicted_normalized_average_score`.
+
+RF10 NN needs only `responseFormat` (constructed, mixed or selected), `nWords`, `equationCt`, `infoLoadEquations`, `farthestRetentionLoad`, `farthestRetentionScore`, `numEquations` and `phenomenonUse`. For Suite NN, see the full ordered list in the manifest. Missing required columns raise an error. Missing numeric entries use the saved training means.
+
+For the original holdout, add `--role analysis`. For Python use, import `load_model` from `model.final_models.predict` at the project root and call `load_model("suite_nn").predict(frame)`. Keep the [final_models directory](final_models/) together. The release script refuses to overwrite existing checkpoints or results.
