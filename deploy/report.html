@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:">
+<title>WUCT · Predicted question difficulty</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f6f8fa;color:#18364a;max-width:1080px;padding:2vw;font:16px/1.5 system-ui,sans-serif}
+header,section{background:white;border:1px solid #dfe6ec;border-radius:16px;padding:clamp(16px,3vw,32px);margin:16px 0}
+header{background:#10374a;color:white}header b{color:#90e4d1;letter-spacing:.1em}h1{font:normal clamp(28px,4vw,44px) Georgia,serif;margin:.45em 0}
+h2,h3{margin:0 0 .5em}select,button{color:#006b64;background:white;border:1px solid #acc8c5;border-radius:8px;padding:.55em;font:inherit;cursor:pointer;max-width:100%}
+button:hover,button[aria-current=true]{background:#e0f5f1}summary{cursor:pointer;font-weight:bold}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;border-bottom:1px solid #dfe6ec;padding:.6em;vertical-align:top}th{background:#edf3f6}
+.scroll{overflow:auto}#stem,#context{white-space:pre-wrap;overflow-wrap:anywhere}#lead{font-size:1.2rem}
+#note,details{color:#455e70;font-size:.95rem}.up{color:#00766f}.down{color:#b84e32}
+@media print{body{background:white}header{background:white;color:#18364a}section{break-inside:avoid}tr{break-inside:avoid}}
+</style>
+<script>/* PLOTLY */</script>
+</head>
+<body>
+<header><b id="model"></b><h1>Predicted question difficulty</h1><div id="lead"></div></header>
+<main>
+<section><h2>Predicted scores</h2><p id="bands"></p>
+<div id="scores"></div>
+<p id="note">Select a bar or choose a question below to explore its prediction. Scores estimate the average share of points earned, including partial credit.</p>
+<details><summary>All question scores</summary><div class="scroll"><table>
+<thead><tr><th>Part</th><th>Average</th><th>Category</th><th>Points</th><th>Question</th></tr></thead>
+<tbody id="all"></tbody></table></div></details></section>
+<section id="detail"><h2>Why this prediction?</h2>
+<label>Question <select id="question"></select></label>
+<p id="stem"></p><details id="shared"><summary>Shared passages</summary><p id="context"></p></details>
+<p id="baseline"></p><div id="effect"></div>
+<p>Teal raises the predicted score and orange lowers it. SHAP values describe the model’s estimate. They cannot establish cause and effect.</p>
+<h3>All feature values</h3><div class="scroll"><table>
+<thead><tr><th>Feature</th><th>Value</th><th>Shift (pp)</th><th>Definition</th></tr></thead>
+<tbody id="fields"></tbody></table></div></section>
+</main>
+<script type="application/json" id="data">/* DATA */</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const data = JSON.parse(el("data").textContent), qs = data.questions;
+const pct = (v,d=1) => (v*100).toFixed(d)+"%";
+const signed = v => (v>0?"+":"")+v.toFixed(3);
+const [low, high] = data.limits;
+const total = qs.reduce((s,q)=>s+q.points,0);
+const earned = qs.reduce((s,q)=>s+q.score*q.points,0);
+el("model").textContent = "WUCT  /  "+data.model;
+el("lead").textContent = qs.length+" scored parts   ·   "+(total?
+  "Exam average "+pct(earned/total)+"   ·   "+earned.toFixed(1)+" / "+total+" points":
+  "Unweighted mean "+pct(qs.reduce((s,q)=>s+q.score,0)/qs.length)+"   ·   Point values unavailable");
+el("bands").textContent = "Hard up to "+pct(low,0)+"   ·   Medium above "+pct(low,0)+" through "+pct(high,0)+"   ·   Easy above "+pct(high,0);
+const config = {responsive:true,displayModeBar:false};
+const layout = {font:{family:"system-ui",size:14,color:"#18364a"},margin:{l:10,r:20,t:20,b:15}};
+const select = el("question");
+function fillRow(body,values){
+  const row=body.insertRow();
+  for(const value of values)row.insertCell().textContent=value;
+  return row;
+}
+qs.forEach((q,i)=>{
+  select.add(new Option(q.label+" · "+pct(q.score,2)+" · "+q.category,i));
+  const row=fillRow(el("all"),[q.label,pct(q.score,2),q.category,
+    q.points?(q.points*q.score).toFixed(2)+" / "+q.points:"—",q.text]);
+  const button=document.createElement("button");
+  button.textContent=q.label;button.onclick=()=>show(i,true);row.cells[0].replaceChildren(button);
+});
+function show(i,scroll){
+  const q=qs[i],top=q.shifts.slice(0,10);
+  select.value=i;
+  el("stem").textContent=q.text||"Question text unavailable.";
+  el("shared").hidden=!q.context;
+  el("context").textContent=q.context;
+  el("baseline").textContent="The model’s mean prediction on 556 reference questions was "+pct(q.base)+
+    ". This question’s features shift it by "+signed(100*(q.score-q.base))+" percentage points to "+pct(q.score,2)+".";
+  el("fields").replaceChildren();
+  for(const [name,value,shift] of q.shifts){
+    const row=fillRow(el("fields"),[name,value,signed(shift),data.definitions[name]]);
+    row.cells[2].className=shift>0?"up":"down";
+  }
+  Plotly.react("effect",[{type:"bar",orientation:"h",x:top.map(r=>r[2]),y:top.map(r=>r[0]),
+    marker:{color:top.map(r=>r[2]>0?data.colors.Easy:data.colors.Hard)},
+    hovertemplate:"%{y} · %{x:+.3f} pp<extra></extra>"}],
+    {...layout,height:405,yaxis:{autorange:"reversed",automargin:true},
+    xaxis:{title:{text:"Score change (percentage points)"},automargin:true}},config);
+  if(scroll)el("detail").scrollIntoView();
+}
+select.onchange=()=>show(Number(select.value),false);
+const indices=qs.map((_,i)=>i);
+const safe=s=>s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+Plotly.newPlot("scores",[{type:"bar",x:indices,y:qs.map(q=>q.score),customdata:qs.map(q=>q.category),
+  marker:{color:qs.map(q=>data.colors[q.category])},hovertemplate:"%{x} · %{y:.2%} · %{customdata}<extra></extra>"}],
+  {...layout,height:345,xaxis:{tickmode:"array",tickvals:indices,ticktext:qs.map(q=>safe(q.label)),automargin:true},
+   yaxis:{range:[0,1],tickformat:".0%",automargin:true},
+   shapes:[low,high].map(y=>({type:"line",xref:"paper",x0:0,x1:1,y0:y,y1:y,line:{dash:"dot",color:"#8293a1"}}))},
+  config).then(plot=>plot.on("plotly_click",event=>show(event.points[0].pointNumber,true)));
+show(data.selected,false);
+</script>
+</body></html>

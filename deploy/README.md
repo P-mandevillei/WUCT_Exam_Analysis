@@ -12,11 +12,21 @@ Open the local URL printed by Streamlit. The study and worked examples run offli
 ## Reviewing an exam
 
 1. Choose Suite NN for 42 source fields or RF10 NN for eight. Use **Worked example** to explore the 2024 Individual Exam with its recorded features.
-2. Choose **Your exam**, connect an API key and verify model access. The model ID is editable. Choose a model with PDF support and enough output capacity for the full exam. The credentials need model lookup and generation permissions.
-3. Upload one complete WUCT-style PDF of up to 14 MB. Select the exam type. A year is optional and defaults to the question ID prefix `draft`. **Extract questions** sends the PDF to the chosen provider. The app uses native visual PDF input and the project transcription rules. It expects numbered problems with at most two levels of subparts. A very long exam can exceed provider output limits.
+2. Choose **Your exam** and connect a direct API key for OpenAI, Claude, Gemini, DeepSeek, Meta or Z.ai. You can edit the suggested model ID. Choose a model with enough output capacity for the full exam. Checking access uses a model lookup except on Z.ai, where a small test prompt with an eight-token output limit may incur a charge.
+3. Upload one complete WUCT-style PDF of up to 14 MB. Select the exam type. A year is optional and defaults to the question ID prefix `draft`. **Extract questions** sends the PDF directly to OpenAI, Claude, Gemini or Meta ([Muse Ember](https://dev.meta.ai/docs/muse-ember)). For [DeepSeek Flash](https://api-docs.deepseek.com/guides/vision/) and [Z.ai GLM](https://docs.z.ai/guides/vlm/glm-5.3-flash), the app renders pages locally in memory and sends ordered color images to the selected provider. Use a vision model for these two providers. The app expects numbered problems with at most two levels of subparts. A very long exam can exceed provider limits.
 4. Review the stems, keys, rubric and point totals. Save corrections before scoring. Supply any missing points. When the PDF lacks solutions, the provider estimates solution-dependent fields from the task. Those estimates have less evidence than the original study annotations.
 5. **Score features and predict** sends relevant text and scoring instructions to the provider. Switching model pages reuses the reviewed transcription and shared fields. After Suite NN, RF10 NN needs no further API calls. After RF10 NN, only Suite-specific annotations are requested. Successful batches are retained in session if a later batch fails. Question selection, sorting and CSV downloads run locally.
 6. **Clear exam** removes that exam and its results from the active session. **Disconnect** removes the API client. No exam or credential is written to an app database or shared Streamlit cache. Provider retention and charges depend on the account. Use a trusted server and upload only materials you have permission to share.
+
+## Reusing CSVs and saving a report
+
+Choose **Import CSV** on either model page. The worked example provides sample files under **Save results**. The app accepts UTF-8 CSVs and matches rows by `qid`, regardless of order.
+
+- **Questions CSV** skips PDF transcription. Include shared passages and scored parts for one exam, with `qid`, `stem` and `total_point`. Use IDs such as `draft-Team_Exam-1`, `draft-Team_Exam-1a` and `draft-Team_Exam-1a(i)`. Solutions and rubrics use `key_complete` and `key_breakdown`. Feature scoring still requires a provider unless you also supply features.
+- **Features CSV** skips all provider calls. Include a unique `qid` and the organized model fields shown under **CSV format**. A Suite NN file also works with RF10 NN. The app recomputes scores and labels from the features and current cutoffs. New exports include the question text and available points. For legacy files without points, the app shows the unweighted mean of question scores.
+- **Both CSVs** restore shared passages, solutions and point values alongside the features. The feature IDs must match exactly the scored parts of the questions file.
+
+Choose **Download HTML report** under **Save results** to save the current model, question order, difficulty boundaries, selected question and explanations for all scored parts. Open the file in a browser with JavaScript enabled. Plotly is bundled for offline viewing. The report contains available question text and shared passages. It excludes solution fields, grading rubrics and API credentials. Check the question text before sharing.
 
 ## Difficulty boundaries
 

@@ -1,5 +1,6 @@
 """Interactive exam summary and signed, grouped explanations."""
 import re
+from functools import lru_cache
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
@@ -30,7 +31,8 @@ def display_value(value):
     return f"{value:.4g}"
 
 
-def feature_table(features, effects, name):
+@lru_cache(maxsize=2)
+def feature_labels(name):
     title = "Suite NN" if name == "suite_nn" else "RF10 NN"
     names = {field: label for label, field, *_ in interpretations(title)}
     names.update(LABELS)
@@ -44,6 +46,11 @@ def feature_table(features, effects, name):
         "standaloneStem": "Yes when a selection task can be understood without reading the options.",
         "allNoneAbove": "Yes when choices are present and none means ‘all’ or ‘none of the above’.",
     })
+    return names, definitions
+
+
+def feature_table(features, effects, name):
+    names, definitions = feature_labels(name)
     rows = []
     for field, effect in effects.items():
         label = names.get(field) or re.sub(r"([A-Z])", r" \1", field.removeprefix("resDemand")).strip().capitalize()
@@ -53,7 +60,13 @@ def feature_table(features, effects, name):
     return pd.DataFrame(rows).sort_values("Shift", key=abs, ascending=False)
 
 
-def render(rows, features, name):
+def export_features(features, scores, parts, limits):
+    metadata = parts[["qid", "canonical_name", "stem", "total_point"]]
+    return features.merge(metadata, on="qid").merge(scores, on="qid").assign(
+        hard_max=limits[0], medium_max=limits[1])
+
+
+def render(rows, features, name, has_questions=True):
     from inference import predict, explain
     with st.container(border=True):
         st.subheader("Difficulty labels")
@@ -66,15 +79,20 @@ def render(rows, features, name):
     parts["Average"] = scores.average.to_numpy()
     parts["Category"] = scores.category.to_numpy()
     parts["Points"] = parts.Average * parts.total_point
-    average = parts.Points.sum() / parts.total_point.sum()
+    weighted = parts.total_point.notna().all()
+    average = parts.Points.sum() / parts.total_point.sum() if weighted else parts.Average.mean()
     with st.container(border=True):
         st.header("Predicted scores")
         a, b, c = st.columns(3)
-        a.metric("Exam average", f"{average:.1%}")
-        b.metric("Expected points", f"{parts.Points.sum():.1f} / {parts.total_point.sum():g}")
+        a.metric("Exam average" if weighted else "Mean part score", f"{average:.1%}")
+        b.metric("Expected points", f"{parts.Points.sum():.1f} / {parts.total_point.sum():g}" if weighted else "Unavailable")
         c.metric("Scored parts", len(parts))
-        st.caption("The exam average weights each part by its available points. Categories apply "
-                   "to individual parts using unrounded scores.")
+        if weighted:
+            st.caption("The exam average weights each part by its available points. "
+                       "Categories apply to individual parts using unrounded scores.")
+        else:
+            st.info("This CSV has no point values. Each part counts equally in the mean. "
+                    "Include a matching questions CSV to calculate the weighted exam average.")
         ordered = st.toggle("Show hardest first")
         chart = parts.sort_values("Average") if ordered else parts
         fig = go.Figure()
@@ -92,13 +110,7 @@ def render(rows, features, name):
         with st.expander("All question scores"):
             st.dataframe(chart[["canonical_name", "Average", "Category", "Points", "total_point", "stem"]]
                          .rename(columns={"canonical_name": "Part", "total_point": "Available", "stem": "Question"})
-                         .style.format({"Average": "{:.2%}", "Points": "{:.2f}"}), hide_index=True)
-        left, right = st.columns(2)
-        left.download_button("Questions CSV", csv_bytes(rows), "questions.csv", "text/csv",
-                             icon=":material/download:", on_click="ignore")
-        export = features.merge(scores, on="qid").assign(hard_max=limits[0], medium_max=limits[1])
-        right.download_button("Features and predictions CSV", csv_bytes(export),
-                              f"{name}_features.csv", "text/csv", icon=":material/download:", on_click="ignore")
+                         .style.format({"Average": "{:.2%}", "Points": "{:.2f}"}, na_rep="—"), hide_index=True)
 
     with st.container(border=True):
         st.header("Why this prediction?")
@@ -106,14 +118,15 @@ def render(rows, features, name):
                    for r in chart.itertuples()}
         chosen = st.selectbox("Question", list(options), format_func=options.get)
         row = parts[parts.qid == chosen].iloc[0]
-        st.text(row.stem)
-        with st.expander("Shared context and answer key"):
-            for q in rows:
-                if q["qid"] == chosen:
-                    break
-                if q["name_level_1"] == row.name_level_1:
-                    st.text(f"{q['canonical_name']}   {q['stem']}")
-            st.text(row.key_complete or "No solution supplied.")
+        st.text(row.stem or "Question text was not included in the features CSV.")
+        if has_questions:
+            with st.expander("Shared context and answer key"):
+                for q in rows:
+                    if q["qid"] == chosen:
+                        break
+                    if q["name_level_1"] == row.name_level_1:
+                        st.text(f"{q['canonical_name']}   {q['stem']}")
+                st.text(row.key_complete or "No solution supplied.")
         selected = features[features.qid == chosen]
         effects, base = explain(selected, name)
         table = feature_table(selected.iloc[0], effects, name)
@@ -139,3 +152,19 @@ def render(rows, features, name):
                                     "Shift": "Shift (pp)"})
         if name == "suite_nn":
             st.caption("Choice flags read No when the condition is false or no choices apply.")
+
+    with st.container(border=True):
+        from report import html_report
+        st.header("Save results")
+        st.caption("The interactive HTML report works offline and includes question text, scores and "
+                   "feature explanations for every part. Answer keys are excluded. Preparing it may take a moment.")
+        buttons = st.columns(3 if has_questions else 2)
+        buttons[0].download_button("Download HTML report",
+            lambda: html_report(rows, features, chart, name, limits, chosen),
+            f"{name}_difficulty.html", "text/html", icon=":material/download:", on_click="ignore")
+        export = export_features(features, scores, parts, limits)
+        buttons[1].download_button("Features and predictions CSV", csv_bytes(export),
+                                  f"{name}_features.csv", "text/csv", icon=":material/download:", on_click="ignore")
+        if has_questions:
+            buttons[2].download_button("Questions CSV", csv_bytes(rows), "questions.csv", "text/csv",
+                                       icon=":material/download:", on_click="ignore")

@@ -7,7 +7,7 @@ import streamlit as st
 
 from design import hero
 from pipeline import annotate, check_exam, csv_bytes, extraction_prompt
-from providers import Client, DEFAULTS, ProviderError
+from providers import Client, DEFAULTS, PAGE_IMAGES, ProviderError
 from results import render
 
 TYPES = {"Individual": "Individual_Exam", "Team": "Team_Exam", "Topic 1": "Topic_1",
@@ -17,9 +17,17 @@ state = st.session_state
 
 @st.dialog("Connect an AI provider")
 def connect():
-    st.write("Use your provider’s API key. The key is kept in this Streamlit session. "
-             "Checking access requests model information without sending your exam.")
+    st.write("Use your provider’s own API key. The key stays in this Streamlit session. "
+             "The access check sends no exam content.")
     provider = st.selectbox("Provider", list(DEFAULTS))
+    if provider in PAGE_IMAGES:
+        st.caption("The app renders PDF pages locally and sends them as images. "
+                   "Use a model that supports multiple images.")
+    else:
+        st.caption("Choose a model that accepts PDFs directly.")
+    if provider == "Z.ai":
+        st.info("Checking access sends a short test prompt to Z.ai with an eight-token "
+                "output limit. A small API charge may apply.")
     model = st.text_input("API model ID", value=DEFAULTS[provider], key=f"model_{provider}")
     key = st.text_input("API key", type="password", key=f"secret_{provider}", autocomplete="off")
     if st.button("Check access and connect", type="primary"):
@@ -43,10 +51,11 @@ def connection():
                 st.rerun()
         else:
             a.subheader("API access")
-            a.write("Choose OpenAI (ChatGPT), Claude or Gemini to read the PDF and score features.")
+            a.write("Choose OpenAI (ChatGPT), Claude, Gemini, DeepSeek, Meta or Z.ai.")
             if b.button("Connect API", icon=":material/key:", width="stretch"):
                 connect()
-        st.caption("Your chosen provider receives the PDF when you extract questions and exam text "
+        document = "images of each PDF page" if client and client.provider in PAGE_IMAGES else "the PDF"
+        st.caption(f"Your chosen provider receives {document} when you extract questions and exam text "
                    "when you score features. API charges may apply. Remove student information first.")
     return client
 
@@ -122,14 +131,14 @@ def edit_parts(doc):
                 st.error(str(exc))
 
 
-def review(doc):
+def review(doc, storage="document"):
     from scoring import flatten
     with st.container(border=True):
         left, right = st.columns([3, 1], vertical_alignment="center")
         left.subheader("Review extracted questions")
         left.text(f"{doc['file']}  ·  {doc['year']}  ·  {doc['kind'].replace('_', ' ')}")
         if right.button("Clear exam", width="stretch"):
-            del state.document
+            del state[storage]
             st.rerun()
         rows = None
         try:
@@ -206,14 +215,68 @@ def analyze(client, doc, rows, name):
     render(rows, run["features"], name)
 
 
+def csv_page(name):
+    from csv_import import feature_columns, feature_input, question_document, read_csv
+    if "csv_exam" not in state:
+        with st.container(border=True):
+            st.header("Resume from CSV")
+            st.write("A **features CSV** runs predictions locally with no API key. Add a matching "
+                     "**questions CSV** for shared passages and points, or upload questions alone "
+                     "to skip PDF transcription and use AI only for feature scoring.")
+            with st.expander("CSV format"):
+                st.write("Use the app’s downloads or prepare a UTF-8 CSV for one exam. "
+                         "Question rows need qid, stem and total_point. Include shared parent rows. "
+                         "For example, use draft-Team_Exam-1 and draft-Team_Exam-1a. "
+                         "Solutions and rubric JSON can go in key_complete and key_breakdown.")
+                st.write("Required features in addition to qid, one row per scored part")
+                st.code(", ".join(feature_columns(name)), language=None, wrap_lines=True)
+                st.caption("A Suite NN export also works for RF10 NN. Predictions are recomputed "
+                           "using the current slider boundaries.")
+            questions = st.file_uploader("Questions CSV", type="csv", max_upload_size=14)
+            features = st.file_uploader("Features CSV", type="csv", max_upload_size=14)
+            if st.button("Load CSV", type="primary", disabled=not (questions or features)):
+                try:
+                    doc = question_document(questions.getvalue(), questions.name) if questions else None
+                    if features:
+                        frame = read_csv(features.getvalue())
+                        feature_input(frame, name, doc)
+                        state.csv_exam = {"frame": frame, "doc": doc, "file": features.name}
+                    else:
+                        state.csv_exam = doc
+                    st.rerun()
+                except (ValueError, OverflowError) as exc:
+                    st.error(str(exc))
+        return
+    saved = state.csv_exam
+    if "frame" in saved:
+        left, right = st.columns([3, 1])
+        left.text(f"Local predictions  ·  {saved['file']}")
+        if right.button("Clear CSV", width="stretch"):
+            del state.csv_exam
+            st.rerun()
+        try:
+            rows, features = feature_input(saved["frame"], name, saved["doc"])
+        except ValueError as exc:
+            st.error(str(exc))
+            return
+        render(rows, features, name, has_questions=saved["doc"] is not None)
+    else:
+        rows = review(saved, "csv_exam")
+        if rows:
+            analyze(connection(), saved, rows, name)
+
+
 def page(name):
     suite = name == "suite_nn"
     hero("EXAM REVIEW   /   " + ("42 FEATURES" if suite else "8 FEATURES"),
          "Suite NN" if suite else "RF10 NN",
          "Review each question’s chemistry, wording and use of earlier information with the full model."
          if suite else "Estimate difficulty with fewer features and a shorter AI scoring prompt.")
-    mode = st.radio("Exam source", ["Your exam", "Worked example"], horizontal=True,
+    mode = st.radio("Exam source", ["Your exam", "Import CSV", "Worked example"], horizontal=True,
                     label_visibility="collapsed")
+    if mode == "Import CSV":
+        csv_page(name)
+        return
     if mode == "Worked example":
         st.info("2024 Individual Exam · Saved study features. These questions were in the deployment "
                 "training data. This example illustrates the workflow and uses no API credits.")
