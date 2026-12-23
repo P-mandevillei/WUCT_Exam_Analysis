@@ -6,20 +6,25 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:">
 <title>WUCT · Predicted question difficulty</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;background:#f6f8fa;color:#18364a;max-width:1080px;padding:2vw;font:16px/1.5 system-ui,sans-serif}
-header,section{background:white;border:1px solid #dfe6ec;border-radius:16px;padding:clamp(16px,3vw,32px);margin:16px 0}
-header{background:#10374a;color:white}header b{color:#90e4d1;letter-spacing:.1em}h1{font:normal clamp(28px,4vw,44px) Georgia,serif;margin:.45em 0}
-h2,h3{margin:0 0 .5em}select,button{color:#006b64;background:white;border:1px solid #acc8c5;border-radius:8px;padding:.55em;font:inherit;cursor:pointer;max-width:100%}
-button:hover,button[aria-current=true]{background:#e0f5f1}summary{cursor:pointer;font-weight:bold}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-td,th{text-align:left;border-bottom:1px solid #dfe6ec;padding:.6em;vertical-align:top}th{background:#edf3f6}
+/* BRAND */
+*{box-sizing:border-box}body{margin:0;background:white;color:var(--ink);font:16px/1.5 var(--sans)}
+main,.brand{max-width:1080px;margin:auto;padding:0 clamp(16px,3vw,32px)}
+header{background:var(--wuct);color:white}.brand img{height:64px;display:block}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+h2,h3{margin:0 0 .5em;font-weight:800}h2{font-size:clamp(1.65rem,2.65vw,2.15rem)}h3{color:var(--wuct)}
+p{font:1.1rem/1.6 var(--serif)}
+select,button{color:var(--wuct);background:white;border:1px solid #a3b8aa;border-radius:4px;padding:.55em;font:inherit;cursor:pointer;max-width:100%}
+button:hover,button[aria-current=true]{background:#eff5f0}summary{cursor:pointer;font-weight:bold}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;border-bottom:1px solid var(--line);padding:.6em;vertical-align:top}th{background:#f0f5f1;color:var(--wuct)}
 .scroll{overflow:auto}#stem,#context{white-space:pre-wrap;overflow-wrap:anywhere}#lead{font-size:1.2rem}
-#note,details{color:#455e70;font-size:.95rem}.up{color:#00766f}.down{color:#b84e32}
-@media print{body{background:white}header{background:white;color:#18364a}section{break-inside:avoid}tr{break-inside:avoid}}
+#note,details{color:#49594e;font-size:.95rem}.up{color:var(--wuct)}.down{color:#ad4924}
+@media print{.wuct-mast,.wuct-mast h1,.wuct-mast p{background:white;color:var(--ink);text-shadow:none}.wuct-mast{padding:1rem}tr{break-inside:avoid}}
 </style>
 <script>/* PLOTLY */</script>
 </head>
 <body>
-<header><b id="model"></b><h1>Predicted question difficulty</h1><div id="lead"></div></header>
+<header><div class="brand"><img src="wuct.png" alt="Washington University Chemistry Tournament"></div>
+<div class="wuct-mast"><small id="model"></small><h1>Predicted question difficulty</h1><p id="lead"></p></div></header>
 <main>
 <section><h2>Predicted scores</h2><p id="bands"></p>
 <div id="scores"></div>
@@ -31,7 +36,7 @@ td,th{text-align:left;border-bottom:1px solid #dfe6ec;padding:.6em;vertical-alig
 <label>Question <select id="question"></select></label>
 <p id="stem"></p><details id="shared"><summary>Shared passages</summary><p id="context"></p></details>
 <p id="baseline"></p><div id="effect"></div>
-<p>Teal raises the predicted score and orange lowers it. SHAP values describe the model’s estimate. They cannot establish cause and effect.</p>
+<p>Green raises the predicted score and orange lowers it. SHAP values describe the model’s estimate. They cannot establish cause and effect.</p>
 <h3>All feature values</h3><div class="scroll"><table>
 <thead><tr><th>Feature</th><th>Value</th><th>Shift (pp)</th><th>Definition</th></tr></thead>
 <tbody id="fields"></tbody></table></div></section>
@@ -52,7 +57,7 @@ el("lead").textContent = qs.length+" scored parts   ·   "+(total?
   "Unweighted mean "+pct(qs.reduce((s,q)=>s+q.score,0)/qs.length)+"   ·   Point values unavailable");
 el("bands").textContent = "Hard up to "+pct(low,0)+"   ·   Medium above "+pct(low,0)+" through "+pct(high,0)+"   ·   Easy above "+pct(high,0);
 const config = {responsive:true,displayModeBar:false};
-const layout = {font:{family:"system-ui",size:14,color:"#18364a"},margin:{l:10,r:20,t:20,b:15}};
+const layout = {font:{family:"Open Sans, Arial, sans-serif",size:14,color:"#212529"},margin:{l:10,r:20,t:20,b:15}};
 const select = el("question");
 function fillRow(body,values){
   const row=body.insertRow();

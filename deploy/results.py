@@ -5,7 +5,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from design import BANDS, TEAL, RUST, difficulty_slider, interpretations, plot
+from design import BANDS, GREEN, RUST, difficulty_slider, interpretations, plot
 from pipeline import ROOT, csv_bytes
 
 LABELS = {
@@ -133,11 +133,11 @@ def render(rows, features, name, has_questions=True):
         st.write(f"The model starts at **{base:.1%}**, its mean prediction on the 556 reference questions. "
                  f"Together, the features shift that score by **{100*(row.Average-base):+.2f} percentage "
                  f"points** to **{row.Average:.2%}**.")
-        st.caption("Teal raises the estimate. Orange lowers it. These approximate SHAP contributions "
+        st.caption("Green raises the estimate. Orange lowers it. These approximate SHAP contributions "
                    "describe the model’s reasoning and cannot establish cause and effect.")
         sample = table.head(10)
         fig = go.Figure(go.Bar(x=sample.Shift, y=sample.Feature, orientation="h",
-            marker_color=[TEAL if v > 0 else RUST for v in sample.Shift],
+            marker_color=[GREEN if v > 0 else RUST for v in sample.Shift],
             text=[f"{v:+.2f}" for v in sample.Shift], textposition="outside",
             customdata=sample.Value,
             hovertemplate="%{y} · %{customdata}<br>%{x:+.3f} percentage points<extra></extra>"))

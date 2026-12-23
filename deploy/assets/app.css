@@ -1,0 +1,36 @@
+.stApp {background:#fff;color:var(--ink);font-family:var(--sans)}
+[data-testid=stHeader] {background:var(--wuct);color:white}
+[data-testid=stHeader] a, [data-testid=stHeader] a *, [data-testid=stHeader] button {color:white}
+[data-testid=stHeader] a, [data-testid=stHeader] a p {
+  font:800 .82rem/1.5 var(--sans);text-transform:uppercase;letter-spacing:1px;
+}
+[data-testid=stHeader] a:hover,[data-testid=stHeader] a[aria-current=page] {background:#ffffff20}
+[data-testid=stHeader] a:has(img) {min-width:5.5rem;flex-shrink:0}
+[data-testid=stHeader] img {height:auto!important;width:5.5rem!important;max-height:3.25rem!important;max-width:none!important}
+@media(min-width:960px){
+  [data-testid=stHeader] {padding-inline:max(1rem,calc((100% - 1080px)/2))}
+  [data-testid=stHeader] a:has(img) {min-width:7rem}
+  [data-testid=stHeader] img {width:6.85rem!important}
+  [data-testid=stHeader] :has(> a > img) {margin-right:clamp(1rem,calc(100vw - 920px),20rem)}
+  [data-testid=stHeader] a:not(:has(img)) {padding:.55rem .88rem}
+}
+[data-testid=stMain] {overflow-x:clip}
+[data-testid=stMainBlockContainer] {max-width:1120px;padding:3.75rem clamp(1.2rem,4vw,3.5rem) 5rem}
+.stApp .wuct-mast {width:100vw;margin:0 calc(50% - 50vw) 1.3rem}
+.stApp [data-testid=stMain] hr {border-color:var(--line);margin:1.75rem 0}
+.stApp h2,.stApp h3 {color:var(--ink);font-family:var(--sans);font-weight:800;letter-spacing:-.025em;padding-top:.25rem}
+.stApp h2 {font-size:clamp(1.65rem,2.65vw,2.15rem)}
+.stApp h3 {font-size:1.24rem;color:var(--wuct)}
+.stApp [data-testid=stMarkdown] p {font:400 1.12rem/1.62 var(--serif)}
+.stApp [data-testid=stCaptionContainer] p {font:400 .94rem/1.55 var(--sans);color:#45574a}
+.stApp [data-testid=stMetricValue] {color:var(--wuct);font-variant-numeric:tabular-nums;font-weight:700}
+.stApp button[kind=primary] {background:var(--wuct);border-color:var(--wuct);color:white}
+.stApp button[kind=primary]:hover {background:#184326}
+.stApp button[kind=primary]:disabled {opacity:.55}
+.stApp [data-testid=stMain] button,.stApp [data-testid=stMain] button p {font-family:var(--sans);font-weight:600}
+.stApp [data-testid=stTable] th {background:#f0f5f1;color:var(--wuct)}
+@media(max-width:700px){
+  .stApp .wuct-mast {margin-bottom:.25rem}
+  .stApp [data-testid=stMarkdown] p {font-size:1.04rem}
+  .wuct-mast small {font-size:.76rem;letter-spacing:.07em}
+}

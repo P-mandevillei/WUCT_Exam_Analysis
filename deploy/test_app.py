@@ -206,6 +206,10 @@ class Parity(unittest.TestCase):
             report = html_report(restored, inputs.iloc[:2], parts.iloc[:2], name, limits,
                                  scores.qid.iloc[1]).decode()
             self.assertNotIn("PRIVATE SOLUTION", report)
+            self.assertIn("data:image/png;base64,", report)
+            self.assertIn("data:font/woff2;base64,", report)
+            self.assertIn("--wuct:#255d38", report)
+            self.assertNotIn("data:image/jpeg;base64,", report.split("<script>")[0])
             self.assertNotIn("<script>evil()", report)
             data = json.loads(report.split('id="data">')[1].split("</script>")[0])
             self.assertEqual(data["limits"], list(limits))

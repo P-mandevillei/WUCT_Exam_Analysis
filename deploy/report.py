@@ -4,7 +4,7 @@ from pathlib import Path
 
 from plotly.offline import get_plotlyjs
 
-from design import BANDS
+from design import BANDS, asset_url, brand_css
 from inference import explain
 from results import feature_table
 
@@ -36,4 +36,5 @@ def html_report(rows, features, chart, name, limits, chosen):
     # Never interpolate exam text into markup or executable code.
     data = json.dumps(payload, ensure_ascii=True, allow_nan=False).replace("<", "\\u003c")
     template = Path(__file__).with_name("report.html").read_text(encoding="utf-8")
+    template = template.replace("/* BRAND */", brand_css()).replace("wuct.png", asset_url("wuct.png"))
     return template.replace("/* PLOTLY */", get_plotlyjs()).replace("/* DATA */", data).encode("utf-8")

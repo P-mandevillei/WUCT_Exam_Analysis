@@ -18,7 +18,7 @@ hero("CHEMISTRY EDUCATION   /   2024–2026", "How hard is a chemistry question?
      "We studied 672 scored questions from 15 chemistry tournament exams. Two models estimate "
      "the share of points students will earn on each question, including partial credit.")
 
-with st.container(border=True):
+with st.container():
     st.header("How well did the models predict scores?")
     st.write("Suite NN used 42 features and performed best on average. RF10 NN used just eight "
              "and came close. Both missed the actual class average by about **14 percentage points** "
@@ -79,7 +79,8 @@ with st.container(border=True):
         st.caption("Feature selection and tuning had already used material from all three years. "
                    "These tests may overstate performance on a new competition.")
 
-with st.container(border=True):
+st.divider()
+with st.container():
     st.header("Can we trust a difficulty label?")
     st.write("Both models lean toward **medium**. On whole years, Suite NN labeled 485 of 672 "
              "questions medium. Of those, 114 were actually hard and 103 were easy.")
@@ -102,7 +103,8 @@ with st.container(border=True):
                  "**Ordinal ROC-AUC** measures ranking across the two cutoffs. A value of 0.5 means "
                  "chance ranking and 1 means perfect ranking.")
 
-with st.container(border=True):
+st.divider()
+with st.container():
     st.header("Which questions should I review?")
     st.write("Try **43% for Suite NN** or **44% for RF10 NN** as the lower boundary. "
              "Moving it up catches more difficult questions and adds more to the review list.")
@@ -131,7 +133,8 @@ with st.container(border=True):
                  "flagged (Youden’s J). The peaks were near 42.74% and 44.02%. These exploratory "
                  "cutoffs still need testing on a new exam.")
 
-with st.container(border=True):
+st.divider()
+with st.container():
     st.header("Which features mattered most?")
     st.write("Both models tended to predict lower scores when students had to explain an observation, "
              "read a longer question or use several chemical relationships.")
@@ -152,6 +155,7 @@ with st.container(border=True):
                "The interpretation comes from the original 116 questions. These associations cannot "
                "show that editing a feature will cause scores to change.")
 
+st.divider()
 st.subheader("Review a draft exam")
 st.write("Use the scores to prioritize questions for a second reader. Check the chemistry and "
          "pilot the questions before using the labels to balance an exam.")
